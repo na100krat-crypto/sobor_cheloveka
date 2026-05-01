@@ -1,0 +1,36 @@
+{
+  "traditionName": "Семья Сиу (Лакота)",
+  "essence": "Семья лакота (тиошпайе) — это священный круг, объединённый узами крови и духа. Почитание предков, обряды очищения и щедрость являются основой жизни.",
+  "aspects": {
+    "structure": {
+      "title": "🏠 Структура и Члены Семьи",
+      "terms": [
+        { "word": "Ате", "icon": "👴", "script": "Até", "langName": "Лакота", "ttsLang": "en", "ttsText": "Ate", "description": "Отец, глава семьи. Его долг — быть воином, охотником и защитником." },
+        { "word": "Ина", "icon": "👩", "script": "Iná", "langName": "Лакота", "ttsLang": "en", "ttsText": "Ina", "description": "Мать. Хранительница типи, воспитывает дочерей и управляет домашним хозяйством." },
+        { "word": "Чинкса", "icon": "👦", "script": "Čhiŋkšá", "langName": "Лакота", "ttsLang": "en", "ttsText": "Chinksha", "description": "Дети. Сыновья — будущие воины, дочери — будущие хранительницы очага." },
+        { "word": "Позиция мужа и жены", "icon": "🚻", "script": "Okíčhize", "langName": "Лакота", "ttsLang": "en", "ttsText": "Okichize", "description": "В типи мужчина сидит на почётном месте (у задней стены), женщина — ближе к входу, у очага. При взгляде на пару спереди мужчина слева, женщина справа." }
+      ]
+    },
+    "relations": {
+      "title": "🤝 Отношения и Иерархия",
+      "terms": [
+        { "word": "Тиошпайе", "icon": "🌳", "script": "Tiyóšpaye", "langName": "Лакота", "ttsLang": "en", "ttsText": "Tiyoshpaye", "description": "Расширенная семья. Все члены тиошпайе связаны кровными узами и взаимопомощью." },
+        { "word": "Вакан-Танка", "icon": "🌌", "script": "Wakȟáŋ Tȟáŋka", "langName": "Лакота", "ttsLang": "en", "ttsText": "Wakan Tanka", "description": "Великая Тайна, перед которой все члены семьи равны." }
+      ]
+    },
+    "everyday": {
+      "title": "📜 Быт, Ритуалы и Обычаи",
+      "terms": [
+        { "word": "Типи", "icon": "⛺", "script": "Thípi", "langName": "Лакота", "ttsLang": "en", "ttsText": "Thipi", "description": "Переносное жилище, центр семейной жизни." },
+        { "word": "Инипи", "icon": "🔥", "script": "Inípi", "langName": "Лакота", "ttsLang": "en", "ttsText": "Inipi", "description": "Очистительная паровая баня, проводимая перед важными событиями." }
+      ]
+    },
+    "lineage": {
+      "title": "🌳 Родовое Древо и Наследование",
+      "terms": [
+        { "word": "Вакан", "icon": "✨", "script": "Wakȟáŋ", "langName": "Лакота", "ttsLang": "en", "ttsText": "Wakan", "description": "Священная сила, передающаяся в роду. Духовное наследие." },
+        { "word": "Чанунпа", "icon": "🪶", "script": "Čhaŋnúŋpa", "langName": "Лакота", "ttsLang": "en", "ttsText": "Chanunpa", "description": "Священная трубка, передаваемая из поколения в поколение." }
+      ]
+    }
+  }
+}

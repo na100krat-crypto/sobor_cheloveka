@@ -1,0 +1,47 @@
+{
+  "traditionName": "Римская",
+  "essence": "Человек — гражданин, чья высшая добродетель — virtus (доблесть) и pietas (благочестие). Его путь — служение государству, роду и закону, а слава и память в потомках — залог бессмертия.",
+  "originStory": "Римляне верили, что их род ведёт начало от троянского героя Энея, сына Венеры. Сами же люди были сотворены богами, но главное в человеке — не происхождение, а его деяния и верность долгу. Легендарные основатели Рима, Ромул и Рем, вскормленные волчицей, воплощают суровую доблесть и братоубийственную борьбу за власть, которая затем сменяется законом и порядком.",
+  "aspects": {
+    "general": {
+      "title": "Человек в целом",
+      "terms": [
+        { "word": "Homo", "icon": "🧍", "script": "Homo", "langName": "Латынь", "ttsLang": "la", "ttsText": "Homo", "description": "Человек. От humus — «земля, прах». Человек как земное существо." },
+        { "word": "Virtus", "icon": "⚔️", "script": "Virtus", "langName": "Латынь", "ttsLang": "la", "ttsText": "Virtus", "description": "Доблесть, мужество, добродетель. От vir — «муж». Качество истинного гражданина." },
+        { "word": "Pietas", "icon": "🙏", "script": "Pietas", "langName": "Латынь", "ttsLang": "la", "ttsText": "Pietas", "description": "Благочестие, чувство долга перед богами, родиной и родителями." },
+        { "word": "Gravitas", "icon": "⚖️", "script": "Gravitas", "langName": "Латынь", "ttsLang": "la", "ttsText": "Gravitas", "description": "Серьёзность, достоинство, весомость. Сдержанность и ответственность." },
+        { "word": "Dignitas", "icon": "👑", "script": "Dignitas", "langName": "Латынь", "ttsLang": "la", "ttsText": "Dignitas", "description": "Достоинство, заслуженный почёт и уважение." },
+        { "word": "Fides", "icon": "🤝", "script": "Fides", "langName": "Латынь", "ttsLang": "la", "ttsText": "Fides", "description": "Верность, честность, исполнение обязательств. Основа римского права." },
+        { "word": "Animus", "icon": "💨", "script": "Animus", "langName": "Латынь", "ttsLang": "la", "ttsText": "Animus", "description": "Дух, душа, разумное начало в человеке." },
+        { "word": "Genius", "icon": "✨", "script": "Genius", "langName": "Латынь", "ttsLang": "la", "ttsText": "Genius", "description": "Дух-покровитель мужчины, его жизненная сила и индивидуальность." }
+      ]
+    },
+    "male": {
+      "title": "Мужской аспект",
+      "terms": [
+        { "word": "Vir", "icon": "👨", "script": "Vir", "langName": "Латынь", "ttsLang": "la", "ttsText": "Vir", "description": "Муж, мужчина, воин. Обладатель virtus и глава семьи." },
+        { "word": "Paterfamilias", "icon": "👑", "script": "Pater familias", "langName": "Латынь", "ttsLang": "la", "ttsText": "Pater familias", "description": "Отец семейства. Обладал абсолютной властью над домочадцами, но и нёс за них ответственность." },
+        { "word": "Jupiter", "icon": "⚡", "script": "Iuppiter", "langName": "Латынь", "ttsLang": "la", "ttsText": "Iuppiter", "description": "Верховный бог, хранитель закона, клятв и государства. Отец богов и людей." },
+        { "word": "Mars", "icon": "🛡️", "script": "Mars", "langName": "Латынь", "ttsLang": "la", "ttsText": "Mars", "description": "Бог войны, отец Ромула и Рема. Покровитель воинской доблести." }
+      ]
+    },
+    "female": {
+      "title": "Женский аспект",
+      "terms": [
+        { "word": "Femina", "icon": "👩", "script": "Femina", "langName": "Латынь", "ttsLang": "la", "ttsText": "Femina", "description": "Женщина. Её добродетели — pudicitia (целомудрие) и fides." },
+        { "word": "Materfamilias", "icon": "🏠", "script": "Mater familias", "langName": "Латынь", "ttsLang": "la", "ttsText": "Mater familias", "description": "Мать семейства. Хранительница дома и рода, почитаемая наравне с отцом." },
+        { "word": "Juno", "icon": "👸", "script": "Iuno", "langName": "Латынь", "ttsLang": "la", "ttsText": "Iuno", "description": "Царица богов, покровительница брака, материнства и женщин." },
+        { "word": "Vesta", "icon": "🔥", "script": "Vesta", "langName": "Латынь", "ttsLang": "la", "ttsText": "Vesta", "description": "Богиня священного очага. Её огонь поддерживали весталки, символизируя нерушимость Рима." }
+      ]
+    },
+    "childParent": {
+      "title": "Ребёнок и Родитель",
+      "terms": [
+        { "word": "Infans", "icon": "👶", "script": "Infans", "langName": "Латынь", "ttsLang": "la", "ttsText": "Infans", "description": "Дитя, «неговорящий». До 7 лет воспитывался матерью." },
+        { "word": "Pater", "icon": "👨", "script": "Pater", "langName": "Латынь", "ttsLang": "la", "ttsText": "Pater", "description": "Отец. Признавал новорождённого, поднимая его с земли, и давал ему имя." },
+        { "word": "Mater", "icon": "👩", "script": "Mater", "langName": "Латынь", "ttsLang": "la", "ttsText": "Mater", "description": "Мать. Первая воспитательница, обучавшая ребёнка родному языку и обычаям." },
+        { "word": "Nutrix", "icon": "🍼", "script": "Nutrix", "langName": "Латынь", "ttsLang": "la", "ttsText": "Nutrix", "description": "Кормилица. Часто становилась второй матерью и наставницей для ребёнка." }
+      ]
+    }
+  }
+}

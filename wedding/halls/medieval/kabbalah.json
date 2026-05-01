@@ -1,0 +1,45 @@
+{
+  "traditionName": "Каббалистическая свадьба",
+  "essence": "Брак в Каббале — это тиккун (исправление), соединяющий мужское и женское начала в Древе Жизни. Он восстанавливает изначальную гармонию Адама Кадмона и привлекает Шехину (Божественное присутствие) в мир.",
+  "originStory": "Каббалистические браки в Цфате (XVI в.), например, свадьба Ицхака Лурии, были глубоко мистическими. Зоар учит, что брак — это соединение Тиферет и Малхут. Дары имели символическое значение: книги, предметы для изучения Торы, деньги для благотворительности.",
+  "aspects": {
+    "sacred": {
+      "title": "💞 Сакральная Суть",
+      "terms": [
+        { "word": "Киддушин", "icon": "💍", "script": "קידושין", "langName": "Иврит", "ttsLang": "he", "ttsText": "קידושין", "ttsFallback": "Kiddushin", "description": "Освящение. Брак делает женщину «святой» для мужа." },
+        { "word": "Любовь (Ахава)", "icon": "❤️", "script": "אהבה", "langName": "Иврит", "ttsLang": "he", "ttsText": "אהבה", "ttsFallback": "Ahava", "description": "Любовь, истекающая из единства душ (нешама)." },
+        { "word": "Свобода (Херут)", "icon": "🕊️", "script": "חרות", "langName": "Иврит", "ttsLang": "he", "ttsText": "חרות", "ttsFallback": "Cherut", "description": "Свобода от оков материи. Брак освобождает для духовной работы." },
+        { "word": "Отношение (Зиввуг)", "icon": "🤝", "script": "זיווג", "langName": "Иврит", "ttsLang": "he", "ttsText": "זיווג", "ttsFallback": "Zivug", "description": "Пара, предназначенная друг другу на Небесах." },
+        { "word": "Ответственность (Ахарают)", "icon": "⚖️", "script": "אחריות", "langName": "Иврит", "ttsLang": "he", "ttsText": "אחריות", "ttsFallback": "Acharayut", "description": "Обязанность исправлять мир (тиккун олам) вместе." }
+      ]
+    },
+    "preparation": {
+      "title": "🪞 Путь и Подготовка",
+      "terms": [
+        { "word": "Возраст", "icon": "📅", "script": "גיל", "langName": "Иврит", "ttsLang": "he", "ttsText": "גיל", "ttsFallback": "Gil", "description": "Традиционно с 13–14 лет, но каббалисты советовали ждать духовного партнёра." },
+        { "word": "Шиддух", "icon": "💬", "script": "שידוך", "langName": "Иврит", "ttsLang": "he", "ttsText": "שידוך", "ttsFallback": "Shidduch", "description": "Сватовство. Поиск «зивуга»." },
+        { "word": "Ктуба", "icon": "📜", "script": "כתובה", "langName": "Иврит", "ttsLang": "he", "ttsText": "כתובה", "ttsFallback": "Ketubah", "description": "Брачный договор, часто с каббалистическими символами." },
+        { "word": "Миква", "icon": "💧", "script": "מקווה", "langName": "Иврит", "ttsLang": "he", "ttsText": "מקווה", "ttsFallback": "Mikveh", "description": "Ритуальное омовение для духовной чистоты." }
+      ]
+    },
+    "ritual": {
+      "title": "🎭 Священное Действо",
+      "terms": [
+        { "word": "Жених (Хатан)", "icon": "🤵", "script": "חתן", "langName": "Иврит", "ttsLang": "he", "ttsText": "חתן", "ttsFallback": "Chatan", "description": "Одевается в белый китл, символ чистоты." },
+        { "word": "Невеста (Калла)", "icon": "👰", "script": "כלה", "langName": "Иврит", "ttsLang": "he", "ttsText": "כלה", "ttsFallback": "Kallah", "description": "Наряд белый. Кружит вокруг жениха семь раз." },
+        { "word": "Хуппа", "icon": "⛩️", "script": "חופה", "langName": "Иврит", "ttsLang": "he", "ttsText": "חופה", "ttsFallback": "Chuppah", "description": "Балдахин, символизирующий дом и Божественное присутствие." },
+        { "word": "Шева Брахот", "icon": "🙏", "script": "שבע ברכות", "langName": "Иврит", "ttsLang": "he", "ttsText": "שבע ברכות", "ttsFallback": "Sheva Brachot", "description": "Семь благословений, произносимых под хуппой." },
+        { "word": "Разбивание бокала", "icon": "🍷", "script": "שבירת הכוס", "langName": "Иврит", "ttsLang": "he", "ttsText": "שבירת הכוס", "ttsFallback": "Shvirat HaKos", "description": "Напоминание о разрушении Храма и о том, что даже в радости есть место скорби." },
+        { "word": "Пир (Сеуда)", "icon": "🍖", "script": "סעודה", "langName": "Иврит", "ttsLang": "he", "ttsText": "סעודה", "ttsFallback": "Seudah", "description": "Трапеза с песнями и словами Торы." }
+      ]
+    },
+    "fruits": {
+      "title": "🌳 Плоды Лада",
+      "terms": [
+        { "word": "Баит Нееман", "icon": "🏠", "script": "בית נאמן", "langName": "Иврит", "ttsLang": "he", "ttsText": "בית נאמן", "ttsFallback": "Bayit Ne'eman", "description": "Верный дом. Семья как основа народа Израиля." },
+        { "word": "Баним", "icon": "👶", "script": "בנים", "langName": "Иврит", "ttsLang": "he", "ttsText": "בנים", "ttsFallback": "Banim", "description": "Дети. Продолжение завета." },
+        { "word": "Тиккун", "icon": "🔧", "script": "תיקון", "langName": "Иврит", "ttsLang": "he", "ttsText": "תיקון", "ttsFallback": "Tikkun", "description": "Исправление. Брак исправляет разбитые сосуды мира." }
+      ]
+    }
+  }
+}

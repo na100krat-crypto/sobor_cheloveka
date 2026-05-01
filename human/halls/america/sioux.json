@@ -1,0 +1,39 @@
+{
+  "traditionName": "Сиу (Лакота)",
+  "essence": "Человек идёт по Красной Дороге (духовный путь) или Чёрной Дороге (путь эго). Его цель — жить в гармонии с Вакан-Танка (Великой Тайной), почитать род и землю, и следовать семи обрядам, дарованным Белой Буйволицей.",
+  "originStory": "Вакан-Танка, Великая Тайна, пронизывает всё сущее. Люди вышли из подземного мира через пещеру Винд-Кейв на священную гору Харни-Пик. Белая Буйволица принесла людям священную трубку (чанунпа) и семь обрядов. С тех пор лакота следуют этим обрядам, чтобы поддерживать связь с духами и предками.",
+  "aspects": {
+    "general": {
+      "title": "Человек в целом",
+      "terms": [
+        { "word": "Вакан-Танка", "icon": "🌌", "script": "Wakȟáŋ Tȟáŋka", "langName": "Лакота", "ttsLang": "en", "ttsText": "Wakan Tanka", "description": "Великая Тайна, верховная сила, пронизывающая всё сущее." },
+        { "word": "Наги", "icon": "👤", "script": "Naǧí", "langName": "Лакота", "ttsLang": "en", "ttsText": "Nagi", "description": "Тень, душа, покидающая тело после смерти." },
+        { "word": "Ния", "icon": "💨", "script": "Niyá", "langName": "Лакота", "ttsLang": "en", "ttsText": "Niya", "description": "Дыхание жизни, жизненная сила." },
+        { "word": "Сикун", "icon": "🧠", "script": "Sicúŋ", "langName": "Лакота", "ttsLang": "en", "ttsText": "Sicun", "description": "Духовная сущность, разум." },
+        { "word": "Чанунпа", "icon": "🪶", "script": "Čhaŋnúŋpa", "langName": "Лакота", "ttsLang": "en", "ttsText": "Chanunpa", "description": "Священная трубка, дар Белой Буйволицы. Используется в молитвах и обрядах." },
+        { "word": "Инипи", "icon": "🔥", "script": "Inípi", "langName": "Лакота", "ttsLang": "en", "ttsText": "Inipi", "description": "Очистительная паровая баня, один из семи священных обрядов." }
+      ]
+    },
+    "male": {
+      "title": "Мужской аспект",
+      "terms": [
+        { "word": "Вичаша Вакан", "icon": "🦅", "script": "Wičháša Wakȟáŋ", "langName": "Лакота", "ttsLang": "en", "ttsText": "Wichasha Wakan", "description": "Святой человек, шаман, знахарь. Посредник между людьми и духами." },
+        { "word": "Акичита", "icon": "🛡️", "script": "Akíčhita", "langName": "Лакота", "ttsLang": "en", "ttsText": "Akichita", "description": "Воин, защитник племени." }
+      ]
+    },
+    "female": {
+      "title": "Женский аспект",
+      "terms": [
+        { "word": "Виньян", "icon": "👩", "script": "Wíŋyaŋ", "langName": "Лакота", "ttsLang": "en", "ttsText": "Winyan", "description": "Женщина. Хранительница очага и носительница жизни." },
+        { "word": "Белая Буйволица", "icon": "🐃", "script": "Pte Ska Wiŋ", "langName": "Лакота", "ttsLang": "en", "ttsText": "Pte Ska Win", "description": "Священная женщина, принёсшая трубку и обряды." }
+      ]
+    },
+    "childParent": {
+      "title": "Ребёнок и Родитель",
+      "terms": [
+        { "word": "Чинкса", "icon": "👶", "script": "Čhiŋkšá", "langName": "Лакота", "ttsLang": "en", "ttsText": "Chinksa", "description": "Ребёнок. Дар Вакан-Танка, продолжатель рода." },
+        { "word": "Ате", "icon": "👨", "script": "Até", "langName": "Лакота", "ttsLang": "en", "ttsText": "Ate", "description": "Отец. Наставник, обучающий сына охоте и воинскому пути." }
+      ]
+    }
+  }
+}

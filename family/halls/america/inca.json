@@ -1,0 +1,36 @@
+{
+  "traditionName": "Семья Инков",
+  "essence": "Инкская семья (айлью) — это основа государства Тавантинсуйу. Брак и продолжение рода были не просто частным делом, а государственной обязанностью, освящённой божествами Инти и Пачамамой.",
+  "aspects": {
+    "structure": {
+      "title": "🏠 Структура и Члены Семьи",
+      "terms": [
+        { "word": "Тайта", "icon": "👴", "script": "Tayta", "langName": "Кечуа", "ttsLang": "qu", "ttsText": "Tayta", "description": "Отец, глава айлью. Представляет семью перед государством, распределяет работу." },
+        { "word": "Мама", "icon": "👩", "script": "Mama", "langName": "Кечуа", "ttsLang": "qu", "ttsText": "Mama", "description": "Мать, хранительница домашнего очага. Управляет запасами пищи и одеждой." },
+        { "word": "Чури / Уси", "icon": "👦", "script": "Churi / Usi", "langName": "Кечуа", "ttsLang": "qu", "ttsText": "Churi / Usi", "description": "Сын и дочь. Сыновья наследуют землю, дочери получают приданое." },
+        { "word": "Позиция мужа и жены", "icon": "🚻", "script": "Qhari-warmi", "langName": "Кечуа", "ttsLang": "qu", "ttsText": "Qhari-warmi", "description": "В доме инков мужчина занимает место у входа, женщина — у очага. При ритуалах мужчина справа, женщина слева." }
+      ]
+    },
+    "relations": {
+      "title": "🤝 Отношения и Иерархия",
+      "terms": [
+        { "word": "Айлью", "icon": "🌳", "script": "Ayllu", "langName": "Кечуа", "ttsLang": "qu", "ttsText": "Ayllu", "description": "Большая семья, община. Все члены айлью связаны общим предком и круговой порукой." },
+        { "word": "Айни", "icon": "🤝", "script": "Ayni", "langName": "Кечуа", "ttsLang": "qu", "ttsText": "Ayni", "description": "Закон взаимопомощи. Каждый член айлью обязан помогать сородичам." }
+      ]
+    },
+    "everyday": {
+      "title": "📜 Быт, Ритуалы и Обычаи",
+      "terms": [
+        { "word": "Чакра", "icon": "🌽", "script": "Chakra", "langName": "Кечуа", "ttsLang": "qu", "ttsText": "Chakra", "description": "Земельный надел, выделенный государством айлью." },
+        { "word": "Инти-Райми", "icon": "☀️", "script": "Inti Raymi", "langName": "Кечуа", "ttsLang": "qu", "ttsText": "Inti Raymi", "description": "Праздник Солнца, объединяющий всю семью и род." }
+      ]
+    },
+    "lineage": {
+      "title": "🌳 Родовое Древо и Наследование",
+      "terms": [
+        { "word": "Панака", "icon": "🏛️", "script": "Panaka", "langName": "Кечуа", "ttsLang": "qu", "ttsText": "Panaka", "description": "Царский род, ведущий происхождение от конкретного Сапа Инки." },
+        { "word": "Кипу", "icon": "🧶", "script": "Khipu", "langName": "Кечуа", "ttsLang": "qu", "ttsText": "Khipu", "description": "Узелковое письмо, используемое для записи родословных и государственных реестров." }
+      ]
+    }
+  }
+}

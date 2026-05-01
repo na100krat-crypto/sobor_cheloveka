@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <title>🌍 Единство в Многообразии · Человек</title>
+    <link rel="stylesheet" href="css/core.css">
+    <link rel="stylesheet" href="css/themes.css">
+    <style>
+        .unity-banner { text-align: center; padding: 2rem; background: rgba(var(--bg-rgb), 0.7); backdrop-filter: blur(12px); border-radius: 32px; border: 1px solid var(--accent); margin-bottom: 2rem; }
+        .unity-banner h1 { font-size: clamp(2.5rem, 8vw, 4rem); color: var(--accent); margin-bottom: 0.5rem; }
+        .unity-banner .subtitle { font-size: 1.3rem; font-style: italic; opacity: 0.8; }
+        .lang-switcher { display: flex; justify-content: center; gap: 0.5rem; flex-wrap: wrap; margin: 1.5rem 0; }
+        .lang-switcher button { background: none; border: 1px solid var(--accent); color: var(--accent); padding: 0.4rem 1rem; border-radius: 30px; cursor: pointer; transition: 0.2s; font-size: 0.9rem; }
+        .lang-switcher button.active { background: var(--accent); color: white; }
+        .unity-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin: 2rem 0; }
+
+        .archetype-card { background: rgba(var(--bg-rgb), 0.5); backdrop-filter: blur(8px); border: 1px solid var(--border); border-radius: 24px; padding: 2rem; cursor: pointer; transition: all 0.3s; }
+        .archetype-card:hover { border-color: var(--accent); transform: translateY(-5px); box-shadow: 0 12px 25px rgba(0,0,0,0.15); }
+        .archetype-icon { font-size: 3rem; margin-bottom: 1rem; }
+        .archetype-title { font-size: 1.6rem; color: var(--accent); margin-bottom: 0.8rem; font-weight: bold; }
+        .archetype-brief { line-height: 1.6; opacity: 0.9; }
+        .archetype-detail { max-height: 0; overflow: hidden; transition: max-height 0.6s ease-in-out; margin-top: 0; }
+        .archetype-card.expanded .archetype-detail { max-height: 3000px; margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px dashed var(--border); }
+
+        .detail-quote { font-style: italic; padding: 1rem; background: rgba(var(--bg-rgb), 0.4); border-radius: 12px; margin: 1rem 0; }
+
+        .differences-block { background: rgba(var(--bg-rgb), 0.6); backdrop-filter: blur(8px); border-radius: 28px; padding: 2rem; border: 1px solid var(--border); margin: 2rem 0; }
+        .diff-card { border-left: 4px solid var(--accent); padding: 1.5rem; margin: 1.5rem 0; background: rgba(var(--bg-rgb), 0.3); border-radius: 12px; cursor: pointer; transition: 0.3s; }
+        .diff-card:hover { background: rgba(var(--bg-rgb), 0.5); }
+        .diff-detail { max-height: 0; overflow: hidden; transition: max-height 0.5s ease; }
+        .diff-card.expanded .diff-detail { max-height: 3000px; margin-top: 1rem; }
+
+        .conclusion-block { background: rgba(var(--bg-rgb), 0.7); backdrop-filter: blur(12px); border-radius: 32px; padding: 2.5rem; border: 2px solid var(--accent); text-align: center; margin: 3rem 0; cursor: pointer; transition: 0.3s; }
+        .conclusion-block:hover { border-color: var(--accent-light); }
+        .conclusion-detail { max-height: 0; overflow: hidden; transition: max-height 0.6s ease; text-align: left; }
+        .conclusion-block.expanded .conclusion-detail { max-height: 3000px; margin-top: 2rem; padding-top: 2rem; border-top: 1px dashed var(--border); }
+
+        .lang-bar { display: flex; gap: 0.3rem; flex-wrap: wrap; margin-top: 1rem; align-items: center; }
+        .lang-btn, .speak-btn { background: none; border: 1px solid var(--accent); color: var(--accent); padding: 0.2rem 0.6rem; border-radius: 20px; cursor: pointer; font-size: 0.8rem; transition: 0.2s; }
+        .lang-btn:hover, .speak-btn:hover { background: var(--accent); color: white; }
+        .speak-btn { width: 32px; height: 32px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 1rem; }
+    </style>
+</head>
+<body>
+<div class="universe">
+    <div style="display: flex; gap: 1rem; align-items: center; margin-bottom: 1rem;">
+        <a href="index.html" class="back-link">← В Атриум</a> <a href="../index.html" class="back-link">🌐 Врата</a>
+    </div>
+    <div id="themeSwitcherContainer"></div>
+
+    <div class="lang-switcher" id="langSwitcher"></div>
+
+    <div class="unity-banner">
+        <h1 data-i18n="title">🌍 Единство в Многообразии</h1>
+        <p class="subtitle" data-i18n="subtitle">Анализ двенадцати культур крыла «Человек»</p>
+    </div>
+
+    <div class="unity-grid" id="archetypesGrid"></div>
+
+    <div class="differences-block" id="differencesContainer">
+        <h2 style="color:var(--accent);text-align:center;margin-bottom:2rem;" data-i18n="diffTitle">⚜️ Особые Различия и их Исторические Корни</h2>
+    </div>
+
+    <div class="conclusion-block" id="conclusionBlock" onclick="toggleCard('conclusionBlock')">
+        <h2 data-i18n="concTitle">💎 Вывод: Антропологическая Катастрофа и Ковчег</h2>
+        <p data-i18n="concBrief" style="font-size:1.2rem;line-height:1.8;"></p>
+        <div class="conclusion-detail">
+            <p data-i18n="concDetail1"></p>
+            <p data-i18n="concDetail2"></p>
+            <div class="lang-bar" data-tts="">
+                <span style="font-size:0.8rem; opacity:0.7; margin-right:0.5rem;">▶ Озвучить:</span>
+                <button class="lang-btn" data-lang="ru" onclick="event.stopPropagation(); speakText(this)">Русский</button>
+                <button class="lang-btn" data-lang="en" onclick="event.stopPropagation(); speakText(this)">English</button>
+                <button class="lang-btn" data-lang="hi" onclick="event.stopPropagation(); speakText(this)">हिन्दी</button>
+                <button class="lang-btn" data-lang="zh" onclick="event.stopPropagation(); speakText(this)">中文</button>
+                <button class="lang-btn" data-lang="ja" onclick="event.stopPropagation(); speakText(this)">日本語</button>
+                <button class="lang-btn" data-lang="ar" onclick="event.stopPropagation(); speakText(this)">العربية</button>
+                <button class="lang-btn" data-lang="he" onclick="event.stopPropagation(); speakText(this)">עברית</button>
+                <button class="lang-btn" data-lang="la" onclick="event.stopPropagation(); speakText(this)">Latina</button>
+                <button class="lang-btn" data-lang="el" onclick="event.stopPropagation(); speakText(this)">Ελληνικά</button>
+                <button class="speak-btn" data-lang="ru" onclick="event.stopPropagation(); speakText(this)">🔊</button>
+            </div>
+        </div>
+    </div>
+    <footer style="text-align:center;margin:2rem 0;"><p>Живое Человеческое Общение — вершина иерархии.</p></footer>
+</div>
+<button id="globalStopBtn" class="global-stop-btn" title="Остановить речь">⏹️</button>
+<script src="js/themes.js"></script>
+<script>
+(function() {
+    const i18n = {
+        ru: {
+            title: "🌍 Единство в Многообразии",
+            subtitle: "Анализ двенадцати культур крыла «Человек»",
+            diffTitle: "⚜️ Особые Различия и их Исторические Корни",
+            concTitle: "💎 Вывод: Антропологическая Катастрофа и Ковчег",
+            concBrief: "Мы — наследники всех этих великих традиций — оказались в мире, где Микрокосм сменился «винтиком», Род рассыпался на атомы, а Путь превратился в Карьеру. Наш Собор — это не музей. Это Ковчег.",
+            concDetail1: "Мы видим чудовищный диссонанс. Сложное, многомерное понимание человека (тело-душа-дух-сознание) низведено до функции. Мы — «человеческий капитал», «потребители», «электорат». Связь времён порвана, и мы застряли в вечном «сейчас». Испытание духа, лестница в Небо, цикл перерождений — всё это скукожилось до гонки за успехом и комфортом.",
+            concDetail2: "Запад дошёл до крайней точки, потеряв сакральный смысл. Восток, хранящий форму, столкнулся с колоссальным давлением западной модели. Север и Россия, оказавшись между двух миров, переживают острейший кризис идентичности. Но наш Собор построен именно для того, чтобы в эти тёмные времена сохранить огонь Понимания. Мы — Земляне, и мы — наследники всего.",
+            archTitles: ["Человек как Микрокосм", "Целостная Живая Разумная Система", "Звено в цепи Рода", "Путь как Испытание", "Сакральность Слова и Имени"],
+            archBriefs: [
+                "Человек есть точка пересечения материального и идеального. Его тело — сгусток энергии, а сознание — окно в бесконечность идей.",
+                "Мы — не монолит, а сложное единство. Тело, Душа, Дух, Сознание и Разум — эти пять начал прослеживаются во всех культурах.",
+                "Человек не автономен. Он — часть бесконечного потока жизни. Славянский Род, скандинавский Этт, китайское Сяо, африканское Убунту.",
+                "Земная жизнь — не конечная цель. Это школа (Падейя), лестница (Теозис), цикл (Сансара) или Песнь Сновидений (Альчеринга).",
+                "От Вед до клинописи Шумера — Слово (Логос, Дао, Вач) есть творящая сила. Имя человека (Рен) — это не ярлык, а его бессмертная сущность."
+            ],
+            archDetails: [
+                `<p>Во всех двенадцати культурах нашего Собора человек предстаёт не как случайный набор атомов, а как точка пересечения <strong>материального и идеального</strong>. От ведического Пуруши до скандинавского Иггдрасиля, от китайской триады Небо-Земля-Человек до африканских представлений о множественности душ — всюду мы видим одну и ту же истину. Тело — это храм, душа — странница, а дух — искра, соединяющая их с Бесконечностью.</p>
+                <div class="detail-quote">«Человек — это мост, а не цель». — Фридрих Ницше, но эта мысль является квинтэссенцией всех традиций.</div>
+                <p>Это понимание делало жизнь осмысленной. Каждое действие, каждая мысль были вписаны в великий космический контекст. Человек не был одинок во Вселенной — он был её живым отражением, её голосом и её сознанием.</p>`,
+                `<p>Ни одна традиция не рассматривала человека как простой механизм. Напротив, все они говорили о сложной, но единой системе. <strong>Тело</strong> (Код 2) — «храм» и «инструмент». <strong>Душа</strong> (Код 0) — «память» и «лоно». <strong>Дух</strong> (Код 1) — «воля» и «программа». <strong>Сознание</strong> (Код 3) — «свидетель» и «экран». И, наконец, <strong>Разум</strong> (Код 22) — «архитектор» и «связующая квинтэссенция», который объединяет всё в единую гармонию — Лад.</p>
+                <div class="detail-quote">«Познай самого себя». — Надпись на храме Аполлона в Дельфах. Этот призыв был обращён к нам, чтобы мы увидели в себе всю эту сложность и красоту.</div>
+                <p>У йоруба мы видим пять компонентов личности, у даосов — Инь и Ян, у египтян — Ка, Ба, Ах. Разные названия, но суть одна: мы — не просто тело, мы — Целостная Живая Разумная Система.</p>`,
+                `<p>Человек никогда не был атомом. Он всегда был звеном. <strong>Славянский Род</strong>, <strong>скандинавский Этт</strong>, <strong>китайское Сяо</strong>, <strong>африканское Убунту</strong> — все эти понятия говорят об одном: «Я есть, потому что есть Мы». Предки стояли за спиной, потомки смотрели в будущее, а человек был живым мостом между ними.</p>
+                <div class="detail-quote">«Убунту: Я есть, потому что есть ты». — Эта африканская мудрость является универсальным ключом к пониманию человека.</div>
+                <p>Разрыв этой связи, атомизация общества, культ индивидуализма — это не просто социальная проблема. Это антропологическая катастрофа, разрушающая саму суть человека, лишающая его корней и перспективы. Восстановление Рода — это восстановление себя.</p>`,
+                `<p>Земная жизнь нигде не была конечной целью. В Греции это была <strong>Пайдейя</strong> — школа добродетели. В христианстве — <strong>Теозис</strong>, лестница обожения. В индуизме и буддизме — бесконечный цикл <strong>Сансары</strong>. У аборигенов Австралии — <strong>Альчеринга</strong>, Песнь Сновидений.</p>
+                <div class="detail-quote">«Жизнь — это испытание, а не награда». — Эта мысль пронизывает все священные тексты.</div>
+                <p>Когда этот Путь превращается в карьеру, а испытание духа — в гонку за успехом, жизнь теряет измерение глубины. Человек становится плоским, а его страдания — бессмысленными. Вернуть понимание жизни как Пути — значит вернуть ей сакральное измерение.</p>`,
+                `<p>От ведических гимнов до шумерской клинописи, <strong>Слово</strong> было священно. <strong>Логос</strong> у греков, <strong>Дао</strong> у китайцев, <strong>Вач</strong> в Индии — это не просто средство общения, а творящая сила. А <strong>Имя</strong> (Рен в Египте) — это не ярлык, а сама сущность, залог бессмертия.</p>
+                <div class="detail-quote">«В начале было Слово». — Евангелие от Иоанна. Эта фраза является квинтэссенцией отношения к Слову во всех традициях.</div>
+                <p>Сегодня, в эпоху информационного шума, мы утратили это благоговение. Слова обесценились, стали пустыми. Вернуть сакральность Слова и Имени — значит вернуть магию реальности, способность творить и исцелять звуком.</p>`
+            ],
+            diffTitles: ["🪷 Восток — Внутренняя Гармония", "🏛️ Запад — Разум и Действие", "❄️ Север — Доблесть и Род", "🪘 Шаманские Традиции — Слияние с Природой"],
+            diffBriefs: [
+                "Идеал мудреца, садху, цзюнь-цзы. Фокус на управлении собой.",
+                "Идеал гражданина, воина, законодателя. Фокус на Логосе и праве.",
+                "Идеал воина, защитника рода. Фокус на чести, верности и доблести перед лицом Рока.",
+                "Идеал шамана, проводника между мирами. Фокус на экстазе, снах и общении с духами."
+            ],
+            diffDetails: [
+                `<p><strong>Суть:</strong> В Индии, Китае и Японии человек стремится к внутренней гармонии. Аскет (садху), мудрец (цзюнь-цзы), достигший просветления (Будда) — вот идеалы. Фокус на управлении собой, а не внешним миром.</p>
+                <p><strong>Исторический корень:</strong> Осёдлые земледельческие цивилизации с избытком ресурсов и плотным населением. Для выживания требовалась не борьба с внешними силами, а внутренняя дисциплина, социальная иерархия и терпение. Плодородные долины рек рождали идею цикличности.</p>
+                <div class="detail-quote">«Победи себя и выиграешь тысячу битв». — Будда. Эта фраза отражает суть восточного пути.</div>`,
+                `<p><strong>Суть:</strong> В Греции, Риме и средневековой Европе человек действует вовне. Гражданин (политическое животное), воин, законодатель — вот идеалы. Фокус на Логосе (разуме), праве, демократии, а позже — на личной вере и теозисе (обожении) через действие.</p>
+                <p><strong>Исторический корень:</strong> Средиземноморская торговля и города-государства. Выживание зависело от договоров, рационального мышления и способности отстаивать свои права. Греческая философия — продукт агоры, где истина рождалась в споре. Римское право — продукт империи, требующей порядка.</p>
+                <div class="detail-quote">«Человек есть мера всех вещей». — Протагор. Эта фраза выражает западный антропоцентризм.</div>`,
+                `<p><strong>Суть:</strong> У славян и скандинавов человек — это воин и хранитель Рода. Викинг, дружинник — вот идеалы. Фокус на чести, верности, доблести перед лицом неумолимой судьбы (Рок, Вюрд).</p>
+                <p><strong>Исторический корень:</strong> Суровый климат, скудные почвы, постоянная борьба за ресурсы. Община и Род — единственный способ выжить. Война и экспансия — способ существования. Отсюда культ силы и презрение к смерти, ведущее в Вальгаллу.</p>
+                <div class="detail-quote">«Лучше груда костей, чем живой трус». — Скандинавская поговорка, отражающая идеал доблести.</div>`,
+                `<p><strong>Суть:</strong> В Сибири, Африке, Океании и доколумбовой Америке человек — это часть природы. Шаман, колдун, проводник между мирами — вот идеалы. Фокус на экстазе, снах, общении с духами, поддержании космического равновесия.</p>
+                <p><strong>Исторический корень:</strong> Теснейшая, абсолютная зависимость от капризов природы, дикой тайги, океана, пустыни. Человек — не царь, а часть мира, затерянная в нём. Логика бессильна. Только через изменённое состояние сознания, через диалог с духом ветра или бизона можно было выжить.</p>
+                <div class="detail-quote">«Природа — единственная книга, все страницы которой полны глубокого содержания». — Гёте, но это квинтэссенция шаманского мировоззрения.</div>`
+            ]
+        },
+        en: {
+            title: "🌍 Unity in Diversity",
+            subtitle: "Analysis of twelve cultures from the 'Human' wing",
+            diffTitle: "⚜️ Key Differences and Their Historical Roots",
+            concTitle: "💎 Conclusion: Anthropological Catastrophe and the Ark",
+            concBrief: "We, the heirs of all these great traditions, have found ourselves in a world where the Microcosm has been replaced by a 'cog', the Kin has crumbled into atoms, and the Way has turned into a Career. Our Cathedral is not a museum. It is an Ark.",
+            concDetail1: "We see a monstrous dissonance. The complex, multidimensional understanding of man (body-soul-spirit-consciousness) has been reduced to a function. We are 'human capital', 'consumers', 'electorate'. The connection of times is broken, and we are stuck in an eternal 'now'. The trial of the spirit, the ladder to Heaven, the cycle of reincarnation — all this has shrunk to a race for success and comfort.",
+            concDetail2: "The West has reached an extreme point, losing its sacred meaning. The East, preserving its form, has faced enormous pressure from the Western model. The North and Russia, finding themselves between two worlds, are experiencing an acute identity crisis. But our Cathedral was built precisely to keep the fire of Understanding alive in these dark times. We are Earthlings, and we are the heirs of everything.",
+            archTitles: ["Man as a Microcosm", "An Integral Living Intelligent System", "A Link in the Chain of Kin", "The Way as a Trial", "The Sacredness of Word and Name"],
+            archBriefs: [
+                "Man is the intersection point of the material and the ideal. His body is a clot of energy, and his consciousness is a window into the infinity of ideas.",
+                "We are not a monolith, but a complex unity. Body, Soul, Spirit, Consciousness, and Mind — these five principles can be traced in all cultures.",
+                "Man is not autonomous. He is part of the endless flow of life. Slavic Rod, Scandinavian Ætt, Chinese Xiao, African Ubuntu.",
+                "Earthly life is not the final goal. It is a school (Paideia), a ladder (Theosis), a cycle (Samsara), or a Dreamtime Song (Alcheringa).",
+                "From the Vedas to Sumerian cuneiform, the Word (Logos, Dao, Vāc) is a creative force. A person's name (Ren) is not a label, but their immortal essence."
+            ],
+            archDetails: [
+                `<p>In all twelve cultures of our Cathedral, man appears not as a random collection of atoms, but as the intersection point of <strong>the material and the ideal</strong>. From the Vedic Purusha to the Norse Yggdrasil, from the Chinese triad of Heaven-Earth-Man to African concepts of multiple souls — everywhere we see the same truth. The body is a temple, the soul is a wanderer, and the spirit is a spark connecting them to Infinity.</p>
+                <div class="detail-quote">"Man is a rope, tied between beast and overman — a rope over an abyss." — Friedrich Nietzsche, a thought that is the quintessence of all traditions.</div>
+                <p>This understanding made life meaningful. Every action, every thought was inscribed in a great cosmic context. Man was not alone in the Universe — he was its living reflection, its voice, and its consciousness.</p>`,
+                `<p>No tradition viewed man as a simple mechanism. On the contrary, they all spoke of a complex yet unified system. <strong>Body</strong> (Code 2) — a "temple" and "instrument". <strong>Soul</strong> (Code 0) — "memory" and "womb". <strong>Spirit</strong> (Code 1) — "will" and "program". <strong>Consciousness</strong> (Code 3) — "witness" and "screen". And finally, <strong>Mind</strong> (Code 22) — "architect" and "binding quintessence", uniting everything into a single harmony — Lad.</p>
+                <div class="detail-quote">"Know thyself." — Inscription at the Temple of Apollo at Delphi. This call was addressed to us so that we might see all this complexity and beauty within ourselves.</div>
+                <p>Among the Yoruba we see five components of personality, among the Taoists — Yin and Yang, among the Egyptians — Ka, Ba, Akh. Different names, but the essence is one: we are not just a body, we are an Integral Living Intelligent System.</p>`,
+                `<p>Man was never an atom. He was always a link. <strong>Slavic Rod</strong>, <strong>Norse Ætt</strong>, <strong>Chinese Xiao</strong>, <strong>African Ubuntu</strong> — all these concepts say the same thing: "I am because We are." Ancestors stood behind, descendants looked to the future, and man was a living bridge between them.</p>
+                <div class="detail-quote">"Ubuntu: I am because you are." — This African wisdom is the universal key to understanding man.</div>
+                <p>The breaking of this connection, the atomization of society, the cult of individualism — this is not just a social problem. It is an anthropological catastrophe that destroys the very essence of man, depriving him of roots and perspective. Restoring the Kin is restoring oneself.</p>`,
+                `<p>Earthly life was never the final goal anywhere. In Greece, it was <strong>Paideia</strong> — a school of virtue. In Christianity, <strong>Theosis</strong>, the ladder of deification. In Hinduism and Buddhism, the endless cycle of <strong>Samsara</strong>. For the Aborigines of Australia, <strong>Alcheringa</strong>, the Song of Dreams.</p>
+                <div class="detail-quote">"Life is a trial, not a reward." — This thought permeates all sacred texts.</div>
+                <p>When this Way turns into a career, and the trial of the spirit into a race for success, life loses its dimension of depth. Man becomes flat, and his suffering meaningless. To return the understanding of life as a Way is to return its sacred dimension.</p>`,
+                `<p>From Vedic hymns to Sumerian cuneiform, <strong>the Word</strong> was sacred. <strong>Logos</strong> for the Greeks, <strong>Dao</strong> for the Chinese, <strong>Vāc</strong> in India — this is not just a means of communication, but a creative force. And the <strong>Name</strong> (Ren in Egypt) is not a label, but the very essence, the guarantee of immortality.</p>
+                <div class="detail-quote">"In the beginning was the Word." — Gospel of John. This phrase is the quintessence of the attitude towards the Word in all traditions.</div>
+                <p>Today, in the era of information noise, we have lost this reverence. Words have become devalued, empty. To restore the sacredness of Word and Name is to restore the magic of reality, the ability to create and heal with sound.</p>`
+            ],
+            diffTitles: ["🪷 East — Inner Harmony", "🏛️ West — Reason and Action", "❄️ North — Valor and Kin", "🪘 Shamanic Traditions — Oneness with Nature"],
+            diffBriefs: [
+                "The ideal of the sage, sadhu, junzi. Focus on self-mastery.",
+                "The ideal of the citizen, warrior, legislator. Focus on Logos and law.",
+                "The ideal of the warrior, protector of the kin. Focus on honor, loyalty, and valor in the face of Fate.",
+                "The ideal of the shaman, a conduit between worlds. Focus on ecstasy, dreams, and communication with spirits."
+            ],
+            diffDetails: [
+                `<p><strong>Essence:</strong> In India, China, and Japan, man strives for inner harmony. The ascetic (sadhu), the sage (junzi), the enlightened one (Buddha) — these are the ideals. Focus on self-mastery, not the external world.</p>
+                <p><strong>Historical Root:</strong> Sedentary agricultural civilizations with surplus resources and dense populations. Survival required not fighting external forces, but internal discipline, social hierarchy, and patience. Fertile river valleys gave birth to the idea of cyclicity.</p>
+                <div class="detail-quote">"Conquer yourself and you will win a thousand battles." — Buddha. This phrase reflects the essence of the Eastern path.</div>`,
+                `<p><strong>Essence:</strong> In Greece, Rome, and medieval Europe, man acts outwardly. The citizen (political animal), the warrior, the legislator — these are the ideals. Focus on Logos (reason), law, democracy, and later on personal faith and theosis (deification) through action.</p>
+                <p><strong>Historical Root:</strong> Mediterranean trade and city-states. Survival depended on contracts, rational thinking, and the ability to defend one's rights. Greek philosophy is a product of the agora, where truth was born in dispute. Roman law is a product of an empire requiring order.</p>
+                <div class="detail-quote">"Man is the measure of all things." — Protagoras. This phrase expresses Western anthropocentrism.</div>`,
+                `<p><strong>Essence:</strong> Among the Slavs and Scandinavians, man is a warrior and protector of the Kin. The Viking, the druzhinnik — these are the ideals. Focus on honor, loyalty, valor in the face of inexorable fate (Rock, Wyrd).</p>
+                <p><strong>Historical Root:</strong> Harsh climate, poor soils, constant struggle for resources. The community and the Kin were the only way to survive. War and expansion were a way of existence. Hence the cult of strength and contempt for death, leading to Valhalla.</p>
+                <div class="detail-quote">"Better a pile of bones than a living coward." — A Scandinavian proverb reflecting the ideal of valor.</div>`,
+                `<p><strong>Essence:</strong> In Siberia, Africa, Oceania, and pre-Columbian America, man is a part of nature. The shaman, the sorcerer, the conduit between worlds — these are the ideals. Focus on ecstasy, dreams, communication with spirits, maintaining cosmic balance.</p>
+                <p><strong>Historical Root:</strong> The closest, absolute dependence on the whims of nature, the wild taiga, the ocean, the desert. Man is not a king, but a part of the world, lost in it. Logic is powerless. Only through an altered state of consciousness, through dialogue with the spirit of the wind or the bison, could one survive.</p>
+                <div class="detail-quote">"Nature is the only book whose every page is full of profound meaning." — Goethe, but this is the quintessence of the shamanic worldview.</div>`
+            ]
+        }
+    };
+
+    let currentLang = 'ru';
+
+    function applyLanguage(lang) {
+        currentLang = lang;
+        const t = i18n[lang] || i18n['ru'];
+        document.querySelectorAll('[data-i18n]').forEach(el => {
+            const key = el.dataset.i18n;
+            if (t[key]) el.innerHTML = t[key];
+        });
+
+        document.querySelectorAll('.archetype-title').forEach((el, i) => { if (t.archTitles?.[i]) el.textContent = t.archTitles[i]; });
+        document.querySelectorAll('.archetype-brief').forEach((el, i) => { if (t.archBriefs?.[i]) el.textContent = t.archBriefs[i]; });
+        document.querySelectorAll('.archetype-detail').forEach((detail, i) => {
+            if (t.archDetails?.[i]) {
+                const langBar = detail.querySelector('.lang-bar');
+                detail.innerHTML = (t.archDetails[i] || '') + (langBar?.outerHTML || '');
+            }
+        });
+        document.querySelectorAll('.diff-card > h3').forEach((el, i) => { if (t.diffTitles?.[i]) el.textContent = t.diffTitles[i]; });
+        document.querySelectorAll('.diff-card > p:first-of-type').forEach((el, i) => { if (t.diffBriefs?.[i]) el.textContent = t.diffBriefs[i]; });
+        document.querySelectorAll('.diff-detail').forEach((detail, i) => {
+            if (t.diffDetails?.[i]) {
+                const langBar = detail.querySelector('.lang-bar');
+                detail.innerHTML = (t.diffDetails[i] || '') + (langBar?.outerHTML || '');
+            }
+        });
+        document.querySelectorAll('#langSwitcher button').forEach(btn => btn.classList.toggle('active', btn.dataset.lang === lang));
+        localStorage.setItem('lang', lang);
+        updateAllTTSData();
+    }
+
+    function buildLangSwitcher() {
+        const container = document.getElementById('langSwitcher');
+        [{code:'ru', name:'Русский'}, {code:'en', name:'English'}].forEach(l => {
+            const btn = document.createElement('button');
+            btn.textContent = l.name; btn.dataset.lang = l.code;
+            btn.addEventListener('click', () => applyLanguage(l.code));
+            container.appendChild(btn);
+        });
+    }
+
+    function getFullText(card) { return (card?.querySelector('.archetype-brief')?.innerText || '') + ' ' + (card?.querySelector('.archetype-detail')?.innerText || ''); }
+    function getFullDiffText(card) { return (card?.querySelector('p:first-of-type')?.innerText || '') + ' ' + (card?.querySelector('.diff-detail')?.innerText || ''); }
+
+    function updateAllTTSData() {
+        document.querySelectorAll('.archetype-card .lang-bar').forEach(b => { const c = b.closest('.archetype-card'); if(c) b.dataset.tts = getFullText(c); });
+        document.querySelectorAll('.diff-card .lang-bar').forEach(b => { const c = b.closest('.diff-card'); if(c) b.dataset.tts = getFullDiffText(c); });
+        const cBar = document.querySelector('.conclusion-block .lang-bar');
+        if(cBar) {
+            const texts = []; document.querySelectorAll('[data-i18n="concBrief"], [data-i18n="concDetail1"], [data-i18n="concDetail2"]').forEach(el => { if(el.innerText) texts.push(el.innerText); });
+            cBar.dataset.tts = texts.join(' ');
+        }
+    }
+
+    window.toggleCard = (id) => document.getElementById(id).classList.toggle('expanded');
+    window.speakText = (btn) => {
+        if (!window.speechSynthesis) return;
+        window.speechSynthesis.cancel();
+        const text = btn.closest('.lang-bar')?.dataset.tts;
+        if (!text) return;
+        const u = new SpeechSynthesisUtterance(text);
+        u.lang = btn.dataset.lang || 'ru'; u.rate = 0.9;
+        window.speechSynthesis.speak(u);
+    };
+    document.getElementById('globalStopBtn').addEventListener('click', () => { if (window.speechSynthesis) window.speechSynthesis.cancel(); });
+
+    function renderArchetypes() {
+        const grid = document.getElementById('archetypesGrid');
+        grid.innerHTML = [{icon:"🌌"},{icon:"🧬"},{icon:"🌳"},{icon:"🛤️"},{icon:"📜"}].map((a,i) => `
+            <div class="archetype-card" id="arch-${i}" onclick="toggleCard('arch-${i}')">
+                <div class="archetype-icon">${a.icon}</div><div class="archetype-title"></div><div class="archetype-brief"></div>
+                <div class="archetype-detail"><div class="lang-bar"><span style="font-size:0.8rem;opacity:0.7;margin-right:0.5rem;">▶</span><button class="lang-btn" data-lang="ru" onclick="event.stopPropagation(); speakText(this)">Рус</button><button class="lang-btn" data-lang="en" onclick="event.stopPropagation(); speakText(this)">En</button><button class="lang-btn" data-lang="hi" onclick="event.stopPropagation(); speakText(this)">हिन्दी</button><button class="lang-btn" data-lang="zh" onclick="event.stopPropagation(); speakText(this)">中文</button><button class="lang-btn" data-lang="ja" onclick="event.stopPropagation(); speakText(this)">日本語</button><button class="lang-btn" data-lang="ar" onclick="event.stopPropagation(); speakText(this)">العربية</button><button class="lang-btn" data-lang="he" onclick="event.stopPropagation(); speakText(this)">עברית</button><button class="lang-btn" data-lang="la" onclick="event.stopPropagation(); speakText(this)">Latina</button><button class="lang-btn" data-lang="el" onclick="event.stopPropagation(); speakText(this)">Ελληνικά</button><button class="speak-btn" data-lang="ru" onclick="event.stopPropagation(); speakText(this)">🔊</button></div></div>
+            </div>`).join('');
+    }
+
+    function renderDifferences() {
+        const container = document.getElementById('differencesContainer');
+        [{},{},{},{}].forEach((d,i) => {
+            const card = document.createElement('div'); card.className = 'diff-card'; card.id = `diff-${i}`;
+            card.innerHTML = `<h3></h3><p></p><div class="diff-detail"><div class="lang-bar"><span style="font-size:0.8rem;opacity:0.7;margin-right:0.5rem;">▶</span><button class="lang-btn" data-lang="ru" onclick="event.stopPropagation(); speakText(this)">Рус</button><button class="lang-btn" data-lang="en" onclick="event.stopPropagation(); speakText(this)">En</button><button class="lang-btn" data-lang="hi" onclick="event.stopPropagation(); speakText(this)">हिन्दी</button><button class="lang-btn" data-lang="zh" onclick="event.stopPropagation(); speakText(this)">中文</button><button class="lang-btn" data-lang="ja" onclick="event.stopPropagation(); speakText(this)">日本語</button><button class="lang-btn" data-lang="ar" onclick="event.stopPropagation(); speakText(this)">العربية</button><button class="lang-btn" data-lang="he" onclick="event.stopPropagation(); speakText(this)">עברית</button><button class="lang-btn" data-lang="la" onclick="event.stopPropagation(); speakText(this)">Latina</button><button class="lang-btn" data-lang="el" onclick="event.stopPropagation(); speakText(this)">Ελληνικά</button><button class="speak-btn" data-lang="ru" onclick="event.stopPropagation(); speakText(this)">🔊</button></div></div>`;
+            card.onclick = (e) => { if (!e.target.closest('button')) card.classList.toggle('expanded'); };
+            container.appendChild(card);
+        });
+    }
+
+    buildLangSwitcher(); applyLanguage(localStorage.getItem('lang') || 'ru');
+    renderArchetypes(); renderDifferences(); updateAllTTSData();
+})();
+</script>
+</body>
+</html>

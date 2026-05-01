@@ -1,0 +1,40 @@
+{
+  "traditionName": "Акан",
+  "essence": "Человек рождается с душой (кра), связанной с днём недели. Его характер и судьба определяются этой связью. Жизнь — поддержание гармонии между видимым и невидимым мирами, почитание предков и верховного бога Ньяме.",
+  "originStory": "Верховный бог Ньяме (Оньянкопон) создал мир и первых людей. Сначала люди жили рядом с ним на небе, но потом были спущены на землю. Каждый человек получает кра — душу, которая приходит от Ньяме и возвращается к нему после смерти. День недели, в который родился человек, определяет его кра и налагает отпечаток на всю жизнь.",
+  "aspects": {
+    "general": {
+      "title": "Человек в целом",
+      "terms": [
+        { "word": "Ньяме", "icon": "☀️", "script": "Nyame", "langName": "Акан", "ttsLang": "ak", "ttsText": "Nyame", "description": "Верховный бог-творец, всеведущий и всемогущий." },
+        { "word": "Кра", "icon": "🕊️", "script": "Kra", "langName": "Акан", "ttsLang": "ak", "ttsText": "Kra", "description": "Душа, жизненная сила, получаемая от Ньяме в день рождения." },
+        { "word": "Сунсум", "icon": "👤", "script": "Sunsum", "langName": "Акан", "ttsLang": "ak", "ttsText": "Sunsum", "description": "Дух, характер, индивидуальность, формируемая отцом." },
+        { "word": "Нторо", "icon": "🧬", "script": "Ntoro", "langName": "Акан", "ttsLang": "ak", "ttsText": "Ntoro", "description": "Духовная субстанция, передаваемая от отца к детям." },
+        { "word": "Могья", "icon": "🩸", "script": "Mogya", "langName": "Акан", "ttsLang": "ak", "ttsText": "Mogya", "description": "Кровь, передаваемая от матери. Связывает с родом." },
+        { "word": "Абасом", "icon": "🌿", "script": "Abosom", "langName": "Акан", "ttsLang": "ak", "ttsText": "Abosom", "description": "Божества-посредники, духи рек, гор и деревьев." }
+      ]
+    },
+    "male": {
+      "title": "Мужской аспект",
+      "terms": [
+        { "word": "Охен", "icon": "👑", "script": "Ohene", "langName": "Акан", "ttsLang": "ak", "ttsText": "Ohene", "description": "Царь, вождь. Священная фигура, посредник между людьми и предками." },
+        { "word": "Окомфо", "icon": "🔮", "script": "Okomfo", "langName": "Акан", "ttsLang": "ak", "ttsText": "Okomfo", "description": "Жрец, одержимый божеством (абосом) и прорицающий его волю." }
+      ]
+    },
+    "female": {
+      "title": "Женский аспект",
+      "terms": [
+        { "word": "Асасе Йаа", "icon": "🌍", "script": "Asase Yaa", "langName": "Акан", "ttsLang": "ak", "ttsText": "Asase Yaa", "description": "Богиня Земли, мать всего живого. Её день — четверг." },
+        { "word": "Охемаа", "icon": "👸", "script": "Ohemaa", "langName": "Акан", "ttsLang": "ak", "ttsText": "Ohemaa", "description": "Царица-мать, обладающая огромным авторитетом." }
+      ]
+    },
+    "childParent": {
+      "title": "Ребёнок и Родитель",
+      "terms": [
+        { "word": "Аба", "icon": "👶", "script": "Aba", "langName": "Акан", "ttsLang": "ak", "ttsText": "Aba", "description": "Ребёнок, рождённый в четверг." },
+        { "word": "Кваси", "icon": "👦", "script": "Kwasi", "langName": "Акан", "ttsLang": "ak", "ttsText": "Kwasi", "description": "Мальчик, рождённый в воскресенье." },
+        { "word": "Аджоа", "icon": "👧", "script": "Adwoa", "langName": "Акан", "ttsLang": "ak", "ttsText": "Adwoa", "description": "Девочка, рождённая в понедельник." }
+      ]
+    }
+  }
+}

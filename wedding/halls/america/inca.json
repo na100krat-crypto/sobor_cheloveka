@@ -1,0 +1,45 @@
+{
+  "traditionName": "Свадьба Инков",
+  "essence": "Брак у инков (вайну) — это государственное и религиозное таинство. Он скреплялся обменом сандалиями и благословением Сапа Инки (для знати) или кураки. Цель — служение Империи, продолжение рода и гармония с Пачамамой.",
+  "originStory": "Инкские свадебные обряды описаны в хрониках Гарсиласо де ла Веги и других. Массовые свадьбы проводились ежегодно под эгидой Сапа Инки. Великая свадьба Сапа Инки Пачакутека с Мама Анаварке (XV в.) стала образцом. Дары включали ткани кумби, лам, золото, серебро и землю.",
+  "aspects": {
+    "sacred": {
+      "title": "💞 Сакральная Суть",
+      "terms": [
+        { "word": "Вайну", "icon": "💍", "script": "Wayñu", "langName": "Кечуа", "ttsLang": "qu", "ttsText": "Wayñu", "ttsFallback": "Waynu", "description": "Брак. Священное соединение, угодное Инти и Пачамаме." },
+        { "word": "Любовь (Мунай)", "icon": "❤️", "script": "Munakuy", "langName": "Кечуа", "ttsLang": "qu", "ttsText": "Munakuy", "ttsFallback": "Munakuy", "description": "Любовь, нежность, желание. В браке проявляется через заботу и взаимопомощь (айни)." },
+        { "word": "Свобода (Киспикай)", "icon": "🕊️", "script": "Qispikay", "langName": "Кечуа", "ttsLang": "qu", "ttsText": "Qispikay", "ttsFallback": "Qispikay", "description": "Свобода. Государство поощряло браки, но выбор часто был за молодыми." },
+        { "word": "Отношение (Тинку)", "icon": "🤝", "script": "T'inku", "langName": "Кечуа", "ttsLang": "qu", "ttsText": "T'inku", "ttsFallback": "Tinku", "description": "Встреча, соединение. Брак — это тинку двух родов." },
+        { "word": "Ответственность (Руана)", "icon": "⚖️", "script": "Ruana", "langName": "Кечуа", "ttsLang": "qu", "ttsText": "Ruana", "ttsFallback": "Ruana", "description": "Долг. Муж — земледелец и воин (пурух), жена — ткачиха и хранительница дома." }
+      ]
+    },
+    "preparation": {
+      "title": "🪞 Путь и Подготовка",
+      "terms": [
+        { "word": "Возраст", "icon": "📅", "script": "Wata", "langName": "Кечуа", "ttsLang": "qu", "ttsText": "Wata", "ttsFallback": "Wata", "description": "Девушек выдавали замуж с 16–20 лет, юношей женили с 20–25 лет." },
+        { "word": "Сервинакуй", "icon": "💬", "script": "Sirwinakuy", "langName": "Кечуа", "ttsLang": "qu", "ttsText": "Sirwinakuy", "ttsFallback": "Sirwinakuy", "description": "Пробный брак. Пара жила вместе до официальной свадьбы, проверяя совместимость." },
+        { "word": "Курака", "icon": "👴", "script": "Kuraka", "langName": "Кечуа", "ttsLang": "qu", "ttsText": "Kuraka", "ttsFallback": "Kuraka", "description": "Местный вождь. Давал разрешение на брак и проводил церемонию." },
+        { "word": "Айлью", "icon": "🌳", "script": "Ayllu", "langName": "Кечуа", "ttsLang": "qu", "ttsText": "Ayllu", "ttsFallback": "Ayllu", "description": "Община, род. Брак внутри айлью был запрещён." }
+      ]
+    },
+    "ritual": {
+      "title": "🎭 Священное Действо",
+      "terms": [
+        { "word": "Жених", "icon": "🤵", "script": "Qhari", "langName": "Кечуа", "ttsLang": "qu", "ttsText": "Qhari", "ttsFallback": "Qhari", "description": "Одевался в тунику (унку) и плащ (яколья)." },
+        { "word": "Невеста", "icon": "👰", "script": "Warmi", "langName": "Кечуа", "ttsLang": "qu", "ttsText": "Warmi", "ttsFallback": "Warmi", "description": "Наряд — платье (анаку) и накидка (льиклья). Серебряные украшения (тупу)." },
+        { "word": "Супруги", "icon": "💑", "script": "Qusa-Warmi", "langName": "Кечуа", "ttsLang": "qu", "ttsText": "Qusa-Warmi", "ttsFallback": "Qusa-Warmi", "description": "Муж и жена." },
+        { "word": "Вильяк Уму", "icon": "🧙", "script": "Willaq Umu", "langName": "Кечуа", "ttsLang": "qu", "ttsText": "Willaq Umu", "ttsFallback": "Willaq Umu", "description": "Верховный жрец (для знати) или местный жрец. Проводил обряд." },
+        { "word": "Обмен сандалиями", "icon": "👟", "script": "Usuta", "langName": "Кечуа", "ttsLang": "qu", "ttsText": "Usuta", "ttsFallback": "Usuta", "description": "Кульминация: молодые обмениваются сандалиями, символизируя совместный путь." },
+        { "word": "Пир (Микхуй)", "icon": "🍖", "script": "Mikhuy", "langName": "Кечуа", "ttsLang": "qu", "ttsText": "Mikhuy", "ttsFallback": "Mikhuy", "description": "Угощение: кукуруза, картофель, мясо ламы, чича (кукурузное пиво)." }
+      ]
+    },
+    "fruits": {
+      "title": "🌳 Плоды Лада",
+      "terms": [
+        { "word": "Айлью", "icon": "🏠", "script": "Ayllu", "langName": "Кечуа", "ttsLang": "qu", "ttsText": "Ayllu", "ttsFallback": "Ayllu", "description": "Община. Брак создаёт новую ячейку айлью." },
+        { "word": "Вава", "icon": "👶", "script": "Wawa", "langName": "Кечуа", "ttsLang": "qu", "ttsText": "Wawa", "ttsFallback": "Wawa", "description": "Ребёнок. Будущий подданный Империи." },
+        { "word": "Чакра", "icon": "🌽", "script": "Chakra", "langName": "Кечуа", "ttsLang": "qu", "ttsText": "Chakra", "ttsFallback": "Chakra", "description": "Земельный надел. Выделялся молодой семье государством." }
+      ]
+    }
+  }
+}

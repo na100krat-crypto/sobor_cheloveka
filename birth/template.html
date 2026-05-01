@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <title>🏠 Собор Человека · Зал Семьи</title>
+    <link rel="stylesheet" href="css/core.css">
+    <link rel="stylesheet" href="css/themes.css">
+    <style>
+        .tradition-player {
+            margin-top: 1.8rem; padding-top: 1.2rem; border-top: 1px dashed var(--border);
+        }
+        .audio-control-btn {
+            background: none; border: 1.5px solid var(--accent); color: var(--accent);
+            width: 36px; height: 36px; border-radius: 50%; font-size: 1rem; cursor: pointer;
+            transition: 0.2s; display: inline-flex; align-items: center; justify-content: center;
+        }
+        .audio-control-btn:hover { background: var(--accent); color: white; }
+        .audio-control-btn:active { transform: scale(0.95); }
+        #volumeSlider {
+            -webkit-appearance: none; appearance: none; height: 5px; background: var(--border);
+            border-radius: 5px; outline: none;
+        }
+        #volumeSlider::-webkit-slider-thumb {
+            -webkit-appearance: none; width: 16px; height: 16px; border-radius: 50%;
+            background: var(--accent); cursor: pointer; border: 2px solid white;
+        }
+        .term-icon { margin-right: 0.4rem; font-size: 1.3rem; vertical-align: middle; }
+    </style>
+</head>
+<body>
+    <div class="universe">
+        <div style="display: flex; gap: 1rem; align-items: center;">
+            <a href="index.html" class="back-link">← В Атриум</a>
+            <a href="../index.html" class="back-link">🌐 Врата</a>
+        </div>
+        <div id="themeSwitcherContainer"></div>
+        <div class="hall-container">
+            <aside class="sidebar">
+                <h3 id="cultureTitle">...</h3>
+                <div id="cultureDesc" style="margin-bottom: 0.5rem; font-style: italic;"></div>
+                <div id="cultureSummary" class="summary-block">
+                    <div class="summary-header"><span>📖</span><span>Общая Суть</span><span style="margin-left: auto; font-size: 0.8rem;">▼</span></div>
+                    <div class="summary-content"></div>
+                </div>
+                <ul class="aspect-nav" id="aspectNav">
+                    <li><a href="#structure">🏠 Структура и Члены Семьи</a></li>
+                    <li><a href="#relations">🤝 Отношения и Иерархия</a></li>
+                    <li><a href="#everyday">📜 Быт, Ритуалы и Обычаи</a></li>
+                    <li><a href="#lineage">🌳 Родовое Древо и Наследование</a></li>
+                </ul>
+                <div id="traditionEssence" class="essence-block"></div>
+                <div id="traditionOriginStory" class="origin-story-block">
+                    <div class="summary-header"><span>📜</span><span>Сказание о Семье</span><span style="margin-left: auto; font-size: 0.8rem;">▼</span></div>
+                    <div class="summary-content"></div>
+                </div>
+                <div class="tradition-player" id="traditionPlayer">
+                    <div style="display: flex; align-items: center; gap: 0.8rem; margin-bottom: 0.8rem;">
+                        <span style="font-size: 1.4rem;">🎵</span>
+                        <span style="font-weight: 500; color: var(--accent);" id="playingTrackName">Тишина</span>
+                    </div>
+                    <audio id="bgAudio" loop style="display: none;"></audio>
+                    <div style="display: flex; gap: 0.5rem; align-items: center;">
+                        <button id="playPauseBtn" class="audio-control-btn" title="Воспроизвести / Пауза">▶️</button>
+                        <button id="stopAudioBtn" class="audio-control-btn" title="Остановить">⏹️</button>
+                        <input type="range" id="volumeSlider" min="0" max="1" step="0.05" value="0.4" style="flex: 1;">
+                    </div>
+                </div>
+            </aside>
+            <main class="content" id="hallContent"></main>
+        </div>
+        <footer><p>Живое Человеческое Общение — вершина иерархии.</p></footer>
+    </div>
+    <button id="globalStopBtn" class="global-stop-btn" title="Остановить речь">⏹️</button>
+    <script src="js/themes.js"></script>
+    <script src="js/player.js"></script>
+    <script src="js/hall.js"></script>
+</body>
+</html>

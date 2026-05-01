@@ -1,0 +1,36 @@
+{
+  "traditionName": "Семья Ацтеков",
+  "essence": "Ацтекская семья — это ядро кальпулли (общины). Брак и продолжение рода — священный долг перед богами и государством. Мужчина — воин и земледелец, женщина — хранительница очага и мать будущих воинов.",
+  "aspects": {
+    "structure": {
+      "title": "🏠 Структура и Члены Семьи",
+      "terms": [
+        { "word": "Татли", "icon": "👴", "script": "Tahtli", "langName": "Науатль", "ttsLang": "es", "ttsText": "Tahtli", "description": "Отец, глава семьи. Его долг — воспитать сыновей воинами и защитниками." },
+        { "word": "Нантли", "icon": "👩", "script": "Nantli", "langName": "Науатль", "ttsLang": "es", "ttsText": "Nantli", "description": "Мать. Хранительница очага и воспитательница дочерей." },
+        { "word": "Телпочтли / Ичпочтли", "icon": "👦", "script": "Telpochtli / Ichpochtli", "langName": "Науатль", "ttsLang": "es", "ttsText": "Telpochtli / Ichpochtli", "description": "Сын и дочь. Мальчики с 6 лет поступали в школы (тельпочкалли), девочки обучались дома." },
+        { "word": "Позиция мужа и жены", "icon": "🚻", "script": "Ininamictli", "langName": "Науатль", "ttsLang": "es", "ttsText": "Ininamictli", "description": "При публичных церемониях мужчина стоит справа, женщина — слева. Дома мужское место — у входа, женское — у очага." }
+      ]
+    },
+    "relations": {
+      "title": "🤝 Отношения и Иерархия",
+      "terms": [
+        { "word": "Кальпулли", "icon": "🏘️", "script": "Calpulli", "langName": "Науатль", "ttsLang": "es", "ttsText": "Calpulli", "description": "Община, большая семья. Все члены кальпулли связаны общим предком и круговой порукой." },
+        { "word": "Тлакауэ", "icon": "⚖️", "script": "Tlacahuē", "langName": "Науатль", "ttsLang": "es", "ttsText": "Tlacahuē", "description": "Почитание старших. Строгая иерархия: младшие беспрекословно слушаются старших." }
+      ]
+    },
+    "everyday": {
+      "title": "📜 Быт, Ритуалы и Обычаи",
+      "terms": [
+        { "word": "Тлекуиль", "icon": "🔥", "script": "Tlecuil", "langName": "Науатль", "ttsLang": "es", "ttsText": "Tlecuil", "description": "Домашний очаг, центр жизни ацтекского дома." },
+        { "word": "Ицкуинтли", "icon": "🐕", "script": "Itzcuintli", "langName": "Науатль", "ttsLang": "es", "ttsText": "Itzcuintli", "description": "Собака, верный спутник семьи и проводник душ в загробный мир." }
+      ]
+    },
+    "lineage": {
+      "title": "🌳 Родовое Древо и Наследование",
+      "terms": [
+        { "word": "Пилли", "icon": "👑", "script": "Pilli", "langName": "Науатль", "ttsLang": "es", "ttsText": "Pilli", "description": "Знатный род. Наследство и титулы передаются по мужской линии." },
+        { "word": "Тоналаматль", "icon": "📜", "script": "Tonalamatl", "langName": "Науатль", "ttsLang": "es", "ttsText": "Tonalamatl", "description": "Книга судеб, в которой записывались гороскопы членов семьи." }
+      ]
+    }
+  }
+}

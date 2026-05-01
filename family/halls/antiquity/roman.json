@@ -1,0 +1,40 @@
+{
+  "traditionName": "Римская семья (Фамилия)",
+  "essence": "Римская фамилия — это юридическая и сакральная единица во главе с paterfamilias, обладавшим абсолютной властью (patria potestas). Цель семьи — служение роду (генс), государству и богам, умножение славы и добродетели (virtus).",
+  "originStory": "От Ромула, первого царя, до падения Империи, семья была опорой Рима. Законы XII таблиц закрепили власть отца. Имена трёх ветвей рода Корнелиев, Сципионов и Лентулов, гремели в веках. Матроны, такие как Корнелия, мать Гракхов, были образцами добродетели. Домашний культ ларов и пенатов объединял семью. Атрий с imagines maiorum (восковые маски предков) напоминал о славе и долге. Римское гражданство и семейные ценности были неразделимы.",
+  "aspects": {
+    "structure": {
+      "title": "🏠 Структура и Члены Семьи",
+      "terms": [
+        { "word": "Позиция мужа и жены", "icon": "🚻", "script": "Locus mariti et uxoris", "langName": "Латынь", "ttsLang": "la", "ttsText": "Locus mariti et uxoris", "description": "В римском доме во время пира муж возлежал на почётном месте (lectus medius), жена — рядом, но на менее почётном. В процессиях мужчина шёл справа, женщина слева. Зритель видит зеркально." },
+        { "word": "Paterfamilias", "icon": "👴", "script": "Paterfamilias", "langName": "Латынь", "ttsLang": "la", "ttsText": "Paterfamilias", "description": "Отец семейства, обладающий властью жизни и смерти (ius vitae necisque) над членами фамилии до самой своей смерти." },
+        { "word": "Materfamilias", "icon": "👩", "script": "Materfamilias", "langName": "Латынь", "ttsLang": "la", "ttsText": "Materfamilias", "description": "Мать семейства, матрона. Управляла домом, руководила рабами, пряла шерсть. В отличие от гречанок, пользовалась уважением и могла появляться в обществе." },
+        { "word": "Filius / Filia", "icon": "👦", "script": "Filius / Filia", "langName": "Латынь", "ttsLang": "la", "ttsText": "Filius / Filia", "description": "Сын и дочь. Получали имя на 8-й день (девочки) или 9-й день (мальчики). Дочь до замужества называлась по родовому имени отца (Юлия, Корнелия)." }
+      ]
+    },
+    "relations": {
+      "title": "🤝 Отношения и Иерархия",
+      "terms": [
+        { "word": "Patria potestas", "icon": "⚖️", "script": "Patria potestas", "langName": "Латынь", "ttsLang": "la", "ttsText": "Patria potestas", "description": "Отцовская власть, основа римской семьи. Включала право на жизнь, смерть, продажу в рабство, наказание." },
+        { "word": "Gens", "icon": "🌳", "script": "Gens", "langName": "Латынь", "ttsLang": "la", "ttsText": "Gens", "description": "Род, клан. Все, носящие одно родовое имя (номен), — члены одного gens. Имели общие культы и родовые земли." },
+        { "word": "Pietas", "icon": "🙏", "script": "Pietas", "langName": "Латынь", "ttsLang": "la", "ttsText": "Pietas", "description": "Благочестие, чувство долга перед богами, родиной и семьёй. Эней, выносящий отца из горящей Трои, — символ римской pietas." },
+        { "word": "Hospitium", "icon": "🤝", "script": "Hospitium", "langName": "Латынь", "ttsLang": "la", "ttsText": "Hospitium", "description": "Гостеприимство, институт, аналогичный греческой филоксении. Связывал семьи на протяжении поколений." }
+      ]
+    },
+    "everyday": {
+      "title": "📜 Быт, Ритуалы и Обычаи",
+      "terms": [
+        { "word": "Lares / Penates", "icon": "🗿", "script": "Lares / Penates", "langName": "Латынь", "ttsLang": "la", "ttsText": "Lares / Penates", "description": "Домашние божества. Лары — духи предков, охраняющие дом. Пенаты — божества кладовой, отвечающие за изобилие. Им приносили жертвы ежедневно." },
+        { "word": "Toga virilis", "icon": "🎓", "script": "Toga virilis", "langName": "Латынь", "ttsLang": "la", "ttsText": "Toga virilis", "description": "Мужская тога, которую юноша надевал в 14-16 лет. С этого момента он становился полноправным гражданином." }
+      ]
+    },
+    "lineage": {
+      "title": "🌳 Родовое Древо и Наследование",
+      "terms": [
+        { "word": "Imagines maiorum", "icon": "🎭", "script": "Imagines maiorum", "langName": "Латынь", "ttsLang": "la", "ttsText": "Imagines maiorum", "description": "Восковые маски предков, хранившиеся в атрии. Во время похорон их надевали актёры, идущие за гробом, напоминая о славе рода." },
+        { "word": "Hereditas", "icon": "📜", "script": "Hereditas", "langName": "Латынь", "ttsLang": "la", "ttsText": "Hereditas", "description": "Наследство. Переходило в первую очередь к сыновьям. Дочери получали приданое и исключались из агнатического родства." },
+        { "word": "Manumissio", "icon": "🕊️", "script": "Manumissio", "langName": "Латынь", "ttsLang": "la", "ttsText": "Manumissio", "description": "Отпущение раба на волю. Вольноотпущенники принимали родовое имя бывшего хозяина и становились его клиентами, расширяя влияние семьи." }
+      ]
+    }
+  }
+}

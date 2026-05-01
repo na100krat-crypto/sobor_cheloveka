@@ -1,0 +1,44 @@
+{
+  "traditionName": "Дзэн-буддийская свадьба",
+  "essence": "Дзэнская свадьба — это тихое, созерцательное таинство, где союз скрепляется не пышными ритуалами, а внутренним принятием и обетами в духе «ити-го ити-э» (каждая встреча — единственная). Цель — совместный путь к просветлению.",
+  "originStory": "Влияние дзэн-буддизма на свадебные обряды проявилось в эпоху Камакура. Церемонии проводились в дзэнских храмах, отличались строгостью и простотой. Легендарная свадьба монаха Иккю (XV в.) с его возлюбленной — символ дзэнской свободы от условностей. Дары были скромными: книги, благовония, предметы для чайной церемонии.",
+  "aspects": {
+    "sacred": {
+      "title": "💞 Сакральная Суть",
+      "terms": [
+        { "word": "Ити-го ити-э", "icon": "🍵", "script": "一期一会", "langName": "Японский", "ttsLang": "ja", "ttsText": "一期一会", "ttsFallback": "Ichigo ichie", "description": "«Одна встреча, одна возможность». Брак — это неповторимый момент, который нужно прожить осознанно." },
+        { "word": "Любовь (Ай)", "icon": "❤️", "script": "愛", "langName": "Японский", "ttsLang": "ja", "ttsText": "愛", "ttsFallback": "Ai", "description": "В дзэн — это сострадательное приятие, лишённое эгоистической привязанности." },
+        { "word": "Свобода (Дзию)", "icon": "🕊️", "script": "自由", "langName": "Японский", "ttsLang": "ja", "ttsText": "自由", "ttsFallback": "Jiyu", "description": "Свобода от иллюзий. Брак не сковывает, а помогает пробудиться." },
+        { "word": "Отношение (Эн)", "icon": "🤝", "script": "縁", "langName": "Японский", "ttsLang": "ja", "ttsText": "縁", "ttsFallback": "En", "description": "Кармическая связь. Встреча супругов не случайна." },
+        { "word": "Ответственность (Гири)", "icon": "⚖️", "script": "義理", "langName": "Японский", "ttsLang": "ja", "ttsText": "義理", "ttsFallback": "Giri", "description": "Долг, который принимается осознанно, без привязанности к результату." }
+      ]
+    },
+    "preparation": {
+      "title": "🪞 Путь и Подготовка",
+      "terms": [
+        { "word": "Возраст", "icon": "📅", "script": "年齢", "langName": "Японский", "ttsLang": "ja", "ttsText": "年齢", "ttsFallback": "Nenrei", "description": "Духовная зрелость важнее возраста." },
+        { "word": "Дзадзэн", "icon": "🧘", "script": "座禅", "langName": "Японский", "ttsLang": "ja", "ttsText": "座禅", "ttsFallback": "Zazen", "description": "Совместная медитация перед церемонией." },
+        { "word": "Роси", "icon": "🧙", "script": "老師", "langName": "Японский", "ttsLang": "ja", "ttsText": "老師", "ttsFallback": "Roshi", "description": "Дзэнский мастер, дающий благословение." },
+        { "word": "Чайная церемония", "icon": "🍵", "script": "茶道", "langName": "Японский", "ttsLang": "ja", "ttsText": "茶道", "ttsFallback": "Sado", "description": "Часто сопровождает дзэнскую свадьбу как символ гармонии и уважения." }
+      ]
+    },
+    "ritual": {
+      "title": "🎭 Священное Действо",
+      "terms": [
+        { "word": "Жених", "icon": "🤵", "script": "新郎", "langName": "Японский", "ttsLang": "ja", "ttsText": "新郎", "ttsFallback": "Shinro", "description": "Одежды простые, тёмных тонов." },
+        { "word": "Невеста", "icon": "👰", "script": "新婦", "langName": "Японский", "ttsLang": "ja", "ttsText": "新婦", "ttsFallback": "Shinpu", "description": "Белое кимоно (сиромуку) — символ чистоты и готовности «окраситься»." },
+        { "word": "Сутра Сердца", "icon": "📜", "script": "般若心経", "langName": "Японский", "ttsLang": "ja", "ttsText": "般若心経", "ttsFallback": "Hannya Shingyo", "description": "Чтение сутры, утверждающей пустоту и освобождение." },
+        { "word": "Обеты", "icon": "💬", "script": "誓い", "langName": "Японский", "ttsLang": "ja", "ttsText": "誓い", "ttsFallback": "Chikai", "description": "Простые, искренние обещания быть вместе на пути." },
+        { "word": "Благовония", "icon": "🪔", "script": "香", "langName": "Японский", "ttsLang": "ja", "ttsText": "香", "ttsFallback": "Ko", "description": "Воскурение благовоний как подношение Будде." }
+      ]
+    },
+    "fruits": {
+      "title": "🌳 Плоды Лада",
+      "terms": [
+        { "word": "Сад", "icon": "🏡", "script": "庭", "langName": "Японский", "ttsLang": "ja", "ttsText": "庭", "ttsFallback": "Niwa", "description": "Семья как дзэнский сад — место покоя и созерцания." },
+        { "word": "Дети", "icon": "👶", "script": "子供", "langName": "Японский", "ttsLang": "ja", "ttsText": "子供", "ttsFallback": "Kodomo", "description": "Воспитание в духе осознанности." },
+        { "word": "Сатори", "icon": "💡", "script": "悟り", "langName": "Японский", "ttsLang": "ja", "ttsText": "悟り", "ttsFallback": "Satori", "description": "Просветление — высшая цель, к которой супруги идут вместе." }
+      ]
+    }
+  }
+}

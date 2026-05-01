@@ -1,0 +1,41 @@
+{
+  "traditionName": "Зулусы",
+  "essence": "Человек становится человеком только через других людей (Убунту). Его путь — служение роду, почитание предков (амадлози) и поддержание гармонии с невидимым миром.",
+  "originStory": "Верховный бог Ункулункулу («Великий-Великий») вышел из тростника и создал первых людей, скот и всё сущее. Он дал людям законы и обычаи, а затем удалился на небо. Предки (амадлози) стали посредниками между людьми и Ункулункулу. Человек рождается, чтобы продолжить род и занять своё место в цепи поколений.",
+  "aspects": {
+    "general": {
+      "title": "Человек в целом",
+      "terms": [
+        { "word": "Убунту", "icon": "🤝", "script": "Ubuntu", "langName": "Зулу", "ttsLang": "zu", "ttsText": "Ubuntu", "description": "«Я есть, потому что есть мы». Человечность через общность." },
+        { "word": "Ункулункулу", "icon": "🌾", "script": "Unkulunkulu", "langName": "Зулу", "ttsLang": "zu", "ttsText": "Unkulunkulu", "description": "Верховный бог-творец, вышедший из тростника." },
+        { "word": "Амадлози", "icon": "🕯️", "script": "Amadlozi", "langName": "Зулу", "ttsLang": "zu", "ttsText": "Amadlozi", "description": "Предки, духи умерших, оберегающие живых." },
+        { "word": "Идлози", "icon": "👤", "script": "Idlozi", "langName": "Зулу", "ttsLang": "zu", "ttsText": "Idlozi", "description": "Дух отдельного предка." },
+        { "word": "Умуойа", "icon": "💨", "script": "Umoya", "langName": "Зулу", "ttsLang": "zu", "ttsText": "Umoya", "description": "Дух, дыхание, ветер. Жизненная сила." },
+        { "word": "Иньянга", "icon": "🌿", "script": "Inyanga", "langName": "Зулу", "ttsLang": "zu", "ttsText": "Inyanga", "description": "Травник, целитель, работающий с лекарственными растениями." },
+        { "word": "Сангома", "icon": "🦴", "script": "Sangoma", "langName": "Зулу", "ttsLang": "zu", "ttsText": "Sangoma", "description": "Прорицательница, входящая в транс и общающаяся с предками." }
+      ]
+    },
+    "male": {
+      "title": "Мужской аспект",
+      "terms": [
+        { "word": "Индуна", "icon": "🛡️", "script": "Induna", "langName": "Зулу", "ttsLang": "zu", "ttsText": "Induna", "description": "Вождь, военачальник. Защитник племени." },
+        { "word": "Умсебензи", "icon": "🐄", "script": "Umsebenzi", "langName": "Зулу", "ttsLang": "zu", "ttsText": "Umsebenzi", "description": "Труд, работа. Мужская доблесть проявляется в заботе о семье и скоте." }
+      ]
+    },
+    "female": {
+      "title": "Женский аспект",
+      "terms": [
+        { "word": "Умама", "icon": "👩", "script": "Umama", "langName": "Зулу", "ttsLang": "zu", "ttsText": "Umama", "description": "Мать. Хранительница дома и первая наставница." },
+        { "word": "Инкосазана", "icon": "🌽", "script": "Inkosazana", "langName": "Зулу", "ttsLang": "zu", "ttsText": "Inkosazana", "description": "Небесная дева, богиня плодородия и урожая." }
+      ]
+    },
+    "childParent": {
+      "title": "Ребёнок и Родитель",
+      "terms": [
+        { "word": "Умнтвана", "icon": "👶", "script": "Umntwana", "langName": "Зулу", "ttsLang": "zu", "ttsText": "Umntwana", "description": "Ребёнок. Продолжатель рода, в котором живёт дух предков." },
+        { "word": "Убаба", "icon": "👨", "script": "Ubaba", "langName": "Зулу", "ttsLang": "zu", "ttsText": "Ubaba", "description": "Отец. Глава семьи, ответственный за связь с предками." },
+        { "word": "Умама", "icon": "👩", "script": "Umama", "langName": "Зулу", "ttsLang": "zu", "ttsText": "Umama", "description": "Мать. Воспитывает детей и передаёт им обычаи." }
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "traditionName": "Свадьба Ацтеков",
+  "essence": "Брак у ацтеков (намоctli) — это священный долг перед богами и общиной. Он скрепляется связыванием одежд, пиром и благословением жреца. Цель — рождение воинов и матерей, служащих государству и богам.",
+  "originStory": "Ацтекские свадебные обряды описаны в кодексах (Мендоса, Флорентийский). Брак заключался по сговору. Историческая свадьба тлатоани Монтесумы II с его главной женой Теотлалько (начало XVI в.) была грандиозным событием. Дары включали какао-бобы, ткани, перья кетцаля, золото, рабов. Свадебный пир длился несколько дней, и чем обильнее он был, тем выше был статус семьи.",
+  "aspects": {
+    "sacred": {
+      "title": "💞 Сакральная Суть",
+      "terms": [
+        { "word": "Намоctli", "icon": "💍", "script": "Namictli", "langName": "Науатль", "ttsLang": "es", "ttsText": "Namictli", "ttsFallback": "Namictli", "description": "Брак. Священное соединение, угодное богам." },
+        { "word": "Любовь (Тлазотлалистли)", "icon": "❤️", "script": "Tlazohtlaliztli", "langName": "Науатль", "ttsLang": "es", "ttsText": "Tlazohtlaliztli", "ttsFallback": "Tlazohtlaliztli", "description": "Любовь, привязанность, уважение. Воспитывалась в браке." },
+        { "word": "Свобода (Йоллотль)", "icon": "🕊️", "script": "Yollotl", "langName": "Науатль", "ttsLang": "es", "ttsText": "Yollotl", "ttsFallback": "Yollotl", "description": "Сердце, воля. Брак заключался по доброй воле, но с согласия родителей." },
+        { "word": "Отношение (Тетлальтилистли)", "icon": "🤝", "script": "Tetlaliliztli", "langName": "Науатль", "ttsLang": "es", "ttsText": "Tetlaliliztli", "ttsFallback": "Tetlaliliztli", "description": "Связь. Брак соединяет два кальпулли (общины)." },
+        { "word": "Ответственность (Текуитль)", "icon": "⚖️", "script": "Tequitl", "langName": "Науатль", "ttsLang": "es", "ttsText": "Tequitl", "ttsFallback": "Tequitl", "description": "Труд, дань. Муж — воин и земледелец, жена — хранительница очага." }
+      ]
+    },
+    "preparation": {
+      "title": "🪞 Путь и Подготовка",
+      "terms": [
+        { "word": "Возраст", "icon": "📅", "script": "Xihuitl", "langName": "Науатль", "ttsLang": "es", "ttsText": "Xihuitl", "ttsFallback": "Xihuitl", "description": "Девушек выдавали замуж с 15–18 лет, юношей женили с 20–22 лет." },
+        { "word": "Сиуататлатоани", "icon": "💬", "script": "Cihuatlatlatoani", "langName": "Науатль", "ttsLang": "es", "ttsText": "Cihuatlatlatoani", "ttsFallback": "Cihuatlatlatoani", "description": "Сваха. Почётная пожилая женщина, ведущая переговоры." },
+        { "word": "Тональпоуалли", "icon": "📜", "script": "Tonalpohualli", "langName": "Науатль", "ttsLang": "es", "ttsText": "Tonalpohualli", "ttsFallback": "Tonalpohualli", "description": "Священный календарь. Жрец выбирал благоприятный день (например, знак Калли — Дом)." },
+        { "word": "Тетлальтиль", "icon": "🎁", "script": "Tetlaltil", "langName": "Науатль", "ttsLang": "es", "ttsText": "Tetlaltil", "ttsFallback": "Tetlaltil", "description": "Выкуп и дары. Включали какао, ткани, перья, украшения." }
+      ]
+    },
+    "ritual": {
+      "title": "🎭 Священное Действо",
+      "terms": [
+        { "word": "Жених", "icon": "🤵", "script": "Telpochtli", "langName": "Науатль", "ttsLang": "es", "ttsText": "Telpochtli", "ttsFallback": "Telpochtli", "description": "Одевался в накидку (тильматли) и набедренную повязку (маштлатль)." },
+        { "word": "Невеста", "icon": "👰", "script": "Ichpochtli", "langName": "Науатль", "ttsLang": "es", "ttsText": "Ichpochtli", "ttsFallback": "Ichpochtli", "description": "Наряд — уипиль и юбка (куэитль). Лицо красили в жёлтый цвет (символ зрелости)." },
+        { "word": "Супруги", "icon": "💑", "script": "Oquichtli ihuan cihuatl", "langName": "Науатль", "ttsLang": "es", "ttsText": "Oquichtli ihuan cihuatl", "ttsFallback": "Oquichtli ihuan cihuatl", "description": "Муж и жена." },
+        { "word": "Тламакацки", "icon": "🧙", "script": "Tlamacazqui", "langName": "Науатль", "ttsLang": "es", "ttsText": "Tlamacazqui", "ttsFallback": "Tlamacazqui", "description": "Жрец, связывающий одежды молодых (символ единства) и читающий молитвы." },
+        { "word": "Темаскаль", "icon": "💧", "script": "Temazcalli", "langName": "Науатль", "ttsLang": "es", "ttsText": "Temazcalli", "ttsFallback": "Temazcalli", "description": "Очистительная паровая баня. Молодые проходили её перед свадьбой." },
+        { "word": "Пир (Тлакуалли)", "icon": "🍖", "script": "Tlacualli", "langName": "Науатль", "ttsLang": "es", "ttsText": "Tlacualli", "ttsFallback": "Tlacualli", "description": "Угощение: тамале, бобы, перец чили, мясо индейки, какао, пульке (алкогольный напиток из агавы)." }
+      ]
+    },
+    "fruits": {
+      "title": "🌳 Плоды Лада",
+      "terms": [
+        { "word": "Кальпулли", "icon": "🏠", "script": "Calpulli", "langName": "Науатль", "ttsLang": "es", "ttsText": "Calpulli", "ttsFallback": "Calpulli", "description": "Община, большая семья. Брак укрепляет кальпулли." },
+        { "word": "Пильцинтли", "icon": "👶", "script": "Piltzintli", "langName": "Науатль", "ttsLang": "es", "ttsText": "Piltzintli", "ttsFallback": "Piltzintli", "description": "Ребёнок. Будущий воин или мать." },
+        { "word": "Какао", "icon": "🍫", "script": "Cacahuatl", "langName": "Науатль", "ttsLang": "es", "ttsText": "Cacahuatl", "ttsFallback": "Cacahuatl", "description": "Какао-бобы — валюта и священный дар." }
+      ]
+    }
+  }
+}

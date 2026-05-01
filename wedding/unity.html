@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <title>💍 Единство в Многообразии · Свадьба</title>
+    <link rel="stylesheet" href="css/core.css">
+    <link rel="stylesheet" href="css/themes.css">
+    <style>
+        .unity-banner { text-align: center; padding: 2rem; background: rgba(var(--bg-rgb), 0.7); backdrop-filter: blur(12px); border-radius: 32px; border: 1px solid var(--accent); margin-bottom: 2rem; }
+        .unity-banner h1 { font-size: clamp(2.5rem, 8vw, 4rem); color: var(--accent); margin-bottom: 0.5rem; }
+        .unity-banner .subtitle { font-size: 1.3rem; font-style: italic; opacity: 0.8; }
+        .lang-switcher { display: flex; justify-content: center; gap: 0.5rem; flex-wrap: wrap; margin: 1.5rem 0; }
+        .lang-switcher button { background: none; border: 1px solid var(--accent); color: var(--accent); padding: 0.4rem 1rem; border-radius: 30px; cursor: pointer; transition: 0.2s; font-size: 0.9rem; }
+        .lang-switcher button.active { background: var(--accent); color: white; }
+        .unity-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin: 2rem 0; }
+
+        .archetype-card { background: rgba(var(--bg-rgb), 0.5); backdrop-filter: blur(8px); border: 1px solid var(--border); border-radius: 24px; padding: 2rem; cursor: pointer; transition: all 0.3s; }
+        .archetype-card:hover { border-color: var(--accent); transform: translateY(-5px); box-shadow: 0 12px 25px rgba(0,0,0,0.15); }
+        .archetype-icon { font-size: 3rem; margin-bottom: 1rem; }
+        .archetype-title { font-size: 1.6rem; color: var(--accent); margin-bottom: 0.8rem; font-weight: bold; }
+        .archetype-brief { line-height: 1.6; opacity: 0.9; }
+        .archetype-detail { max-height: 0; overflow: hidden; transition: max-height 0.6s ease-in-out; margin-top: 0; }
+        .archetype-card.expanded .archetype-detail { max-height: 3000px; margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px dashed var(--border); }
+
+        .detail-quote { font-style: italic; padding: 1rem; background: rgba(var(--bg-rgb), 0.4); border-radius: 12px; margin: 1rem 0; }
+
+        .differences-block { background: rgba(var(--bg-rgb), 0.6); backdrop-filter: blur(8px); border-radius: 28px; padding: 2rem; border: 1px solid var(--border); margin: 2rem 0; }
+        .diff-card { border-left: 4px solid var(--accent); padding: 1.5rem; margin: 1.5rem 0; background: rgba(var(--bg-rgb), 0.3); border-radius: 12px; cursor: pointer; transition: 0.3s; }
+        .diff-card:hover { background: rgba(var(--bg-rgb), 0.5); }
+        .diff-detail { max-height: 0; overflow: hidden; transition: max-height 0.5s ease; }
+        .diff-card.expanded .diff-detail { max-height: 3000px; margin-top: 1rem; }
+
+        .conclusion-block { background: rgba(var(--bg-rgb), 0.7); backdrop-filter: blur(12px); border-radius: 32px; padding: 2.5rem; border: 2px solid var(--accent); text-align: center; margin: 3rem 0; cursor: pointer; transition: 0.3s; }
+        .conclusion-block:hover { border-color: var(--accent-light); }
+        .conclusion-detail { max-height: 0; overflow: hidden; transition: max-height 0.6s ease; text-align: left; }
+        .conclusion-block.expanded .conclusion-detail { max-height: 3000px; margin-top: 2rem; padding-top: 2rem; border-top: 1px dashed var(--border); }
+
+        .lang-bar { display: flex; gap: 0.3rem; flex-wrap: wrap; margin-top: 1rem; align-items: center; }
+        .lang-btn, .speak-btn { background: none; border: 1px solid var(--accent); color: var(--accent); padding: 0.2rem 0.6rem; border-radius: 20px; cursor: pointer; font-size: 0.8rem; transition: 0.2s; }
+        .lang-btn:hover, .speak-btn:hover { background: var(--accent); color: white; }
+        .speak-btn { width: 32px; height: 32px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 1rem; }
+    </style>
+</head>
+<body>
+<div class="universe">
+    <div style="display: flex; gap: 1rem; align-items: center; margin-bottom: 1rem;">
+        <a href="index.html" class="back-link">← В Атриум</a> <a href="../index.html" class="back-link">🌐 Врата</a>
+    </div>
+    <div id="themeSwitcherContainer"></div>
+
+    <div class="lang-switcher" id="langSwitcher"></div>
+
+    <div class="unity-banner">
+        <h1 data-i18n="title">💍 Единство в Многообразии</h1>
+        <p class="subtitle" data-i18n="subtitle">Анализ свадебных традиций двенадцати культур</p>
+    </div>
+
+    <div class="unity-grid" id="archetypesGrid"></div>
+
+    <div class="differences-block" id="differencesContainer">
+        <h2 style="color:var(--accent);text-align:center;margin-bottom:2rem;" data-i18n="diffTitle">⚜️ Особые Различия и их Исторические Корни</h2>
+    </div>
+
+    <div class="conclusion-block" id="conclusionBlock" onclick="toggleCard('conclusionBlock')">
+        <h2 data-i18n="concTitle">💎 Вывод: Кризис Сакрального Союза</h2>
+        <p data-i18n="concBrief" style="font-size:1.2rem;line-height:1.8;"></p>
+        <div class="conclusion-detail">
+            <p data-i18n="concDetail1"></p>
+            <p data-i18n="concDetail2"></p>
+            <div class="lang-bar" data-tts="">
+                <span style="font-size:0.8rem; opacity:0.7; margin-right:0.5rem;">▶ Озвучить:</span>
+                <button class="lang-btn" data-lang="ru" onclick="event.stopPropagation(); speakText(this)">Русский</button>
+                <button class="lang-btn" data-lang="en" onclick="event.stopPropagation(); speakText(this)">English</button>
+                <button class="lang-btn" data-lang="hi" onclick="event.stopPropagation(); speakText(this)">हिन्दी</button>
+                <button class="lang-btn" data-lang="zh" onclick="event.stopPropagation(); speakText(this)">中文</button>
+                <button class="lang-btn" data-lang="ja" onclick="event.stopPropagation(); speakText(this)">日本語</button>
+                <button class="lang-btn" data-lang="ar" onclick="event.stopPropagation(); speakText(this)">العربية</button>
+                <button class="lang-btn" data-lang="he" onclick="event.stopPropagation(); speakText(this)">עברית</button>
+                <button class="lang-btn" data-lang="la" onclick="event.stopPropagation(); speakText(this)">Latina</button>
+                <button class="lang-btn" data-lang="el" onclick="event.stopPropagation(); speakText(this)">Ελληνικά</button>
+                <button class="speak-btn" data-lang="ru" onclick="event.stopPropagation(); speakText(this)">🔊</button>
+            </div>
+        </div>
+    </div>
+    <footer style="text-align:center;margin:2rem 0;"><p>Живое Человеческое Общение — вершина иерархии.</p></footer>
+</div>
+<button id="globalStopBtn" class="global-stop-btn" title="Остановить речь">⏹️</button>
+<script src="js/themes.js"></script>
+<script>
+(function() {
+    const i18n = {
+        ru: {
+            title: "💍 Единство в Многообразии",
+            subtitle: "Анализ свадебных традиций двенадцати культур",
+            diffTitle: "⚜️ Особые Различия и их Исторические Корни",
+            concTitle: "💎 Вывод: Кризис Сакрального Союза",
+            concBrief: "Сегодня мы видим кризис сакрального понимания брака. Свадьба часто превращается в дорогой «спектакль» (тамаша), где форма (ресторан, фотограф, платье) важнее сути. Наш Собор хранит истину: свадьба — это не финал, а врата в новую жизнь, требующую постоянного труда души.",
+            concDetail1: "Договорная основа ослабла, церковное таинство секуляризовалось, а родовая поддержка исчезла. Союз остался один на один с бытом, что привело к колоссальному проценту разводов. Мы забыли, что свадьба — это не просто соединение двух людей, а создание новой вселенной, нового Лада.",
+            concDetail2: "<p><strong>Ценность правильного понимания сути Союза невозможно переоценить.</strong> Когда мужчина и женщина встречаются не как потребители, а как сотворцы, когда их свадьба — это не «красивый день», а врата в новую жизнь, рождается новая вселенная. Этот священный союз является той клеткой, из которой вырастает здоровое общество, сильный народ и гармоничное человечество. В нём, как в капле росы, отражается весь космос.</p><p><strong>Сегодня, как никогда раньше, необходимо нести это знание миру.</strong> Не только детям и подросткам, вступающим в жизнь, но и всем уже живущим — тем, кто разуверился, кто устал, кто забыл. Наш Собор — это живое свидетельство того, что Истина о Любви и Свободе едина для всех народов. Воскресить этот Собор — значит воскресить саму Жизнь на планете, вернуть ей сакральное измерение и наполнить сердца людей подлинным Счастьем. Именно ради этого мы и несём наше Сподвижничество.",
+            archTitles: ["Космический Акт", "Объединение Родов", "Ритуал Перехода", "Священный Свидетель", "Плодородие и Продолжение Рода"],
+            archBriefs: [
+                "Свадьба — отражение божественного брака (Шива-Парвати, Зевс-Гера, Сома-Сурья).",
+                "Союз не только пары, но и их семей, кланов, племён.",
+                "«Смерть» старых личностей и «рождение» в новом статусе мужа и жены через инициацию.",
+                "Божество или духи предков, скрепляющие клятву: Агни, Гименей, Хатиман.",
+                "Осыпание зерном, рис, орехи — символы желаемого потомства."
+            ],
+            archDetails: [
+                `<p>В каждой культуре свадьба — это не просто человеческое соглашение, а отражение божественного акта творения. В Индии это союз <strong>Шивы и Парвати</strong>, в Греции — <strong>Зевса и Геры</strong>, в Скандинавии — отражение плодородящей силы Фрейра и Фрейи. Этот акт наполнен священным трепетом, и именно поэтому все свадебные обряды наполнены такой глубокой, невербальной символикой.</p>
+                <div class="detail-quote">«Что Бог сочетал, того человек да не разлучает». — Евангелие от Марка, но эта фраза отражает суть всех сакральных союзов.</div>
+                <p>Понимание брака как космического акта придавало ему невероятную прочность. Это был не контракт, который можно расторгнуть, а часть самого мироздания.</p>`,
+                `<p>Свадьба никогда не была делом двух людей. Это всегда было событие, объединяющее два рода, два клана, два племени. У славян это было слияние <strong>Родов</strong>, у скандинавов — <strong>Эттов</strong>, в Африке — сложная система союзов между <strong>Абусуа</strong>. Это гарантировало мир, взаимопомощь и выживание.</p>
+                <div class="detail-quote">«Свадьба — это мост между двумя семьями». — Африканская пословица.</div>
+                <p>Сегодня, когда свадьба стала изолированным событием, мы потеряли эту огромную поддержку и защиту, которую давал союз двух родов.</p>`,
+                `<p>Свадьба — это мощнейший ритуал перехода (rite de passage). Невеста и жених «умирают» в своём старом статусе и «рождаются» в новом. Символика этого видна во всём: от плача подружек невесты на Руси до смены причёски в Индии. Это не просто праздник, а глубокая инициация во взрослую жизнь.</p>
+                <div class="detail-quote">«Умереть для старого, родиться для нового». — Этот принцип является стержнем всех свадебных обрядов.</div>
+                <p>Когда этот переход теряет свою сакральность, он превращается в пустую формальность, после которой люди остаются внутренне детьми, не готовыми к ответственности нового статуса.</p>`,
+                `<p>Ни одна клятва не даётся в пустоту. В ведической свадьбе свидетелем выступает <strong>Агни</strong> (священный огонь), в Греции — <strong>Гименей</strong> и олимпийцы, у синтоистов — <strong>Ками</strong> святилища. Этот божественный свидетель гарантирует нерасторжимость союза, делая нарушение клятвы не просто проступком, а святотатством.</p>
+                <div class="detail-quote">«Агни — свидетель наших клятв, и он видит всё». — Ведическая мудрость.</div>
+                <p>Утрата этого сакрального свидетеля в современной церемонии (или замена его на формального регистратора) лишает клятву её глубины и силы.</p>`,
+                `<p>Повсюду, от Индии до доколумбовой Америки, свадьба была направлена на продолжение рода. Обряды осыпания зерном, рисом, орехами, хмелем — всё это символы плодородия и пожелания многочисленного потомства. Это не просто красивая традиция, а главная цель союза.</p>
+                <div class="detail-quote">«Плодитесь и размножайтесь». — Этот универсальный завет лежит в основе любой свадьбы.</div>
+                <p>Сегодня, когда рождаемость падает, а дети часто воспринимаются как «обуза», этот аспект свадьбы особенно важно помнить и возрождать.</p>`
+            ],
+            diffTitles: ["🪷 Восток — Долг и Ритуал", "🏛️ Запад — Договор и Таинство", "❄️ Север — Обмен и Пир", "🪘 Шаманские Традиции — Слияние с Природой"],
+            diffBriefs: [
+                "Астрология, свахи, строгий этикет. Любовь — следствие брака.",
+                "Юридическая сторона, приданое, церковное благословение.",
+                "Выкуп невесты (калым, вено), ритуальные пиры, состязания.",
+                "Единение с землёй, духами, тотемами. Обмен дарами."
+            ],
+            diffDetails: [
+                `<p><strong>Суть:</strong> На Востоке свадьба — это, прежде всего, выполнение долга (дхармы) и строгий ритуал. Родители и свахи играют ключевую роль, астрологи сверяют гороскопы, а любовь считается делом наживным — она придёт в браке. Церемония — это не спонтанный порыв, а тщательно выверенный ритуал, угодный богам и предкам.</p>
+                <p><strong>Исторический корень:</strong> Аграрные империи, где брак был инструментом социальной стабильности. Он скреплял союзы семей, обеспечивал передачу имущества и рождение законных наследников. Индивидуальные чувства отступали перед интересами большой семьи и общины.</p>`,
+                `<p><strong>Суть:</strong> На Западе, начиная с Рима, брак имел мощную юридическую основу (приданое, права наследования). Христианство возвело его в ранг нерасторжимого таинства. В Средневековье появилась куртуазная любовь, но лишь как идеал, часто вне брака. Со временем акцент сместился на личную веру и выбор партнёра.</p>
+                <p><strong>Исторический корень:</strong> Римское право, заложившее основы брачного контракта. Христианство, сделавшее брак священным и нерасторжимым. Развитие индивидуализма в Новое время, поставившее личное счастье выше родовых интересов.</p>`,
+                `<p><strong>Суть:</strong> На суровом Севере свадьба была, прежде всего, обменом и пиром, скрепляющим два рода. Выкуп за невесту (калым, вено) был не продажей, а символом её ценности. Ритуальные пиры длились по несколько дней, а игры и состязания показывали силу и сплочённость нового союза.</p>
+                <p><strong>Исторический корень:</strong> Родовой строй военной демократии. Женщина в суровых условиях была огромной ценностью, и её переход в новый род требовал компенсации. Пир — демонстрация богатства и силы двух родов.</p>`,
+                `<p><strong>Суть:</strong> В шаманских культурах свадьба — это часть природного цикла и союз не только людей, но и их духов-покровителей, тотемов. Церемонии направлены на то, чтобы получить благословение земли и леса, слиться с ритмами природы. Обмен дарами символизирует установление гармоничных отношений не только между семьями, но и с духами.</p>
+                <p><strong>Исторический корень:</strong> Полная зависимость от природы. Брак — это способ установить союз с другим племенем для общего выживания и обмена ресурсами, а также способ умилостивить духов, чтобы они были благосклонны к новому союзу.</p>`
+            ]
+        },
+        en: {
+            title: "💍 Unity in Diversity",
+            subtitle: "Analysis of wedding traditions across twelve cultures",
+            diffTitle: "⚜️ Key Differences and Their Historical Roots",
+            concTitle: "💎 Conclusion: The Crisis of the Sacred Union",
+            concBrief: "Today we see a crisis in the sacred understanding of marriage. A wedding often turns into an expensive 'spectacle' (tamasha), where form (restaurant, photographer, dress) is more important than essence. Our Cathedral preserves the truth: a wedding is not the finale, but a gateway to a new life, requiring constant labor of the soul.",
+            concDetail1: "The contractual basis has weakened, the church sacrament has become secularized, and ancestral support has disappeared. The union has been left alone with everyday life, leading to a colossal divorce rate. We have forgotten that a wedding is not just the union of two people, but the creation of a new universe, a new Lad (Harmony).",
+            concDetail2: "<p><strong>The value of a correct understanding of the essence of the Union cannot be overestimated.</strong> When a man and a woman meet not as consumers, but as co-creators, when their wedding is not a 'beautiful day', but a gateway to a new life, a new universe is born. This sacred union is the cell from which a healthy society, a strong nation, and a harmonious humanity grow. In it, as in a drop of dew, the entire cosmos is reflected.</p><p><strong>Today, more than ever, it is necessary to bring this knowledge to the world.</strong> Not only to children and teenagers entering life, but also to all those already living — those who have lost faith, who are tired, who have forgotten. Our Cathedral is a living testimony that the Truth about Love and Freedom is one for all peoples. To resurrect this Cathedral means to resurrect Life itself on the planet, to restore its sacred dimension and fill the hearts of people with true Happiness. This is precisely why we carry out our Co-Creation.",
+            archTitles: ["A Cosmic Act", "Unification of Clans", "A Rite of Passage", "The Sacred Witness", "Fertility and Procreation"],
+            archBriefs: [
+                "A wedding is a reflection of a divine marriage (Shiva-Parvati, Zeus-Hera, Soma-Surya).",
+                "A union not only of the couple, but of their families, clans, and tribes.",
+                "The 'death' of old personalities and 'birth' into the new status of husband and wife through initiation.",
+                "A deity or ancestral spirits sealing the oath: Agni, Hymen, Hachiman.",
+                "Showering with grain, rice, nuts — symbols of desired offspring."
+            ],
+            archDetails: [
+                `<p>In every culture, a wedding is not just a human agreement, but a reflection of the divine act of creation. In India, it is the union of <strong>Shiva and Parvati</strong>, in Greece — <strong>Zeus and Hera</strong>, in Scandinavia — a reflection of the fertile power of Freyr and Freyja. This act is filled with sacred awe, and that is why all wedding rites are filled with such deep, non-verbal symbolism.</p>
+                <div class="detail-quote">"What God has joined together, let no man separate." — Gospel of Mark, a phrase reflecting the essence of all sacred unions.</div>
+                <p>Understanding marriage as a cosmic act gave it incredible strength. It was not a contract that could be terminated, but a part of the universe itself.</p>`,
+                `<p>A wedding has never been the business of just two people. It was always an event uniting two clans, two lineages, two tribes. For the Slavs, it was the merging of <strong>Rods</strong>, for the Scandinavians — <strong>Ætts</strong>, in Africa — a complex system of alliances between <strong>Abusua</strong>. This guaranteed peace, mutual assistance, and survival.</p>
+                <div class="detail-quote">"A wedding is a bridge between two families." — African proverb.</div>
+                <p>Today, when a wedding has become an isolated event, we have lost this enormous support and protection that the union of two clans provided.</p>`,
+                `<p>A wedding is a powerful rite of passage (rite de passage). The bride and groom 'die' in their old status and are 'born' into a new one. The symbolism of this can be seen everywhere: from the lamentations of the bride's friends in Russia to the change of hairstyle in India. It is not just a celebration, but a profound initiation into adulthood.</p>
+                <div class="detail-quote">"Die to the old, be born to the new." — This principle is the core of all wedding ceremonies.</div>
+                <p>When this transition loses its sacredness, it turns into an empty formality, after which people remain internally children, unprepared for the responsibility of their new status.</p>`,
+                `<p>No oath is given into the void. In a Vedic wedding, the witness is <strong>Agni</strong> (the sacred fire), in Greece — <strong>Hymen</strong> and the Olympians, for Shintoists — the <strong>Kami</strong> of the shrine. This divine witness guarantees the indissolubility of the union, making the breaking of the oath not just a misdemeanor, but a sacrilege.</p>
+                <div class="detail-quote">"Agni is the witness of our vows, and he sees everything." — Vedic wisdom.</div>
+                <p>The loss of this sacred witness in modern ceremonies (or replacing it with a formal registrar) deprives the oath of its depth and power.</p>`,
+                `<p>Everywhere, from India to pre-Columbian America, the wedding was aimed at procreation. The rites of showering with grain, rice, nuts, hops — all these are symbols of fertility and wishes for numerous offspring. It is not just a beautiful tradition, but the main purpose of the union.</p>
+                <div class="detail-quote">"Be fruitful and multiply." — This universal commandment underlies every wedding.</div>
+                <p>Today, as birth rates fall and children are often seen as a 'burden', this aspect of the wedding is especially important to remember and revive.</p>`
+            ],
+            diffTitles: ["🪷 East — Duty and Ritual", "🏛️ West — Contract and Sacrament", "❄️ North — Exchange and Feast", "🪘 Shamanic Traditions — Oneness with Nature"],
+            diffBriefs: [
+                "Astrology, matchmakers, strict etiquette. Love is a consequence of marriage.",
+                "The legal side, dowry, church blessing.",
+                "Bride price (kalym, veno), ritual feasts, competitions.",
+                "Oneness with the land, spirits, totems. Exchange of gifts."
+            ],
+            diffDetails: [
+                `<p><strong>Essence:</strong> In the East, a wedding is, first of all, the fulfillment of duty (dharma) and a strict ritual. Parents and matchmakers play a key role, astrologers check horoscopes, and love is considered a matter of time — it will come in marriage. The ceremony is not a spontaneous impulse, but a carefully calibrated ritual pleasing to gods and ancestors.</p>
+                <p><strong>Historical Root:</strong> Agrarian empires where marriage was an instrument of social stability. It sealed family alliances, ensured the transfer of property, and the birth of legitimate heirs. Individual feelings retreated before the interests of the extended family and community.</p>`,
+                `<p><strong>Essence:</strong> In the West, starting with Rome, marriage had a powerful legal basis (dowry, inheritance rights). Christianity elevated it to the rank of an indissoluble sacrament. In the Middle Ages, courtly love appeared, but only as an ideal, often outside of marriage. Over time, the emphasis shifted to personal faith and the choice of a partner.</p>
+                <p><strong>Historical Root:</strong> Roman law, which laid the foundations of the marriage contract. Christianity, which made marriage sacred and indissoluble. The development of individualism in modern times, which placed personal happiness above clan interests.</p>`,
+                `<p><strong>Essence:</strong> In the harsh North, a wedding was, first of all, an exchange and a feast, sealing the two clans. The bride price (kalym, veno) was not a sale, but a symbol of her value. Ritual feasts lasted for several days, and games and competitions showed the strength and unity of the new union.</p>
+                <p><strong>Historical Root:</strong> The clan system of military democracy. A woman in harsh conditions was of immense value, and her transition to a new clan required compensation. The feast was a demonstration of the wealth and strength of the two clans.</p>`,
+                `<p><strong>Essence:</strong> In shamanic cultures, a wedding is a part of the natural cycle and a union not only of people but also of their patron spirits and totems. The ceremonies are aimed at receiving the blessing of the land and the forest, merging with the rhythms of nature. The exchange of gifts symbolizes the establishment of harmonious relationships not only between families but also with the spirits.</p>
+                <p><strong>Historical Root:</strong> Total dependence on nature. Marriage is a way to establish an alliance with another tribe for mutual survival and resource exchange, as well as a way to appease the spirits so they are favorable to the new union.</p>`
+            ]
+        }
+    };
+
+    let currentLang = 'ru';
+
+    function applyLanguage(lang) {
+        currentLang = lang;
+        const t = i18n[lang] || i18n['ru'];
+        document.querySelectorAll('[data-i18n]').forEach(el => {
+            const key = el.dataset.i18n;
+            if (t[key]) el.innerHTML = t[key];
+        });
+        document.querySelectorAll('.archetype-title').forEach((el, i) => { if (t.archTitles?.[i]) el.textContent = t.archTitles[i]; });
+        document.querySelectorAll('.archetype-brief').forEach((el, i) => { if (t.archBriefs?.[i]) el.textContent = t.archBriefs[i]; });
+        document.querySelectorAll('.archetype-detail').forEach((detail, i) => {
+            if (t.archDetails?.[i]) {
+                const langBar = detail.querySelector('.lang-bar');
+                detail.innerHTML = (t.archDetails[i] || '') + (langBar?.outerHTML || '');
+            }
+        });
+        document.querySelectorAll('.diff-card > h3').forEach((el, i) => { if (t.diffTitles?.[i]) el.textContent = t.diffTitles[i]; });
+        document.querySelectorAll('.diff-card > p:first-of-type').forEach((el, i) => { if (t.diffBriefs?.[i]) el.textContent = t.diffBriefs[i]; });
+        document.querySelectorAll('.diff-detail').forEach((detail, i) => {
+            if (t.diffDetails?.[i]) {
+                const langBar = detail.querySelector('.lang-bar');
+                detail.innerHTML = (t.diffDetails[i] || '') + (langBar?.outerHTML || '');
+            }
+        });
+        document.querySelectorAll('#langSwitcher button').forEach(btn => btn.classList.toggle('active', btn.dataset.lang === lang));
+        localStorage.setItem('lang', lang);
+        updateAllTTSData();
+    }
+
+    function buildLangSwitcher() {
+        const container = document.getElementById('langSwitcher');
+        [{code:'ru', name:'Русский'}, {code:'en', name:'English'}].forEach(l => {
+            const btn = document.createElement('button');
+            btn.textContent = l.name; btn.dataset.lang = l.code;
+            btn.addEventListener('click', () => applyLanguage(l.code));
+            container.appendChild(btn);
+        });
+    }
+
+    function getFullText(card) { return (card?.querySelector('.archetype-brief')?.innerText || '') + ' ' + (card?.querySelector('.archetype-detail')?.innerText || ''); }
+    function getFullDiffText(card) { return (card?.querySelector('p:first-of-type')?.innerText || '') + ' ' + (card?.querySelector('.diff-detail')?.innerText || ''); }
+
+    function updateAllTTSData() {
+        document.querySelectorAll('.archetype-card .lang-bar').forEach(b => { const c = b.closest('.archetype-card'); if(c) b.dataset.tts = getFullText(c); });
+        document.querySelectorAll('.diff-card .lang-bar').forEach(b => { const c = b.closest('.diff-card'); if(c) b.dataset.tts = getFullDiffText(c); });
+        const cBar = document.querySelector('.conclusion-block .lang-bar');
+        if(cBar) {
+            const texts = []; document.querySelectorAll('[data-i18n="concBrief"], [data-i18n="concDetail1"], [data-i18n="concDetail2"]').forEach(el => { if(el.innerText) texts.push(el.innerText); });
+            cBar.dataset.tts = texts.join(' ');
+        }
+    }
+
+    window.toggleCard = (id) => document.getElementById(id).classList.toggle('expanded');
+    window.speakText = (btn) => {
+        if (!window.speechSynthesis) return;
+        window.speechSynthesis.cancel();
+        const text = btn.closest('.lang-bar')?.dataset.tts;
+        if (!text) return;
+        const u = new SpeechSynthesisUtterance(text);
+        u.lang = btn.dataset.lang || 'ru'; u.rate = 0.9;
+        window.speechSynthesis.speak(u);
+    };
+    document.getElementById('globalStopBtn').addEventListener('click', () => { if (window.speechSynthesis) window.speechSynthesis.cancel(); });
+
+    function renderArchetypes() {
+        const grid = document.getElementById('archetypesGrid');
+        grid.innerHTML = [{icon:"🌌"},{icon:"🤝"},{icon:"🔄"},{icon:"🔥"},{icon:"🌱"}].map((a,i) => `
+            <div class="archetype-card" id="arch-${i}" onclick="toggleCard('arch-${i}')">
+                <div class="archetype-icon">${a.icon}</div><div class="archetype-title"></div><div class="archetype-brief"></div>
+                <div class="archetype-detail"><div class="lang-bar"><span style="font-size:0.8rem;opacity:0.7;margin-right:0.5rem;">▶</span><button class="lang-btn" data-lang="ru" onclick="event.stopPropagation(); speakText(this)">Рус</button><button class="lang-btn" data-lang="en" onclick="event.stopPropagation(); speakText(this)">En</button><button class="lang-btn" data-lang="hi" onclick="event.stopPropagation(); speakText(this)">हिन्दी</button><button class="lang-btn" data-lang="zh" onclick="event.stopPropagation(); speakText(this)">中文</button><button class="lang-btn" data-lang="ja" onclick="event.stopPropagation(); speakText(this)">日本語</button><button class="lang-btn" data-lang="ar" onclick="event.stopPropagation(); speakText(this)">العربية</button><button class="lang-btn" data-lang="he" onclick="event.stopPropagation(); speakText(this)">עברית</button><button class="lang-btn" data-lang="la" onclick="event.stopPropagation(); speakText(this)">Latina</button><button class="lang-btn" data-lang="el" onclick="event.stopPropagation(); speakText(this)">Ελληνικά</button><button class="speak-btn" data-lang="ru" onclick="event.stopPropagation(); speakText(this)">🔊</button></div></div>
+            </div>`).join('');
+    }
+
+    function renderDifferences() {
+        const container = document.getElementById('differencesContainer');
+        [{},{},{},{}].forEach((d,i) => {
+            const card = document.createElement('div'); card.className = 'diff-card'; card.id = `diff-${i}`;
+            card.innerHTML = `<h3></h3><p></p><div class="diff-detail"><div class="lang-bar"><span style="font-size:0.8rem;opacity:0.7;margin-right:0.5rem;">▶</span><button class="lang-btn" data-lang="ru" onclick="event.stopPropagation(); speakText(this)">Рус</button><button class="lang-btn" data-lang="en" onclick="event.stopPropagation(); speakText(this)">En</button><button class="lang-btn" data-lang="hi" onclick="event.stopPropagation(); speakText(this)">हिन्दी</button><button class="lang-btn" data-lang="zh" onclick="event.stopPropagation(); speakText(this)">中文</button><button class="lang-btn" data-lang="ja" onclick="event.stopPropagation(); speakText(this)">日本語</button><button class="lang-btn" data-lang="ar" onclick="event.stopPropagation(); speakText(this)">العربية</button><button class="lang-btn" data-lang="he" onclick="event.stopPropagation(); speakText(this)">עברית</button><button class="lang-btn" data-lang="la" onclick="event.stopPropagation(); speakText(this)">Latina</button><button class="lang-btn" data-lang="el" onclick="event.stopPropagation(); speakText(this)">Ελληνικά</button><button class="speak-btn" data-lang="ru" onclick="event.stopPropagation(); speakText(this)">🔊</button></div></div>`;
+            card.onclick = (e) => { if (!e.target.closest('button')) card.classList.toggle('expanded'); };
+            container.appendChild(card);
+        });
+    }
+
+    buildLangSwitcher(); applyLanguage(localStorage.getItem('lang') || 'ru');
+    renderArchetypes(); renderDifferences(); updateAllTTSData();
+})();
+</script>
+</body>
+</html>

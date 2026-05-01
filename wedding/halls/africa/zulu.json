@@ -1,0 +1,45 @@
+{
+  "traditionName": "Свадьба Зулусов",
+  "essence": "Брак у зулусов (умшадо) — это краеугольный камень убунту («я есть, потому что есть мы»). Он соединяет не только супругов, но и их семьи, кланы и предков (амадлози), укрепляя всю общину.",
+  "originStory": "Зулусские свадебные обряды, включая лоболу (выкуп скотом), детально описаны в устной традиции. Великая свадьба короля Шаки (начало XIX в.), объединившая кланы, стала легендой. Дары включали скот (основа богатства), щиты, копья и бисерные украшения.",
+  "aspects": {
+    "sacred": {
+      "title": "💞 Сакральная Суть",
+      "terms": [
+        { "word": "Умшадо", "icon": "💍", "script": "Umshado", "langName": "Зулу", "ttsLang": "zu", "ttsText": "Umshado", "ttsFallback": "Umshado", "description": "Свадьба. Священный союз перед предками." },
+        { "word": "Любовь (Утандо)", "icon": "❤️", "script": "Uthando", "langName": "Зулу", "ttsLang": "zu", "ttsText": "Uthando", "ttsFallback": "Uthando", "description": "Любовь, уважение, привязанность, вырастающие из совместной жизни и убунту." },
+        { "word": "Свобода (Инкулулеко)", "icon": "🕊️", "script": "Inkululeko", "langName": "Зулу", "ttsLang": "zu", "ttsText": "Inkululeko", "ttsFallback": "Inkululeko", "description": "Добровольный союз, одобренный родителями и предками." },
+        { "word": "Отношение (Убудалеване)", "icon": "🤝", "script": "Ubudlelwane", "langName": "Зулу", "ttsLang": "zu", "ttsText": "Ubudlelwane", "ttsFallback": "Ubudlelwane", "description": "Связь, взаимоотношения. Брак — это новые убудалеване." },
+        { "word": "Ответственность (Умтхвало)", "icon": "⚖️", "script": "Umthwalo", "langName": "Зулу", "ttsLang": "zu", "ttsText": "Umthwalo", "ttsFallback": "Umthwalo", "description": "Долг. Муж — воин и скотовод, жена — хранительница крааля." }
+      ]
+    },
+    "preparation": {
+      "title": "🪞 Путь и Подготовка",
+      "terms": [
+        { "word": "Возраст", "icon": "📅", "script": "Iminyaka", "langName": "Зулу", "ttsLang": "zu", "ttsText": "Iminyaka", "ttsFallback": "Iminyaka", "description": "Традиционно после инициации. Сегодня по закону ЮАР — 18 лет." },
+        { "word": "Лобола", "icon": "🐄", "script": "Lobola", "langName": "Зулу", "ttsLang": "zu", "ttsText": "Lobola", "ttsFallback": "Lobola", "description": "Выкуп за невесту скотом. Символизирует уважение и связь родов." },
+        { "word": "Укухлонга", "icon": "🧹", "script": "Ukuhlonga", "langName": "Зулу", "ttsLang": "zu", "ttsText": "Ukuhlonga", "ttsFallback": "Ukuhlonga", "description": "Смотрины. Семья жениха посещает дом невесты." },
+        { "word": "Сангома", "icon": "🔮", "script": "Isangoma", "langName": "Зулу", "ttsLang": "zu", "ttsText": "Isangoma", "ttsFallback": "Isangoma", "description": "Прорицательница, советующая благоприятный день." }
+      ]
+    },
+    "ritual": {
+      "title": "🎭 Священное Действо",
+      "terms": [
+        { "word": "Жених", "icon": "🤵", "script": "Umyeni", "langName": "Зулу", "ttsLang": "zu", "ttsText": "Umyeni", "ttsFallback": "Umyeni", "description": "Одевается в традиционную накидку (ибесу) и головной убор." },
+        { "word": "Невеста", "icon": "👰", "script": "Umakoti", "langName": "Зулу", "ttsLang": "zu", "ttsText": "Umakoti", "ttsFallback": "Umakoti", "description": "Наряд — кожаная юбка (исидваба), бисерные украшения. Лицо может быть закрыто вуалью из бисера." },
+        { "word": "Супруги", "icon": "💑", "script": "Indoda nomfazi", "langName": "Зулу", "ttsLang": "zu", "ttsText": "Indoda nomfazi", "ttsFallback": "Indoda nomfazi", "description": "Муж и жена." },
+        { "word": "Крааль", "icon": "⛩️", "script": "Umuzi", "langName": "Зулу", "ttsLang": "zu", "ttsText": "Umuzi", "ttsFallback": "Umuzi", "description": "Усадьба, где проводится церемония." },
+        { "word": "Умсебензи", "icon": "🥁", "script": "Umsebenzi", "langName": "Зулу", "ttsLang": "zu", "ttsText": "Umsebenzi", "ttsFallback": "Umsebenzi", "description": "Традиционные танцы и песни в честь предков." },
+        { "word": "Пир", "icon": "🍖", "script": "Idili", "langName": "Зулу", "ttsLang": "zu", "ttsText": "Idili", "ttsFallback": "Idili", "description": "Угощение мясом (говядина, козлятина), кукурузной кашей (пап), пивом (утшвала)." }
+      ]
+    },
+    "fruits": {
+      "title": "🌳 Плоды Лада",
+      "terms": [
+        { "word": "Умнден", "icon": "🌳", "script": "Umndeni", "langName": "Зулу", "ttsLang": "zu", "ttsText": "Umndeni", "ttsFallback": "Umndeni", "description": "Семья, основанная на убунту." },
+        { "word": "Инган", "icon": "👶", "script": "Ingane", "langName": "Зулу", "ttsLang": "zu", "ttsText": "Ingane", "ttsFallback": "Ingane", "description": "Дети. Продолжение рода и забота о родителях в старости." },
+        { "word": "Изинкомо", "icon": "🐄", "script": "Izinkomo", "langName": "Зулу", "ttsLang": "zu", "ttsText": "Izinkomo", "ttsFallback": "Izinkomo", "description": "Скот. Основа богатства и главный дар." }
+      ]
+    }
+  }
+}

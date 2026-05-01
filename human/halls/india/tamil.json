@@ -1,0 +1,45 @@
+{
+  "traditionName": "Тамильская Сангха",
+  "essence": "Этико-поэтический путь к гармонии через четыре цели: добродетель (Арам), благосостояние (Порул), любовь (Инбам) и освобождение (Виду). Мудрость запечатлена в священном «Тируккурале».",
+  "originStory": "В тамильской традиции, уходящей корнями в эпоху Сангхи, происхождение человека не описывается единым мифом, но его предназначение ясно запечатлено в «Тируккурале». Человек рождается, чтобы прожить жизнь, полную добродетели (Арам), честно обрести благосостояние (Порул) и познать любовь (Инбам). Следуя этому пути, он в итоге достигает освобождения (Виду). Мудрец Тируваллувар учил, что нет большей добродетели, чем помогать другим, и что истинное величие человека — в его благородном сердце, а не в происхождении.",
+  "aspects": {
+    "general": {
+      "title": "Человек в целом",
+      "terms": [
+        { "word": "Арам", "icon": "⚖️", "script": "அறம்", "langName": "Тамильский", "ttsLang": "ta", "ttsText": "அறம்", "ttsFallback": "Aram", "description": "Добродетель, праведность, моральный закон. Основа «Тируккурала»." },
+        { "word": "Порул", "icon": "💰", "script": "பொருள்", "langName": "Тамильский", "ttsLang": "ta", "ttsText": "பொருள்", "ttsFallback": "Porul", "description": "Богатство, материальное благополучие, смысл. Вторая цель жизни по тамильской этике." },
+        { "word": "Инбам", "icon": "❤️", "script": "இன்பம்", "langName": "Тамильский", "ttsLang": "ta", "ttsText": "இன்பம்", "ttsFallback": "Inbam", "description": "Любовь, счастье, чувственное наслаждение. Третья цель человеческой жизни." },
+        { "word": "Виду", "icon": "🕊️", "script": "வீடு", "langName": "Тамильский", "ttsLang": "ta", "ttsText": "வீடு", "ttsFallback": "Veedu", "description": "Освобождение, нирвана — четвёртая высшая цель." },
+        { "word": "Ахам", "icon": "💖", "script": "அகம்", "langName": "Тамильский", "ttsLang": "ta", "ttsText": "அகம்", "ttsFallback": "Akam", "description": "«Внутреннее» — поэзия любви и личных переживаний." },
+        { "word": "Пурам", "icon": "⚔️", "script": "புறம்", "langName": "Тамильский", "ttsLang": "ta", "ttsText": "புறம்", "ttsFallback": "Puram", "description": "«Внешнее» — поэзия войны, героизма и общественной жизни." },
+        { "word": "Сангха", "icon": "🏛️", "script": "சங்கம்", "langName": "Тамильский", "ttsLang": "ta", "ttsText": "சங்கம்", "ttsFallback": "Sangam", "description": "Легендарная академия поэтов, посещаемая самим Шивой." },
+        { "word": "Тируккурал", "icon": "📜", "script": "திருக்குறள்", "langName": "Тамильский", "ttsLang": "ta", "ttsText": "திருக்குறள்", "ttsFallback": "Tirukkural", "description": "«Священные куралы» — классический этический текст, созданный Тируваллуваром." },
+        { "word": "Тируваллувар", "icon": "🧘", "script": "திருவள்ளுவர்", "langName": "Тамильский", "ttsLang": "ta", "ttsText": "திருவள்ளுவர்", "ttsFallback": "Thiruvalluvar", "description": "Мудрец, автор «Тируккурала»." },
+        { "word": "Катпу", "icon": "🌸", "script": "கற்பு", "langName": "Тамильский", "ttsLang": "ta", "ttsText": "கற்பு", "ttsFallback": "Katpu", "description": "Целомудрие, верность — высшая добродетель тамильской женщины." }
+      ]
+    },
+    "male": {
+      "title": "Мужской аспект",
+      "terms": [
+        { "word": "Веера", "icon": "🦁", "script": "வீரன்", "langName": "Тамильский", "ttsLang": "ta", "ttsText": "வீரன்", "ttsFallback": "Veeran", "description": "Герой, воин. Архетип мужской доблести." },
+        { "word": "Валлал", "icon": "🤲", "script": "வள்ளல்", "langName": "Тамильский", "ttsLang": "ta", "ttsText": "வள்ளல்", "ttsFallback": "Vallal", "description": "Щедрый покровитель, царь-меценат." }
+      ]
+    },
+    "female": {
+      "title": "Женский аспект",
+      "terms": [
+        { "word": "Тхалайви", "icon": "👑", "script": "தலைவி", "langName": "Тамильский", "ttsLang": "ta", "ttsText": "தலைவி", "ttsFallback": "Thalaivi", "description": "Героиня поэзии ахам, воплощение любви и преданности." },
+        { "word": "Карпини", "icon": "🕯️", "script": "கற்பினி", "langName": "Тамильский", "ttsLang": "ta", "ttsText": "கற்பினி", "ttsFallback": "Karpini", "description": "Целомудренная жена, хранительница семейного очага." }
+      ]
+    },
+    "childParent": {
+      "title": "Ребёнок и Родитель",
+      "terms": [
+        { "word": "Кулантай", "icon": "👶", "script": "குழந்தை", "langName": "Тамильский", "ttsLang": "ta", "ttsText": "குழந்தை", "ttsFallback": "Kulanthai", "description": "Дитя, младенец." },
+        { "word": "Петтор", "icon": "👪", "script": "பெற்றோர்", "langName": "Тамильский", "ttsLang": "ta", "ttsText": "பெற்றோர்", "ttsFallback": "Pettor", "description": "Родители, «получившие дитя»." },
+        { "word": "Тай", "icon": "🤱", "script": "தாய்", "langName": "Тамильский", "ttsLang": "ta", "ttsText": "தாய்", "ttsFallback": "Thaai", "description": "Мать, первый учитель." },
+        { "word": "Тантай", "icon": "👨", "script": "தந்தை", "langName": "Тамильский", "ttsLang": "ta", "ttsText": "தந்தை", "ttsFallback": "Thanthai", "description": "Отец." }
+      ]
+    }
+  }
+}

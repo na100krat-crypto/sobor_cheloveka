@@ -1,0 +1,44 @@
+{
+  "traditionName": "Даосская свадьба",
+  "essence": "Даосская свадьба делает акцент на гармонии инь и ян, выборе благоприятного времени по лунному календарю и символах бессмертия. Она стремится вписать союз в естественный поток Дао и привлечь благословение божеств долголетия.",
+  "originStory": "Влияние даосизма на свадебные обряды проявляется в гаданиях по «Книге Перемен» (И цзин), учёте фаз луны и положений звёзд. Божества — Фу-син, Лу-син, Шоу-син (три звездных старца) — призываются для дарования счастья, карьеры и долголетия. Легендарная свадьба Хуан-ди (Жёлтого императора) считается прообразом даосского союза. Дары включают персики долголетия, журавлей и изображения восьми бессмертных.",
+  "aspects": {
+    "sacred": {
+      "title": "💞 Сакральная Суть",
+      "terms": [
+        { "word": "Дао", "icon": "☯️", "script": "道", "langName": "Китайский", "ttsLang": "zh", "ttsText": "道", "ttsFallback": "Dao", "description": "Путь. Брак — следование естественному потоку вселенной." },
+        { "word": "Любовь (Цин)", "icon": "❤️", "script": "情", "langName": "Китайский", "ttsLang": "zh", "ttsText": "情", "ttsFallback": "Qing", "description": "Чувство, привязанность. В даосизме ценится естественность чувств." },
+        { "word": "Свобода (Цзыжань)", "icon": "🕊️", "script": "自然", "langName": "Китайский", "ttsLang": "zh", "ttsText": "自然", "ttsFallback": "Ziran", "description": "Естественность. Брак должен быть свободным от принуждения, как рост дерева." },
+        { "word": "Отношение (Ганьин)", "icon": "🤝", "script": "感应", "langName": "Китайский", "ttsLang": "zh", "ttsText": "感应", "ttsFallback": "Ganying", "description": "Взаимный отклик. Супруги резонируют друг с другом, как инь и ян." },
+        { "word": "Ответственность (Увэй)", "icon": "⚖️", "script": "无为", "langName": "Китайский", "ttsLang": "zh", "ttsText": "无为", "ttsFallback": "Wuwei", "description": "Недеяние. Не насиловать, а следовать природе партнёра." }
+      ]
+    },
+    "preparation": {
+      "title": "🪞 Путь и Подготовка",
+      "terms": [
+        { "word": "Возраст", "icon": "📅", "script": "年龄", "langName": "Китайский", "ttsLang": "zh", "ttsText": "年龄", "ttsFallback": "Nianling", "description": "Традиционно рано. Сегодня по закону." },
+        { "word": "И цзин", "icon": "🔮", "script": "易经", "langName": "Китайский", "ttsLang": "zh", "ttsText": "易经", "ttsFallback": "Yijing", "description": "«Книга Перемен». Используется для гадания о благоприятности союза." },
+        { "word": "Лунный календарь", "icon": "🌙", "script": "农历", "langName": "Китайский", "ttsLang": "zh", "ttsText": "农历", "ttsFallback": "Nongli", "description": "Выбор дня свадьбы по фазам луны и звёздам." },
+        { "word": "Даосский священник", "icon": "🧙", "script": "道士", "langName": "Китайский", "ttsLang": "zh", "ttsText": "道士", "ttsFallback": "Daoshi", "description": "Проводит обряды очищения и призывает благословение божеств." }
+      ]
+    },
+    "ritual": {
+      "title": "🎭 Священное Действо",
+      "terms": [
+        { "word": "Жених", "icon": "🤵", "script": "新郎", "langName": "Китайский", "ttsLang": "zh", "ttsText": "新郎", "ttsFallback": "Xinlang", "description": "Одежды с символами дракона (ян)." },
+        { "word": "Невеста", "icon": "👰", "script": "新娘", "langName": "Китайский", "ttsLang": "zh", "ttsText": "新娘", "ttsFallback": "Xinniang", "description": "Одежды с фениксом (инь)." },
+        { "word": "Поклонение Небу и Земле", "icon": "🌍", "script": "拜天地", "langName": "Китайский", "ttsLang": "zh", "ttsText": "拜天地", "ttsFallback": "Bai Tiandi", "description": "Поклоны Небу (ян) и Земле (инь)." },
+        { "word": "Символы долголетия", "icon": "🍑", "script": "寿", "langName": "Китайский", "ttsLang": "zh", "ttsText": "寿", "ttsFallback": "Shou", "description": "Персики, журавли, сосны — пожелание долгой жизни." },
+        { "word": "Чай с лотосом", "icon": "🍵", "script": "莲茶", "langName": "Китайский", "ttsLang": "zh", "ttsText": "莲茶", "ttsFallback": "Lian cha", "description": "Подношение чая с семенами лотоса — символ плодородия." }
+      ]
+    },
+    "fruits": {
+      "title": "🌳 Плоды Лада",
+      "terms": [
+        { "word": "Гармония", "icon": "🎵", "script": "和", "langName": "Китайский", "ttsLang": "zh", "ttsText": "和", "ttsFallback": "He", "description": "Супруги живут в согласии, как инь и ян." },
+        { "word": "Долголетие", "icon": "🍑", "script": "长寿", "langName": "Китайский", "ttsLang": "zh", "ttsText": "长寿", "ttsFallback": "Changshou", "description": "Благословение долгой совместной жизни." },
+        { "word": "Бессмертие", "icon": "🧚", "script": "仙", "langName": "Китайский", "ttsLang": "zh", "ttsText": "仙", "ttsFallback": "Xian", "description": "В высшем смысле — духовное бессмертие через Дао." }
+      ]
+    }
+  }
+}

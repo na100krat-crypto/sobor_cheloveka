@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <title>🌍 Единство · Воспитание и Образование</title>
+    <link rel="stylesheet" href="css/core.css">
+    <link rel="stylesheet" href="css/themes.css">
+    <style>
+        .unity-banner { text-align: center; padding: 2rem; background: rgba(var(--bg-rgb), 0.7); backdrop-filter: blur(12px); border-radius: 32px; border: 1px solid var(--accent); margin-bottom: 2rem; }
+        .unity-banner h1 { font-size: clamp(2.5rem, 8vw, 4rem); color: var(--accent); margin-bottom: 0.5rem; }
+        .unity-banner .subtitle { font-size: 1.3rem; font-style: italic; opacity: 0.8; }
+        .lang-switcher { display: flex; justify-content: center; gap: 0.5rem; flex-wrap: wrap; margin: 1.5rem 0; }
+        .lang-switcher button { background: none; border: 1px solid var(--accent); color: var(--accent); padding: 0.4rem 1rem; border-radius: 30px; cursor: pointer; transition: 0.2s; font-size: 0.9rem; }
+        .lang-switcher button.active { background: var(--accent); color: white; }
+        .unity-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin: 2rem 0; }
+
+        .archetype-card { background: rgba(var(--bg-rgb), 0.5); backdrop-filter: blur(8px); border: 1px solid var(--border); border-radius: 24px; padding: 2rem; cursor: pointer; transition: all 0.3s; }
+        .archetype-card:hover { border-color: var(--accent); transform: translateY(-5px); box-shadow: 0 12px 25px rgba(0,0,0,0.15); }
+        .archetype-icon { font-size: 3rem; margin-bottom: 1rem; }
+        .archetype-title { font-size: 1.6rem; color: var(--accent); margin-bottom: 0.8rem; font-weight: bold; }
+        .archetype-brief { line-height: 1.6; opacity: 0.9; }
+        .archetype-detail { max-height: 0; overflow: hidden; transition: max-height 0.6s ease-in-out; margin-top: 0; }
+        .archetype-card.expanded .archetype-detail { max-height: 3000px; margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px dashed var(--border); }
+
+        .detail-quote { font-style: italic; padding: 1rem; background: rgba(var(--bg-rgb), 0.4); border-radius: 12px; margin: 1rem 0; }
+
+        .differences-block { background: rgba(var(--bg-rgb), 0.6); backdrop-filter: blur(8px); border-radius: 28px; padding: 2rem; border: 1px solid var(--border); margin: 2rem 0; }
+        .diff-card { border-left: 4px solid var(--accent); padding: 1.5rem; margin: 1.5rem 0; background: rgba(var(--bg-rgb), 0.3); border-radius: 12px; cursor: pointer; transition: 0.3s; }
+        .diff-card:hover { background: rgba(var(--bg-rgb), 0.5); }
+        .diff-detail { max-height: 0; overflow: hidden; transition: max-height 0.5s ease; }
+        .diff-card.expanded .diff-detail { max-height: 3000px; margin-top: 1rem; }
+
+        .conclusion-block { background: rgba(var(--bg-rgb), 0.7); backdrop-filter: blur(12px); border-radius: 32px; padding: 2.5rem; border: 2px solid var(--accent); text-align: center; margin: 3rem 0; cursor: pointer; transition: 0.3s; }
+        .conclusion-block:hover { border-color: var(--accent-light); }
+        .conclusion-detail { max-height: 0; overflow: hidden; transition: max-height 0.6s ease; text-align: left; }
+        .conclusion-block.expanded .conclusion-detail { max-height: 3000px; margin-top: 2rem; padding-top: 2rem; border-top: 1px dashed var(--border); }
+
+        .lang-bar { display: flex; gap: 0.3rem; flex-wrap: wrap; margin-top: 1rem; align-items: center; }
+        .lang-btn, .speak-btn { background: none; border: 1px solid var(--accent); color: var(--accent); padding: 0.2rem 0.6rem; border-radius: 20px; cursor: pointer; font-size: 0.8rem; transition: 0.2s; }
+        .lang-btn:hover, .speak-btn:hover { background: var(--accent); color: white; }
+        .speak-btn { width: 32px; height: 32px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 1rem; }
+    </style>
+</head>
+<body>
+<div class="universe">
+    <div style="display: flex; gap: 1rem; align-items: center; margin-bottom: 1rem;">
+        <a href="index.html" class="back-link">← В Атриум</a> <a href="../index.html" class="back-link">🌐 Врата</a>
+    </div>
+    <div id="themeSwitcherContainer"></div>
+
+    <div class="lang-switcher" id="langSwitcher"></div>
+
+    <div class="unity-banner">
+        <h1 data-i18n="title">🌱 Единство в Многообразии</h1>
+        <p class="subtitle" data-i18n="subtitle">Анализ традиций воспитания двенадцати культур</p>
+    </div>
+
+    <div class="unity-grid" id="archetypesGrid"></div>
+
+    <div class="differences-block" id="differencesContainer">
+        <h2 style="color:var(--accent);text-align:center;margin-bottom:2rem;" data-i18n="diffTitle">⚜️ Особые Различия и их Исторические Корни</h2>
+    </div>
+
+    <div class="conclusion-block" id="conclusionBlock" onclick="toggleCard('conclusionBlock')">
+        <h2 data-i18n="concTitle">💎 Вывод · Нажми, чтобы раскрыть</h2>
+        <p data-i18n="concBrief" style="font-size:1.2rem;line-height:1.8;"></p>
+        <div class="conclusion-detail">
+            <p data-i18n="concDetail1"></p>
+            <p data-i18n="concDetail2"><strong></strong></p>
+            <p data-i18n="concDetail3"></p>
+            <div class="lang-bar" data-tts="">
+                <span style="font-size:0.8rem; opacity:0.7; margin-right:0.5rem;">▶ Озвучить:</span>
+                <button class="lang-btn" data-lang="ru" onclick="event.stopPropagation(); speakText(this)">Русский</button>
+                <button class="lang-btn" data-lang="en" onclick="event.stopPropagation(); speakText(this)">English</button>
+                <button class="lang-btn" data-lang="hi" onclick="event.stopPropagation(); speakText(this)">हिन्दी</button>
+                <button class="lang-btn" data-lang="zh" onclick="event.stopPropagation(); speakText(this)">中文</button>
+                <button class="lang-btn" data-lang="ja" onclick="event.stopPropagation(); speakText(this)">日本語</button>
+                <button class="lang-btn" data-lang="ar" onclick="event.stopPropagation(); speakText(this)">العربية</button>
+                <button class="lang-btn" data-lang="he" onclick="event.stopPropagation(); speakText(this)">עברית</button>
+                <button class="lang-btn" data-lang="la" onclick="event.stopPropagation(); speakText(this)">Latina</button>
+                <button class="lang-btn" data-lang="el" onclick="event.stopPropagation(); speakText(this)">Ελληνικά</button>
+                <button class="speak-btn" data-lang="ru" onclick="event.stopPropagation(); speakText(this)">🔊</button>
+            </div>
+        </div>
+    </div>
+    <footer style="text-align:center;margin:2rem 0;"><p>Живое Человеческое Общение — вершина иерархии.</p></footer>
+</div>
+<button id="globalStopBtn" class="global-stop-btn" title="Остановить речь">⏹️</button>
+<script src="js/themes.js"></script>
+<script>
+(function() {
+    const i18n = {
+        ru: {
+            title: "🌱 Единство в Многообразии",
+            subtitle: "Анализ традиций воспитания двенадцати культур",
+            diffTitle: "⚜️ Особые Различия и их Исторические Корни",
+            concTitle: "💎 Вывод · Нажми, чтобы раскрыть",
+            concBrief: "Сегодня мир стал «глобальной деревней», где старые системы сломаны, а новые, основанные только на «цифре», лишают воспитание сакральности и личного контакта с живым учителем. Наш Собор напоминает: истинное образование — это передача огня от сердца к сердцу.",
+            concDetail1: "Мы видим, как традиционные модели воспитания рассыпаются под натиском глобализации. Восточная элитарность сменилась массовым конвейером, западная гражданственность — индивидуализмом, родовая закалка Севера — апатией, а шаманское единство с природой — экологическим кризисом. Но в каждой из этих моделей есть зерно, которое может прорасти заново.",
+            concDetail2: "<strong>Что мы можем сделать?</strong> Вернуть в образование фигуру живого Наставника, а не только «модератора курса». Вернуть инициацию — не как боль, а как глубокое испытание, знаменующее переход на новый уровень. Вернуть Игру как способ познания мира, а не как способ убить время. Вернуть Родителей не как «спонсоров», а как первых и главных Учителей. Вернуть Труд как радость творения, а не как наказание.",
+            concDetail3: "Наш Собор построен именно для этого. Чтобы показать: мы не первые, кто стоит перед этими вопросами. Наши предки уже нашли ответы, и они ждут нас в этих свитках.",
+            archTitles: ["Родители — первые Учителя", "Развивающие Игры", "Старейшины и Наставники", "Инициации и Испытания", "Дисциплина и Труд"],
+            archBriefs: [
+                "Повсюду мать и отец закладывают фундамент личности: язык, веру, труд. Мать учит любви, отец — долгу.",
+                "Шахматы, го, сенет, манкала — везде игра была не просто забавой, а моделью мира, тренирующей ум и дух.",
+                "Гуру, сэнсэи, амауты, волхвы — выделенная каста хранителей Знания, чей авторитет был непререкаем.",
+                "Переход во взрослость не был плавным. Строгие экзамены (кэцзюй), обряды (упанаяна, олу-бару) или первая охота.",
+                "От суровой зубрёжки в э-дубе до военной муштры в ибуто. Образование было трудом и преодолением."
+            ],
+            archDetails: [
+                `<p>В истории всех цивилизаций именно родители были той первой вселенной, из которой ребёнок выносил самое главное. В Индии мать (<i>Матри</i>) почиталась как первый Гуру, а отец (<i>Питри</i>) — как наставник в ремесле и дхарме. В Скандинавии <i>Модир</i> учила рунам, а <i>Фадир</i> — владению мечом. У ацтеков отец (<i>Татли</i>) и мать (<i>Нантли</i>) были единственными педагогами до поступления в школу.</p>
+                <div class="detail-quote">«Мать — это первая школа, первое божество, первый друг человека». — Ведическая мудрость.</div>
+                <p>Родители не просто передавали навыки — они формировали нравственный стержень. Сыновняя почтительность (<i>Сяо</i>) в Китае, уважение к старшим (<i>Хлонхипа</i>) у зулусов, лад и любовь (<i>Любы</i>) у славян — всё это впитывалось с молоком матери. Именно в семье ребёнок впервые слышал мифы, учился молитвам и понимал, что он — звено в великой цепи Рода.</p>`,
+                `<p>Игра — древнейший механизм обучения, зашитый в саму природу человека. В Индии <i>Чатуранга</i> (прообраз шахмат) учила будущих кшатриев стратегии и тактике. В Китае и Японии <i>Вэйци (Го)</i> развивала интуицию и умение видеть целое. В Шумере «Царская игра Ура» была не просто азартной забавой, но и предсказанием воли богов.</p>
+                <div class="detail-quote">«Шахматы — это гимнастика ума». — Блез Паскаль, но это знали и задолго до него.</div>
+                <p>В Африке <i>Манкала (Айо, Оварэ)</i> оттачивала математический счёт и предприимчивость. Славянские кулачные бои и скандинавские <i>Лейка</i> (игры с оружием) закаляли тело и боевой дух. Даже древнеегипетский <i>Сенет</i> был не просто развлечением, а моделью путешествия души по загробному миру. Игра всюду была сакральна.</p>`,
+                `<p>Общество, где не было книг, полагалось на живых носителей мудрости. В Индии <i>Гуру</i> был не просто учителем, а духовным отцом. В его ашраме ученики (<i>брахмачарины</i>) жили годами, служа ему и впитывая Веды. В Китае <i>Сяньшэн</i> (учитель) был окружён почётом в системе <i>Сысюэ</i> (частных школ).</p>
+                <div class="detail-quote">«Гуру — это тот, кто рассеивает тьму невежества». — Санскритская этимология слова «Гуру».</div>
+                <p>В Скандинавии <i>Эрили</i> (рунические мастера) и <i>Скальды</i> (поэты) были хранителями родовой памяти. У кельтов <i>Друиды</i> двадцать лет готовили своих преемников. В Сибири <i>Шаман (Саман, Ойуун, Бөө)</i> был проводником между мирами и единственным, кто мог передать сакральное знание. Их авторитет был выше княжеского.</p>`,
+                `<p>Ни в одной традиции ребёнок не становился взрослым автоматически. Его нужно было «родить заново» через боль и преодоление. В Индии обряд <i>Упанаяна</i> — «второе рождение» — открывал право на изучение Вед. В Китае система <i>Кэцзюй</i> (императорских экзаменов) была жесточайшим фильтром, где успех сулил карьеру, а провал — позор.</p>
+                <div class="detail-quote">«Через тернии к звёздам». — Этот принцип был универсален для всех культур.</div>
+                <p>У догонов <i>Олу-бару</i> (обрезание) было не медицинской процедурой, а школой мужества в буше. У лакота <i>Ханблечия</i> (пост видения) сталкивал юношу один на один с духами и его страхами. У славян — первая охота на медведя. У зулусов — первый военный поход (<i>Зуя</i>). Все эти испытания подтверждали: ты готов защищать свой народ.</p>`,
+                `<p>Знание никогда не давалось легко. Оно требовало пота, слёз и полного самоотречения. В Шумере в <i>Э-дубе</i> («доме табличек») учеников за ошибки били палками. Египетские тексты полны жалоб писцов на тяжёлую учёбу, но именно она открывала путь к вершинам власти.</p>
+                <div class="detail-quote">«Уши юноши на его спине — он слушает, когда его бьют». — Шумерская поговорка.</div>
+                <p>В Спарте мальчиков с 7 лет забирали в <i>Агелы</i> (отряды), где они жили впроголодь, воруя еду и терпя жестокие наказания. В Японии самурайские дети (<i>Буси</i>) тренировались с мечом до кровавых мозолей. У зулусов <i>Ибуто</i> (военные полки) были школой беспрекословного подчинения. Труд был не наказанием, а способом выковать дух.</p>`
+            ],
+            diffTitles: ["🪷 Восток — Элитарность и Духовность", "🏛️ Запад — Гражданственность и Логика", "❄️ Север — Родовая Закалка", "🪘 Шаманские традиции — Единство с Природой"],
+            diffBriefs: [
+                "Знание — сакрально. Жёсткая система: гурукулы, императорские экзамены, школы для знати и духовенства.",
+                "Цель — воспитать гражданина. Пайдейя, риторика, университеты. Знание служит государству.",
+                "Воспитание воина и хранительницы очага. Никаких школ — только дом и община (задруга, хирд).",
+                "Учебник — лес и предки. Знание передаётся через ритуалы, тайные общества и экстатические практики."
+            ],
+            diffDetails: [
+                `<p><strong>Суть:</strong> На Востоке знание было сокровищем, которое нельзя было доверить случайному человеку. В Индии только дваждырождённые (двиджа) имели право изучать Веды. В Китае <i>Кэцзюй</i> создал меритократию, но требовал полного подчинения канону. В Японии самурайское образование (<i>Ханко</i>) было закрыто для простолюдинов.</p>
+                <p><strong>Исторический корень:</strong> Огромные аграрные империи (Маурьев, Хань, Тан) нуждались в стабильности. Знание, сосредоточенное в руках касты брахманов или чиновников-конфуцианцев, было инструментом управления массами. Просветить всех означало бы потерять власть.</p>
+                <div class="detail-quote">«Знание — это сила». — Эта формула на Востоке понималась буквально: знание давало реальную власть над людьми.</div>`,
+                `<p><strong>Суть:</strong> Греческая <i>Пайдейя</i> и римская <i>Humanitas</i> стремились к идеалу <i>Калокагатии</i> (единства красоты и добродетели). Образование было публичным: гимнасии, палестры, форумы. Римляне добавили к этому право и риторику.</p>
+                <p><strong>Исторический корень:</strong> Греческий полис и Римская республика требовали от граждан умения убеждать и голосовать. Знание не было тайной жрецов — оно вышло на агору. Средневековые университеты (Болонья, Париж) родились как корпорации свободных студентов и магистров.</p>
+                <div class="detail-quote">«Я знаю, что ничего не знаю». — Сократ. Именно это сомнение и породило западную науку.</div>`,
+                `<p><strong>Суть:</strong> У славян и скандинавов не было ни письменности, ни школ. Знание было практическим: как выжить, как убить врага, как родить здорового ребёнка. Волхвы и рунические мастера были хранителями тайного, но основа была в семье.</p>
+                <p><strong>Исторический корень:</strong> Суровый климат, постоянная нехватка ресурсов и военная демократия. В этих условиях ценность человека определялась его способностью держать меч и плуг. Слабые не выживали. Воспитание было естественным отбором.</p>
+                <div class="detail-quote">«Лучше груда костей, чем живой трус». — Скандинавская поговорка.</div>`,
+                `<p><strong>Суть:</strong> У народов Сибири, Африки, Океании и доколумбовой Америки не было разделения на природу и культуру. Ребёнок учился у ветра, у зверя, у духов. Шаман, используя ритм бубна и галлюциногены, вводил ученика в изменённое состояние сознания, где и происходила передача знания.</p>
+                <p><strong>Исторический корень:</strong> Полная зависимость от природы. Здесь логика бессильна. Можно вызубрить повадки зверя, но без благословения духа охоты олень не выйдет навстречу. Знание здесь — это не информация, а состояние единства с миром.</p>
+                <div class="detail-quote">«Природа — единственная книга, все страницы которой полны глубокого содержания». — Гёте, но это квинтэссенция шаманского мировоззрения.</div>`
+            ]
+        },
+        en: {
+            title: "🌱 Unity in Diversity",
+            subtitle: "Analysis of upbringing traditions across twelve cultures",
+            diffTitle: "⚜️ Key Differences and Their Historical Roots",
+            concTitle: "💎 Conclusion · Click to expand",
+            concBrief: "Today the world has become a 'global village' where old systems are broken, and new ones, based solely on 'digital', deprive education of sacredness and personal contact with a living teacher. Our Cathedral reminds us: true education is the transfer of fire from heart to heart.",
+            concDetail1: "We see traditional models of upbringing crumbling under the pressure of globalization. Eastern elitism has been replaced by mass production, Western citizenship by individualism, the Northern clan hardening by apathy, and shamanic unity with nature by an ecological crisis. But in each of these models there is a seed that can sprout anew.",
+            concDetail2: "<strong>What can we do?</strong> Bring back the figure of a living Mentor, not just a 'course moderator'. Bring back initiation — not as pain, but as a profound test marking the transition to a new level. Bring back Play as a way to explore the world, not as a way to kill time. Bring back Parents not as 'sponsors', but as the first and foremost Teachers. Bring back Labor as the joy of creation, not as punishment.",
+            concDetail3: "Our Cathedral was built precisely for this. To show: we are not the first to face these questions. Our ancestors already found answers, and they await us in these scrolls.",
+            archTitles: ["Parents — First Teachers", "Developmental Games", "Elders and Mentors", "Initiations and Trials", "Discipline and Labor"],
+            archBriefs: [
+                "Everywhere, mother and father lay the foundation of personality: language, faith, work. Mother teaches love, father teaches duty.",
+                "Chess, Go, Senet, Mancala — everywhere play was not just fun, but a model of the world, training mind and spirit.",
+                "Gurus, sensei, amautas, volkhvs — a distinct caste of Knowledge keepers whose authority was unquestioned.",
+                "Transition to adulthood was never smooth. Strict exams (keju), rituals (upanayana, olu-baru), or the first hunt.",
+                "From harsh cramming in edubba to military drill in ibuto. Education was labor and overcoming."
+            ],
+            archDetails: [
+                `<p>Throughout history, parents were the first universe from which a child drew the most important things. In India, the mother (<i>Matri</i>) was revered as the first Guru, and the father (<i>Pitri</i>) as a mentor in craft and dharma. In Scandinavia, <i>Modir</i> taught runes, and <i>Fadir</i> taught swordsmanship. Among the Aztecs, father (<i>Tahtli</i>) and mother (<i>Nantli</i>) were the sole educators before formal schooling.</p>
+                <div class="detail-quote">"Mother is the first school, the first deity, the first friend of a person." — Vedic wisdom.</div>
+                <p>Parents did not merely pass on skills — they forged the moral core. Filial piety (<i>Xiao</i>) in China, respect for elders (<i>Hlonipha</i>) among the Zulus, harmony and love (<i>Lyuby</i>) among the Slavs — all this was absorbed with mother's milk. It was in the family that a child first heard myths, learned prayers, and understood that he is a link in the great chain of the Ancestors.</p>`,
+                `<p>Play is the oldest learning mechanism, hardwired into human nature. In India, <i>Chaturanga</i> (proto-chess) taught future Kshatriyas strategy and tactics. In China and Japan, <i>Weiqi (Go)</i> developed intuition and the ability to see the big picture. In Sumer, the "Royal Game of Ur" was not just a game of chance, but a prediction of the gods' will.</p>
+                <div class="detail-quote">"Chess is the gymnasium of the mind." — Blaise Pascal, though this was known long before him.</div>
+                <p>In Africa, <i>Mancala (Ayo, Oware)</i> honed mathematical calculation and entrepreneurship. Slavic fistfights and Scandinavian <i>Leika</i> (weapon games) tempered the body and warrior spirit. Even the ancient Egyptian <i>Senet</i> was not just entertainment, but a model of the soul's journey through the afterlife. Play was sacred everywhere.</p>`,
+                `<p>A society without books relied on living bearers of wisdom. In India, the <i>Guru</i> was not merely a teacher, but a spiritual father. In his ashram, disciples (<i>brahmacharins</i>) lived for years, serving him and absorbing the Vedas. In China, the <i>Xiansheng</i> (teacher) was held in high esteem within the <i>Sixue</i> (private school) system.</p>
+                <div class="detail-quote">"Guru is the one who dispels the darkness of ignorance." — Sanskrit etymology of the word "Guru".</div>
+                <p>In Scandinavia, the <i>Erilaz</i> (rune masters) and <i>Skalds</i> (poets) were keepers of ancestral memory. Among the Celts, the <i>Druids</i> trained their successors for twenty years. In Siberia, the <i>Shaman</i> was a conduit between worlds and the only one who could transmit sacred knowledge. Their authority was higher than that of princes.</p>`,
+                `<p>In no tradition did a child become an adult automatically. They had to be "reborn" through pain and overcoming. In India, the <i>Upanayana</i> ritual — the "second birth" — opened the right to study the Vedas. In China, the <i>Keju</i> (imperial examination) system was a brutal filter, where success promised a career and failure brought shame.</p>
+                <div class="detail-quote">"Through thorns to the stars." — This principle was universal across all cultures.</div>
+                <p>For the Dogon, the <i>Olu-baru</i> (circumcision) was not a medical procedure but a school of courage in the bush. For the Lakota, the <i>Hanblecheya</i> (vision quest) pitted the youth one-on-one against spirits and his own fears. For the Slavs — the first bear hunt. For the Zulus — the first war party (<i>Zuya</i>). All these tests confirmed: you are ready to defend your people.</p>`,
+                `<p>Knowledge was never easy. It required sweat, tears, and complete self-denial. In Sumer, at the <i>Edubba</i> ("tablet house"), students were beaten with sticks for mistakes. Egyptian texts are full of scribes' complaints about the hardships of study, yet it was this study that opened the path to the heights of power.</p>
+                <div class="detail-quote">"A youth's ears are on his back — he listens when he is beaten." — Sumerian proverb.</div>
+                <p>In Sparta, boys were taken at age 7 into <i>Agelai</i> (herds), where they lived on starvation rations, stealing food and enduring harsh punishments. In Japan, samurai children (<i>Bushi</i>) trained with the sword until they had bloody calluses. For the Zulus, the <i>Ibuto</i> (military regiments) were a school of absolute obedience. Labor was not punishment, but a way to forge the spirit.</p>`
+            ],
+            diffTitles: ["🪷 East — Elitism and Spirituality", "🏛️ West — Citizenship and Logic", "❄️ North — Clan Hardening", "🪘 Shamanic Traditions — Unity with Nature"],
+            diffBriefs: [
+                "Knowledge is sacred. A rigid system: gurukulas, imperial exams, schools for nobility and clergy.",
+                "The goal is to raise a citizen. Paideia, rhetoric, universities. Knowledge serves the state.",
+                "Raising a warrior and a keeper of the hearth. No schools — only home and community (zadruga, hird).",
+                "The textbook is the forest and the ancestors. Knowledge is transmitted through rituals, secret societies, and ecstatic practices."
+            ],
+            diffDetails: [
+                `<p><strong>Essence:</strong> In the East, knowledge was a treasure not to be entrusted to just anyone. In India, only the twice-born (dvija) had the right to study the Vedas. In China, the <i>Keju</i> created a meritocracy but demanded complete submission to the canon. In Japan, samurai education (<i>Hanko</i>) was closed to commoners.</p>
+                <p><strong>Historical Root:</strong> Vast agrarian empires (Maurya, Han, Tang) needed stability. Knowledge, concentrated in the hands of the Brahmin caste or Confucian officials, was a tool for governing the masses. To enlighten everyone would mean losing power.</p>
+                <div class="detail-quote">"Knowledge is power." — In the East, this formula was understood literally: knowledge gave real power over people.</div>`,
+                `<p><strong>Essence:</strong> Greek <i>Paideia</i> and Roman <i>Humanitas</i> strove for the ideal of <i>Kalokagathia</i> (unity of beauty and virtue). Education was public: gymnasia, palaestrae, forums. The Romans added law and rhetoric to this.</p>
+                <p><strong>Historical Root:</strong> The Greek polis and the Roman Republic required citizens to be able to persuade and vote. Knowledge was not a secret of the priests — it came out onto the agora. Medieval universities (Bologna, Paris) were born as corporations of free students and masters.</p>
+                <div class="detail-quote">"I know that I know nothing." — Socrates. It was this doubt that gave birth to Western science.</div>`,
+                `<p><strong>Essence:</strong> The Slavs and Scandinavians had neither writing nor schools. Knowledge was practical: how to survive, how to kill an enemy, how to bear a healthy child. Volkhvs and rune masters were keepers of the secret, but the foundation lay in the family.</p>
+                <p><strong>Historical Root:</strong> Harsh climate, constant resource scarcity, and military democracy. In these conditions, a person's value was determined by their ability to wield a sword and a plow. The weak did not survive. Upbringing was natural selection.</p>
+                <div class="detail-quote">"Better a pile of bones than a living coward." — Scandinavian proverb.</div>`,
+                `<p><strong>Essence:</strong> For the peoples of Siberia, Africa, Oceania, and pre-Columbian America, there was no division between nature and culture. The child learned from the wind, the beast, the spirits. The shaman, using the rhythm of a drum and hallucinogens, induced an altered state of consciousness in the disciple, where the transmission of knowledge occurred.</p>
+                <p><strong>Historical Root:</strong> Total dependence on nature. Logic is powerless here. You can memorize the habits of an animal, but without the blessing of the hunting spirit, the deer will not come out to meet you. Knowledge here is not information, but a state of oneness with the world.</p>
+                <div class="detail-quote">"Nature is the only book whose every page is full of profound meaning." — Goethe, though this is the quintessence of the shamanic worldview.</div>`
+            ]
+        }
+    };
+
+    let currentLang = 'ru';
+
+    function applyLanguage(lang) {
+        currentLang = lang;
+        const t = i18n[lang] || i18n['ru'];
+        document.querySelectorAll('[data-i18n]').forEach(el => {
+            const key = el.dataset.i18n;
+            if (t[key]) el.innerHTML = t[key];
+        });
+
+        document.querySelectorAll('.archetype-title').forEach((el, i) => {
+            if (t.archTitles && t.archTitles[i]) el.textContent = t.archTitles[i];
+        });
+        document.querySelectorAll('.archetype-brief').forEach((el, i) => {
+            if (t.archBriefs && t.archBriefs[i]) el.textContent = t.archBriefs[i];
+        });
+        document.querySelectorAll('.archetype-detail').forEach((detail, i) => {
+            if (t.archDetails && t.archDetails[i]) {
+                const langBar = detail.querySelector('.lang-bar');
+                const existingBar = langBar ? langBar.outerHTML : '';
+                detail.innerHTML = (t.archDetails[i] || '') + existingBar;
+            }
+        });
+
+        document.querySelectorAll('.diff-card > h3').forEach((el, i) => {
+            if (t.diffTitles && t.diffTitles[i]) el.textContent = t.diffTitles[i];
+        });
+        document.querySelectorAll('.diff-card > p:first-of-type').forEach((el, i) => {
+            if (t.diffBriefs && t.diffBriefs[i]) el.textContent = t.diffBriefs[i];
+        });
+        document.querySelectorAll('.diff-detail').forEach((detail, i) => {
+            if (t.diffDetails && t.diffDetails[i]) {
+                const langBar = detail.querySelector('.lang-bar');
+                const existingBar = langBar ? langBar.outerHTML : '';
+                detail.innerHTML = (t.diffDetails[i] || '') + existingBar;
+            }
+        });
+
+        document.querySelectorAll('#langSwitcher button').forEach(btn => {
+            btn.classList.toggle('active', btn.dataset.lang === lang);
+        });
+        localStorage.setItem('lang', lang);
+        updateAllTTSData();
+    }
+
+    function buildLangSwitcher() {
+        const container = document.getElementById('langSwitcher');
+        const langs = [{code:'ru', name:'Русский'}, {code:'en', name:'English'}];
+        langs.forEach(l => {
+            const btn = document.createElement('button');
+            btn.textContent = l.name;
+            btn.dataset.lang = l.code;
+            btn.addEventListener('click', () => applyLanguage(l.code));
+            container.appendChild(btn);
+        });
+    }
+
+    function getFullTextFromCard(card) {
+        if (!card) return '';
+        const brief = card.querySelector('.archetype-brief')?.innerText || '';
+        const detail = card.querySelector('.archetype-detail') ? card.querySelector('.archetype-detail').innerText : '';
+        return brief + ' ' + detail;
+    }
+
+    function getFullTextFromDiff(card) {
+        if (!card) return '';
+        const brief = card.querySelector('p:first-of-type')?.innerText || '';
+        const detail = card.querySelector('.diff-detail') ? card.querySelector('.diff-detail').innerText : '';
+        return brief + ' ' + detail;
+    }
+
+    function updateAllTTSData() {
+        document.querySelectorAll('.archetype-card .lang-bar').forEach(bar => {
+            const card = bar.closest('.archetype-card');
+            if (card) bar.dataset.tts = getFullTextFromCard(card);
+        });
+        document.querySelectorAll('.diff-card .lang-bar').forEach(bar => {
+            const card = bar.closest('.diff-card');
+            if (card) bar.dataset.tts = getFullTextFromDiff(card);
+        });
+        const conclusionBar = document.querySelector('.conclusion-block .lang-bar');
+        if (conclusionBar) {
+            const texts = [];
+            document.querySelectorAll('[data-i18n="concBrief"], [data-i18n="concDetail1"], [data-i18n="concDetail2"], [data-i18n="concDetail3"]').forEach(el => {
+                if (el.innerText) texts.push(el.innerText);
+            });
+            conclusionBar.dataset.tts = texts.join(' ');
+        }
+    }
+
+    window.toggleCard = (id) => document.getElementById(id).classList.toggle('expanded');
+    window.speakText = (btn) => {
+        if (!window.speechSynthesis) return;
+        window.speechSynthesis.cancel();
+        const lang = btn.dataset.lang || 'ru';
+        const bar = btn.closest('.lang-bar');
+        const text = bar ? bar.dataset.tts : '';
+        if (!text) return;
+        const utterance = new SpeechSynthesisUtterance(text);
+        utterance.lang = lang;
+        utterance.rate = 0.9;
+        window.speechSynthesis.speak(utterance);
+    };
+
+    document.getElementById('globalStopBtn').addEventListener('click', () => { if (window.speechSynthesis) window.speechSynthesis.cancel(); });
+
+    const archetypes = [
+        { icon: "👨‍👩‍👧" }, { icon: "🎲" }, { icon: "👴" }, { icon: "🌿" }, { icon: "⚖️" }
+    ];
+
+    const differences = [ {}, {}, {}, {} ];
+
+    function renderArchetypes() {
+        const grid = document.getElementById('archetypesGrid');
+        grid.innerHTML = archetypes.map((a, i) => `
+            <div class="archetype-card" id="arch-${i}" onclick="toggleCard('arch-${i}')">
+                <div class="archetype-icon">${a.icon}</div>
+                <div class="archetype-title"></div>
+                <div class="archetype-brief"></div>
+                <div class="archetype-detail">
+                    <div class="lang-bar">
+                        <span style="font-size:0.8rem;opacity:0.7;margin-right:0.5rem;">▶</span>
+                        <button class="lang-btn" data-lang="ru" onclick="event.stopPropagation(); speakText(this)">Русский</button>
+                        <button class="lang-btn" data-lang="en" onclick="event.stopPropagation(); speakText(this)">English</button>
+                        <button class="lang-btn" data-lang="hi" onclick="event.stopPropagation(); speakText(this)">हिन्दी</button>
+                        <button class="lang-btn" data-lang="zh" onclick="event.stopPropagation(); speakText(this)">中文</button>
+                        <button class="lang-btn" data-lang="ja" onclick="event.stopPropagation(); speakText(this)">日本語</button>
+                        <button class="lang-btn" data-lang="ar" onclick="event.stopPropagation(); speakText(this)">العربية</button>
+                        <button class="lang-btn" data-lang="he" onclick="event.stopPropagation(); speakText(this)">עברית</button>
+                        <button class="lang-btn" data-lang="la" onclick="event.stopPropagation(); speakText(this)">Latina</button>
+                        <button class="lang-btn" data-lang="el" onclick="event.stopPropagation(); speakText(this)">Ελληνικά</button>
+                        <button class="speak-btn" data-lang="ru" onclick="event.stopPropagation(); speakText(this)">🔊</button>
+                    </div>
+                </div>
+            </div>
+        `).join('');
+    }
+
+    function renderDifferences() {
+        const container = document.getElementById('differencesContainer');
+        differences.forEach((d, i) => {
+            const card = document.createElement('div');
+            card.className = 'diff-card';
+            card.id = `diff-${i}`;
+            card.innerHTML = `
+                <h3></h3>
+                <p></p>
+                <div class="diff-detail">
+                    <div class="lang-bar">
+                        <span style="font-size:0.8rem;opacity:0.7;margin-right:0.5rem;">▶</span>
+                        <button class="lang-btn" data-lang="ru" onclick="event.stopPropagation(); speakText(this)">Русский</button>
+                        <button class="lang-btn" data-lang="en" onclick="event.stopPropagation(); speakText(this)">English</button>
+                        <button class="lang-btn" data-lang="hi" onclick="event.stopPropagation(); speakText(this)">हिन्दी</button>
+                        <button class="lang-btn" data-lang="zh" onclick="event.stopPropagation(); speakText(this)">中文</button>
+                        <button class="lang-btn" data-lang="ja" onclick="event.stopPropagation(); speakText(this)">日本語</button>
+                        <button class="lang-btn" data-lang="ar" onclick="event.stopPropagation(); speakText(this)">العربية</button>
+                        <button class="lang-btn" data-lang="he" onclick="event.stopPropagation(); speakText(this)">עברית</button>
+                        <button class="lang-btn" data-lang="la" onclick="event.stopPropagation(); speakText(this)">Latina</button>
+                        <button class="lang-btn" data-lang="el" onclick="event.stopPropagation(); speakText(this)">Ελληνικά</button>
+                        <button class="speak-btn" data-lang="ru" onclick="event.stopPropagation(); speakText(this)">🔊</button>
+                    </div>
+                </div>`;
+            card.onclick = (e) => {
+                if (e.target.closest('.lang-btn') || e.target.closest('.speak-btn')) return;
+                card.classList.toggle('expanded');
+            };
+            container.appendChild(card);
+        });
+    }
+
+    buildLangSwitcher();
+    const savedLang = localStorage.getItem('lang') || 'ru';
+    applyLanguage(savedLang);
+    renderArchetypes();
+    renderDifferences();
+    updateAllTTSData();
+})();
+</script>
+</body>
+</html>

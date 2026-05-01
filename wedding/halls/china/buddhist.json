@@ -1,0 +1,44 @@
+{
+  "traditionName": "Буддийская свадьба",
+  "essence": "Буддийская свадьба — это принятие обетов сострадания и мудрости перед Буддой. Брак рассматривается как кармическая связь, а супруги — как спутники на пути к просветлению, поддерживающие друг друга в следовании Дхарме.",
+  "originStory": "Буддийские свадебные обряды варьируются, но обычно включают благословение монахов, чтение сутр (особенно «Сутры о великой мудрости») и подношения Сангхе. Брак рассматривается не как таинство, а как мирской договор, освящённый стремлением к благу. Исторически китайские императоры, покровительствовавшие буддизму (например, из династии Тан), сочетали буддийские ритуалы с традиционными. Дары включали вегетарианскую пищу, благовония и пожертвования монастырям.",
+  "aspects": {
+    "sacred": {
+      "title": "💞 Сакральная Суть",
+      "terms": [
+        { "word": "Дхарма", "icon": "☸️", "script": "法", "langName": "Китайский", "ttsLang": "zh", "ttsText": "法", "ttsFallback": "Fa", "description": "Учение Будды. Брак — это практика Дхармы в миру." },
+        { "word": "Любовь (Цыбэй)", "icon": "❤️", "script": "慈悲", "langName": "Китайский", "ttsLang": "zh", "ttsText": "慈悲", "ttsFallback": "Cibei", "description": "Сострадание и любящая доброта. Основа отношений." },
+        { "word": "Свобода (Цзето)", "icon": "🕊️", "script": "解脱", "langName": "Китайский", "ttsLang": "zh", "ttsText": "解脱", "ttsFallback": "Jietuo", "description": "Освобождение от привязанностей. Брак не должен быть цепью, а поддержкой на пути." },
+        { "word": "Отношение (Юань)", "icon": "🤝", "script": "缘", "langName": "Китайский", "ttsLang": "zh", "ttsText": "缘", "ttsFallback": "Yuan", "description": "Кармическая связь. Встреча супругов предопределена прошлыми жизнями." },
+        { "word": "Ответственность (Цзэжэнь)", "icon": "⚖️", "script": "责任", "langName": "Китайский", "ttsLang": "zh", "ttsText": "责任", "ttsFallback": "Zeren", "description": "Обязанность заботиться и не причинять вреда." }
+      ]
+    },
+    "preparation": {
+      "title": "🪞 Путь и Подготовка",
+      "terms": [
+        { "word": "Возраст", "icon": "📅", "script": "年龄", "langName": "Китайский", "ttsLang": "zh", "ttsText": "年龄", "ttsFallback": "Nianling", "description": "Духовная зрелость ценится выше физической." },
+        { "word": "Монах", "icon": "🧘", "script": "和尚", "langName": "Китайский", "ttsLang": "zh", "ttsText": "和尚", "ttsFallback": "Heshang", "description": "Буддийский монах, дающий благословение и наставления." },
+        { "word": "Подношение", "icon": "🎁", "script": "供养", "langName": "Китайский", "ttsLang": "zh", "ttsText": "供养", "ttsFallback": "Gongyang", "description": "Дары монастырю: еда, благовония, цветы." },
+        { "word": "Вегетарианство", "icon": "🥬", "script": "素", "langName": "Китайский", "ttsLang": "zh", "ttsText": "素", "ttsFallback": "Su", "description": "Свадебный пир часто вегетарианский, в знак непричинения вреда." }
+      ]
+    },
+    "ritual": {
+      "title": "🎭 Священное Действо",
+      "terms": [
+        { "word": "Жених", "icon": "🤵", "script": "新郎", "langName": "Китайский", "ttsLang": "zh", "ttsText": "新郎", "ttsFallback": "Xinlang", "description": "Одежды скромные, часто белые (цвет траура по мирским страстям)." },
+        { "word": "Невеста", "icon": "👰", "script": "新娘", "langName": "Китайский", "ttsLang": "zh", "ttsText": "新娘", "ttsFallback": "Xinniang", "description": "Скромное платье. В руках — чётки или цветы лотоса." },
+        { "word": "Прибежище", "icon": "🙏", "script": "皈依", "langName": "Китайский", "ttsLang": "zh", "ttsText": "皈依", "ttsFallback": "Guiyi", "description": "Принятие Трёх Драгоценностей (Будда, Дхарма, Сангха) вместе." },
+        { "word": "Сутры", "icon": "📜", "script": "经", "langName": "Китайский", "ttsLang": "zh", "ttsText": "经", "ttsFallback": "Jing", "description": "Чтение сутр (например, «Сутра сердца») для благословения." },
+        { "word": "Обеты", "icon": "💬", "script": "誓愿", "langName": "Китайский", "ttsLang": "zh", "ttsText": "誓愿", "ttsFallback": "Shiyuan", "description": "Обещание следовать Пяти Заповедям и поддерживать друг друга." }
+      ]
+    },
+    "fruits": {
+      "title": "🌳 Плоды Лада",
+      "terms": [
+        { "word": "Семья", "icon": "🏠", "script": "家", "langName": "Китайский", "ttsLang": "zh", "ttsText": "家", "ttsFallback": "Jia", "description": "Семья как поле для практики сострадания." },
+        { "word": "Дети", "icon": "👶", "script": "孩子", "langName": "Китайский", "ttsLang": "zh", "ttsText": "孩子", "ttsFallback": "Haizi", "description": "Воспитание детей в Дхарме." },
+        { "word": "Нирвана", "icon": "🌸", "script": "涅槃", "langName": "Китайский", "ttsLang": "zh", "ttsText": "涅槃", "ttsFallback": "Niepan", "description": "Конечная цель — освобождение от страданий." }
+      ]
+    }
+  }
+}

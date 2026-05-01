@@ -1,0 +1,38 @@
+{
+  "traditionName": "Ацтеки",
+  "essence": "Человек рождён, чтобы кормить богов своей кровью и поддерживать движение Солнца. Его высшая честь — стать «цветком смерти», воином, павшим в бою или принесённым в жертву, и сопровождать Солнце в его небесном пути.",
+  "originStory": "Боги пять раз создавали мир и людей. В Пятую эпоху, эпоху Пятого Солнца, Кетцалькоатль спустился в Миктлан, добыл кости прежних людей и окропил их своей кровью. Так родились нынешние люди. Солнце движется по небу, питаясь драгоценной водой (чальчиуатль) — кровью жертв. Без человеческих жертв мир погрузится во тьму.",
+  "aspects": {
+    "general": {
+      "title": "Человек в целом",
+      "terms": [
+        { "word": "Тлакатль", "icon": "🧍", "script": "Tlacatl", "langName": "Науатль", "ttsLang": "es", "ttsText": "Tlacatl", "description": "Человек. Сотворён из костей прошлых эпох и крови Кетцалькоатля." },
+        { "word": "Тейолия", "icon": "❤️", "script": "Teyolia", "langName": "Науатль", "ttsLang": "es", "ttsText": "Teyolia", "description": "Душа, находящаяся в сердце. После смерти возвращается к богам." },
+        { "word": "Тоналли", "icon": "☀️", "script": "Tonalli", "langName": "Науатль", "ttsLang": "es", "ttsText": "Tonalli", "description": "Жизненная сила, тепло, связанное с днём рождения и судьбой." },
+        { "word": "Ихийотль", "icon": "💨", "script": "Ihiyotl", "langName": "Науатль", "ttsLang": "es", "ttsText": "Ihiyotl", "description": "Дыхание, страсть, находящаяся в печени." },
+        { "word": "Миктлан", "icon": "💀", "script": "Mictlan", "langName": "Науатль", "ttsLang": "es", "ttsText": "Mictlan", "description": "Подземный мир, куда уходят души умерших своей смертью." }
+      ]
+    },
+    "male": {
+      "title": "Мужской аспект",
+      "terms": [
+        { "word": "Уицилопочтли", "icon": "🐦", "script": "Huitzilopochtli", "langName": "Науатль", "ttsLang": "es", "ttsText": "Huitzilopochtli", "description": "Бог войны и Солнца, ведущий ацтеков к величию." },
+        { "word": "Тлатоани", "icon": "👑", "script": "Tlatoani", "langName": "Науатль", "ttsLang": "es", "ttsText": "Tlatoani", "description": "«Оратор» — верховный правитель, воплощение бога на земле." }
+      ]
+    },
+    "female": {
+      "title": "Женский аспект",
+      "terms": [
+        { "word": "Коатликуэ", "icon": "🐍", "script": "Coatlicue", "langName": "Науатль", "ttsLang": "es", "ttsText": "Coatlicue", "description": "«Та, что в юбке из змей». Богиня Земли, мать богов и людей." },
+        { "word": "Сиуакоатль", "icon": "👩‍👧", "script": "Cihuacoatl", "langName": "Науатль", "ttsLang": "es", "ttsText": "Cihuacoatl", "description": "«Женщина-змей». Богиня деторождения и умерших рожениц." }
+      ]
+    },
+    "childParent": {
+      "title": "Ребёнок и Родитель",
+      "terms": [
+        { "word": "Пильцинтли", "icon": "👶", "script": "Piltzintli", "langName": "Науатль", "ttsLang": "es", "ttsText": "Piltzintli", "description": "Ребёнок. Его судьбу определял тональпоуалли — священный календарь." },
+        { "word": "Татли", "icon": "👨", "script": "Tahtli", "langName": "Науатль", "ttsLang": "es", "ttsText": "Tahtli", "description": "Отец. Ответственный за воспитание сына как будущего воина." }
+      ]
+    }
+  }
+}

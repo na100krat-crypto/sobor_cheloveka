@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <title>👶 Единство в Многообразии · Зачатие и Рождение</title>
+    <link rel="stylesheet" href="css/core.css">
+    <link rel="stylesheet" href="css/themes.css">
+    <style>
+        .unity-banner { text-align: center; padding: 2rem; background: rgba(var(--bg-rgb), 0.7); backdrop-filter: blur(12px); border-radius: 32px; border: 1px solid var(--accent); margin-bottom: 2rem; }
+        .unity-banner h1 { font-size: clamp(2.5rem, 8vw, 4rem); color: var(--accent); margin-bottom: 0.5rem; }
+        .unity-banner .subtitle { font-size: 1.3rem; font-style: italic; opacity: 0.8; }
+        .lang-switcher { display: flex; justify-content: center; gap: 0.5rem; flex-wrap: wrap; margin: 1.5rem 0; }
+        .lang-switcher button { background: none; border: 1px solid var(--accent); color: var(--accent); padding: 0.4rem 1rem; border-radius: 30px; cursor: pointer; transition: 0.2s; font-size: 0.9rem; }
+        .lang-switcher button.active { background: var(--accent); color: white; }
+        .unity-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin: 2rem 0; }
+
+        .archetype-card { background: rgba(var(--bg-rgb), 0.5); backdrop-filter: blur(8px); border: 1px solid var(--border); border-radius: 24px; padding: 2rem; cursor: pointer; transition: all 0.3s; }
+        .archetype-card:hover { border-color: var(--accent); transform: translateY(-5px); box-shadow: 0 12px 25px rgba(0,0,0,0.15); }
+        .archetype-icon { font-size: 3rem; margin-bottom: 1rem; }
+        .archetype-title { font-size: 1.6rem; color: var(--accent); margin-bottom: 0.8rem; font-weight: bold; }
+        .archetype-brief { line-height: 1.6; opacity: 0.9; }
+        .archetype-detail { max-height: 0; overflow: hidden; transition: max-height 0.6s ease-in-out; margin-top: 0; }
+        .archetype-card.expanded .archetype-detail { max-height: 3000px; margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px dashed var(--border); }
+
+        .detail-quote { font-style: italic; padding: 1rem; background: rgba(var(--bg-rgb), 0.4); border-radius: 12px; margin: 1rem 0; }
+
+        .differences-block { background: rgba(var(--bg-rgb), 0.6); backdrop-filter: blur(8px); border-radius: 28px; padding: 2rem; border: 1px solid var(--border); margin: 2rem 0; }
+        .diff-card { border-left: 4px solid var(--accent); padding: 1.5rem; margin: 1.5rem 0; background: rgba(var(--bg-rgb), 0.3); border-radius: 12px; cursor: pointer; transition: 0.3s; }
+        .diff-card:hover { background: rgba(var(--bg-rgb), 0.5); }
+        .diff-detail { max-height: 0; overflow: hidden; transition: max-height 0.5s ease; }
+        .diff-card.expanded .diff-detail { max-height: 3000px; margin-top: 1rem; }
+
+        .conclusion-block { background: rgba(var(--bg-rgb), 0.7); backdrop-filter: blur(12px); border-radius: 32px; padding: 2.5rem; border: 2px solid var(--accent); text-align: center; margin: 3rem 0; cursor: pointer; transition: 0.3s; }
+        .conclusion-block:hover { border-color: var(--accent-light); }
+        .conclusion-detail { max-height: 0; overflow: hidden; transition: max-height 0.6s ease; text-align: left; }
+        .conclusion-block.expanded .conclusion-detail { max-height: 3000px; margin-top: 2rem; padding-top: 2rem; border-top: 1px dashed var(--border); }
+
+        .lang-bar { display: flex; gap: 0.3rem; flex-wrap: wrap; margin-top: 1rem; align-items: center; }
+        .lang-btn, .speak-btn { background: none; border: 1px solid var(--accent); color: var(--accent); padding: 0.2rem 0.6rem; border-radius: 20px; cursor: pointer; font-size: 0.8rem; transition: 0.2s; }
+        .lang-btn:hover, .speak-btn:hover { background: var(--accent); color: white; }
+        .speak-btn { width: 32px; height: 32px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 1rem; }
+    </style>
+</head>
+<body>
+<div class="universe">
+    <div style="display: flex; gap: 1rem; align-items: center; margin-bottom: 1rem;">
+        <a href="index.html" class="back-link">← В Атриум</a> <a href="../index.html" class="back-link">🌐 Врата</a>
+    </div>
+    <div id="themeSwitcherContainer"></div>
+
+    <div class="lang-switcher" id="langSwitcher"></div>
+
+    <div class="unity-banner">
+        <h1 data-i18n="title">👶 Единство в Многообразии</h1>
+        <p class="subtitle" data-i18n="subtitle">Анализ традиций зачатия и рождения двенадцати культур</p>
+    </div>
+
+    <div class="unity-grid" id="archetypesGrid"></div>
+
+    <div class="differences-block" id="differencesContainer">
+        <h2 style="color:var(--accent);text-align:center;margin-bottom:2rem;" data-i18n="diffTitle">⚜️ Особые Различия и их Исторические Корни</h2>
+    </div>
+
+    <div class="conclusion-block" id="conclusionBlock" onclick="toggleCard('conclusionBlock')">
+        <h2 data-i18n="concTitle">💎 Вывод: Забытое Таинство</h2>
+        <p data-i18n="concBrief" style="font-size:1.2rem;line-height:1.8;"></p>
+        <div class="conclusion-detail">
+            <p data-i18n="concDetail1"></p>
+            <p data-i18n="concDetail2"></p>
+            <div class="lang-bar" data-tts="">
+                <span style="font-size:0.8rem; opacity:0.7; margin-right:0.5rem;">▶ Озвучить:</span>
+                <button class="lang-btn" data-lang="ru" onclick="event.stopPropagation(); speakText(this)">Русский</button>
+                <button class="lang-btn" data-lang="en" onclick="event.stopPropagation(); speakText(this)">English</button>
+                <button class="lang-btn" data-lang="hi" onclick="event.stopPropagation(); speakText(this)">हिन्दी</button>
+                <button class="lang-btn" data-lang="zh" onclick="event.stopPropagation(); speakText(this)">中文</button>
+                <button class="lang-btn" data-lang="ja" onclick="event.stopPropagation(); speakText(this)">日本語</button>
+                <button class="lang-btn" data-lang="ar" onclick="event.stopPropagation(); speakText(this)">العربية</button>
+                <button class="lang-btn" data-lang="he" onclick="event.stopPropagation(); speakText(this)">עברית</button>
+                <button class="lang-btn" data-lang="la" onclick="event.stopPropagation(); speakText(this)">Latina</button>
+                <button class="lang-btn" data-lang="el" onclick="event.stopPropagation(); speakText(this)">Ελληνικά</button>
+                <button class="speak-btn" data-lang="ru" onclick="event.stopPropagation(); speakText(this)">🔊</button>
+            </div>
+        </div>
+    </div>
+    <footer style="text-align:center;margin:2rem 0;"><p>Живое Человеческое Общение — вершина иерархии.</p></footer>
+</div>
+<button id="globalStopBtn" class="global-stop-btn" title="Остановить речь">⏹️</button>
+<script src="js/themes.js"></script>
+<script>
+(function() {
+    const i18n = {
+        ru: {
+            title: "👶 Единство в Многообразии",
+            subtitle: "Анализ традиций зачатия и рождения двенадцати культур",
+            diffTitle: "⚜️ Особые Различия и их Исторические Корни",
+            concTitle: "💎 Вывод: Забытое Таинство",
+            concBrief: "Современная медицина сосредоточена на физиологии, часто игнорируя душу. Мы забыли, что роды — это не просто биологический процесс, а приход в мир новой души, требующей сакральной защиты. Наш Собор хранит эти знания.",
+            concDetail1: "Мы видим, как древние обряды и ритуалы, освящающие зачатие и рождение, были отброшены как «суеверия». Повитухи, знавшие молитвы и травы, заменены на конвейер роддомов, а плацента — на биологические отходы. Мы потеряли связь с таинством появления жизни.",
+            concDetail2: "<p><strong>Ценность возвращения сакрального измерения рождению невозможно переоценить.</strong> Когда зачатие освящено молитвой, когда роды проходят в атмосфере любви и поддержки, когда первый крик младенца встречают благословением, а не холодным светом ламп — тогда в мир приходит здоровая и целостная душа. Нести это знание сегодня — значит дать нашим детям и внукам шанс родиться не в травме, а в Ладу. Возродить это знание — значит исцелить саму основу человеческой жизни.</p>",
+            archTitles: ["Сакральность Зачатия", "Повитуха и Помощь", "Плацента как Святыня", "Имя как Код Судьбы", "Грудное Вскармливание"],
+            archBriefs: [
+                "Зачатие — не биохимия, а таинство, угодное богам и предкам.",
+                "Опытная женщина, хранительница знаний, часто с шаманским даром.",
+                "Плацента и пуповина — сакральные объекты, обладающие силой и защитой.",
+                "Имя даётся не случайно, а по звёздам, дням недели или священным текстам.",
+                "Священный долг матери, дар богов, длящийся до 2-3 лет."
+            ],
+            archDetails: [
+                `<p>Во всех традициях зачатие было не просто физиологическим актом, а таинством, в котором участвовали высшие силы. В ведической Индии это была <strong>Гарбхадхана</strong> — священная санскара, призывающая душу. У славян молились <strong>Роду и Рожаницам</strong>. У зулусов считали, что души детей посылают <strong>амадлози</strong> — предки.</p>
+                <div class="detail-quote">«Каждая душа приходит в мир со своей миссией, и святость родителей — в чистоте её призвания». — Ведический принцип.</div>
+                <p>Сегодня зачатие стало либо медицинской процедурой, либо случайностью. Вернуть ему сакральность — значит осознать себя со-творцами, призывающими новую жизнь.</p>`,
+                `<p>Роды никогда не были делом только роженицы. Ей всегда помогала <strong>повитуха</strong> (бабка, акушерка, дайи, майя, обсетрикс). Это была мудрая, опытная женщина, владевшая не только практическими навыками, но и молитвами, заговорами и травничеством. Она была проводником между мирами, помогая новой душе войти в этот мир.</p>
+                <div class="detail-quote">«Руки повитухи — это руки Богини-Матери». — Эта мудрость была универсальна от Сибири до Африки.</div>
+                <p>Современная система родовспоможения, при всей её эффективности, лишила этот процесс души и личного, сакрального контакта. Вернуть уважение к роли повитухи — значит очеловечить рождение.</p>`,
+                `<p>Плацента и пуповина никогда не были просто «последом». У многих народов их закапывали под священным деревом (аборигены), высушивали и хранили как мощный оберег (тамилы), оправляли в золото или закапывали в доме, чтобы связь с родом не прерывалась. Плацента считалась астральным двойником ребёнка.</p>
+                <div class="detail-quote">«Плацента — это первое одеяние души на Земле». — Шаманская мудрость.</div>
+                <p>Сегодня плацента считается биологическими отходами. Мы теряем этот мощнейший символ связи с родом и силой земли. Исцеление этого отношения — это исцеление нашей связи с самой Жизнью.</p>`,
+                `<p>Имя везде было не просто ярлыком, а кодом судьбы. В Индии его выбирали по <strong>накшатре</strong> (звезде рождения), у акан — по <strong>дню недели</strong> (Кваси, Аджоа), в иудаизме — в момент <strong>Брит-милы</strong>, а в суфизме — сразу после <strong>азана</strong>, произнесённого в правое ухо. Имя связывало душу с её небесным корнем.</p>
+                <div class="detail-quote">«Пока произносится имя, человек живёт». — Египетская мудрость о бессмертии Рен.</div>
+                <p>Сегодня имена часто даются по моде или в честь поп-кумиров. Вернуть сакральность наречению имени — значит дать ребёнку его истинный, сильный код, а не пустой звук.</p>`,
+                `<p>Грудное вскармливание было не просто питанием, а священным долгом, актом передачи любви, иммунитета и мудрости. В Индии мать, кормящая дитя, почиталась как <strong>Парвати</strong>, в христианстве — как <strong>Богородица-Млекопитательница</strong>. Кормление длилось до 2-3 лет, создавая неразрывную психоэмоциональную связь между матерью и ребёнком.</p>
+                <div class="detail-quote">«Молоко матери — это жидкая любовь». — Эта универсальная истина была понятна всем.</div>
+                <p>Сегодня, когда грудное вскармливание сокращается до нескольких месяцев или заменяется искусственным, мы теряем эту фундаментальную связь. Вернуть ему сакральный статус — значит дать нашим детям базовое доверие к миру и чувство защищённости.</p>`
+            ],
+            diffTitles: ["🪷 Восток — Ритуальная Нечистота", "🏛️ Запад — Освящение в Храме", "❄️ Север — Закаливание с Рождения", "🪘 Шаманские Традиции — Возвращение Предка"],
+            diffBriefs: [
+                "Послеродовой период (Сутaka) как время изоляции и очищения.",
+                "Крещение, обрезание, акика — врата в духовную общину.",
+                "Обтирание снегом, испытание холодом, наречение в честь воинственного предка.",
+                "Душа ребёнка — это вернувшийся дух умершего предка или тотема."
+            ],
+            diffDetails: [
+                `<p><strong>Суть:</strong> На Востоке (в Индии, Китае, Японии) роды считались временем ритуальной нечистоты (<strong>Сутaka</strong>). Мать и дитя соблюдали период изоляции и строгих табу, после чего проводился очистительный обряд (воцерковление, омия-маири и т.д.). Это защищало их от злых духов и давало время на восстановление.</p>
+                <p><strong>Исторический корень:</strong> Древние ведические и конфуцианские законы ритуальной чистоты, направленные на защиту самых уязвимых членов общества.</p>`,
+                `<p><strong>Суть:</strong> На Западе (в христианстве, иудаизме, исламе) рождение сразу вводило младенца в духовную общину через таинство или обряд. Крещение, обрезание (Брит-мила), акика и наречение имени — всё это делало ребёнка членом Церкви или уммы, ставя его под прямую защиту Бога.</p>
+                <p><strong>Исторический корень:</strong> Авраамические заповеди, где каждый верующий с рождения принадлежит к своей общине и находится под её защитой.</p>`,
+                `<p><strong>Суть:</strong> На суровом Севере младенцев с первых дней закаляли и проверяли на выживаемость. Слабых могли оставить на склоне холма. Выживших обтирали снегом, окунали в холодную воду и сразу нарекали именем сильного предка, чтобы его дух перешёл в ребёнка.</p>
+                <p><strong>Исторический корень:</strong> Экстремальный климат и постоянная борьба за ресурсы. Естественный отбор был жесток, и выжить должен был сильнейший.</p>`,
+                `<p><strong>Суть:</strong> В шаманских культурах душа ребёнка — это вернувшийся дух умершего предка или тотема. Его приход готовили заранее, гадая о его намерениях, а после рождения проводили обряды, чтобы «вспомнить» его истинное имя и предназначение.</p>
+                <p><strong>Исторический корень:</strong> Вера в перерождение душ внутри рода (анимизм и тотемизм).</p>`
+            ]
+        },
+        en: {
+            title: "👶 Unity in Diversity",
+            subtitle: "Analysis of conception and birth traditions across twelve cultures",
+            diffTitle: "⚜️ Key Differences and Their Historical Roots",
+            concTitle: "💎 Conclusion: The Forgotten Mystery",
+            concBrief: "Modern medicine focuses on physiology, often ignoring the soul. We have forgotten that childbirth is not just a biological process, but the arrival of a new soul into the world, requiring sacred protection. Our Cathedral preserves this knowledge.",
+            concDetail1: "We see how ancient rites and rituals sanctifying conception and birth were discarded as 'superstitions'. Midwives who knew prayers and herbs have been replaced by the maternity ward conveyor belt, and the placenta has become biological waste. We have lost the connection with the mystery of life's emergence.",
+            concDetail2: "<p><strong>The value of restoring a sacred dimension to birth cannot be overestimated.</strong> When conception is sanctified by prayer, when childbirth takes place in an atmosphere of love and support, when a baby's first cry is met with a blessing, not the cold light of lamps — then a healthy and whole soul comes into the world. To carry this knowledge today is to give our children and grandchildren a chance to be born not in trauma, but in Lad (Harmony). To revive this knowledge is to heal the very foundation of human life.</p>",
+            archTitles: ["Sacredness of Conception", "The Midwife and Her Help", "The Placenta as a Sacred Object", "The Name as a Code of Destiny", "Breastfeeding as a Sacred Duty"],
+            archBriefs: [
+                "Conception is not biochemistry, but a mystery pleasing to gods and ancestors.",
+                "An experienced woman, a keeper of knowledge, often with a shamanic gift.",
+                "The placenta and umbilical cord are sacred objects, possessing power and protection.",
+                "A name is not given by chance, but by stars, days of the week, or sacred texts.",
+                "The sacred duty of the mother, a gift from the gods, lasting up to 2-3 years."
+            ],
+            archDetails: [
+                `<p>In all traditions, conception was not just a physiological act, but a mystery involving higher powers. In Vedic India, it was <strong>Garbhadhana</strong> — a sacred samskara summoning the soul. Among the Slavs, they prayed to <strong>Rod and Rozhanitsy</strong>. The Zulus believed that the souls of children were sent by <strong>amadlozi</strong> — the ancestors.</p>
+                <div class="detail-quote">"Every soul comes into the world with its own mission, and the holiness of parents lies in the purity of its calling." — Vedic principle.</div>
+                <p>Today, conception has become either a medical procedure or an accident. To return its sacredness is to realize oneself as a co-creator, summoning a new life.</p>`,
+                `<p>Childbirth was never just the mother's business. She was always assisted by a <strong>midwife</strong> (babka, dai, maia, obstetrix). This was a wise, experienced woman, skilled not only in practical matters but also in prayers, incantations, and herbalism. She was a conduit between worlds, helping the new soul enter this world.</p>
+                <div class="detail-quote">"The hands of a midwife are the hands of the Mother Goddess." — This wisdom was universal from Siberia to Africa.</div>
+                <p>The modern obstetric system, for all its effectiveness, has stripped this process of soul and personal, sacred contact. To restore respect for the role of the midwife is to humanize birth.</p>`,
+                `<p>The placenta and umbilical cord were never just 'afterbirth'. In many nations, they were buried under a sacred tree (Aborigines), dried and kept as a powerful amulet (Tamils), encased in gold, or buried in the home to keep the connection with the kin unbroken. The placenta was considered the astral double of the child.</p>
+                <div class="detail-quote">"The placenta is the soul's first garment on Earth." — Shamanic wisdom.</div>
+                <p>Today, the placenta is considered biological waste. We are losing this powerful symbol of connection with the kin and the power of the earth. Healing this relationship is healing our connection with Life itself.</p>`,
+                `<p>A name was never just a label, but a code of destiny. In India, it was chosen by <strong>nakshatra</strong> (birth star), among the Akan by the <strong>day of the week</strong> (Kwasi, Adwoa), in Judaism at the moment of <strong>Brit Milah</strong>, and in Sufism immediately after the <strong>adhan</strong> whispered into the right ear. The name linked the soul to its celestial root.</p>
+                <div class="detail-quote">"As long as the name is spoken, the person lives." — Egyptian wisdom about the immortality of the Ren.</div>
+                <p>Today, names are often given according to fashion or in honor of pop idols. To restore the sacredness of naming is to give a child its true, powerful code, not an empty sound.</p>`,
+                `<p>Breastfeeding was not just nourishment, but a sacred duty, an act of transmitting love, immunity, and wisdom. In India, a nursing mother was revered as <strong>Parvati</strong>, in Christianity as the <strong>Nursing Mother of God</strong>. Feeding lasted up to 2-3 years, creating an unbreakable psycho-emotional bond between mother and child.</p>
+                <div class="detail-quote">"A mother's milk is liquid love." — This universal truth was understood by all.</div>
+                <p>Today, when breastfeeding is reduced to a few months or replaced with formula, we lose this fundamental connection. To restore its sacred status is to give our children basic trust in the world and a sense of security.</p>`
+            ],
+            diffTitles: ["🪷 East — Ritual Impurity", "🏛️ West — Sanctification in the Temple", "❄️ North — Hardening from Birth", "🪘 Shamanic Traditions — Return of the Ancestor"],
+            diffBriefs: [
+                "The postpartum period (Sutaka) as a time of isolation and purification.",
+                "Baptism, circumcision, aqiqah — the gateway into the spiritual community.",
+                "Rubbing with snow, testing by cold, naming after a warlike ancestor.",
+                "The child's soul is the returning spirit of a deceased ancestor or totem."
+            ],
+            diffDetails: [
+                `<p><strong>Essence:</strong> In the East (India, China, Japan), childbirth was considered a time of ritual impurity (<strong>Sutaka</strong>). Mother and child observed a period of isolation and strict taboos, after which a purification rite was performed (churching, omiya-mairi, etc.). This protected them from evil spirits and allowed time for recovery.</p>
+                <p><strong>Historical Root:</strong> Ancient Vedic and Confucian laws of ritual purity aimed at protecting the most vulnerable members of society.</p>`,
+                `<p><strong>Essence:</strong> In the West (Christianity, Judaism, Islam), birth immediately introduced the infant into the spiritual community through a sacrament or rite. Baptism, circumcision (Brit Milah), aqiqah, and naming — all this made the child a member of the Church or Ummah, placing them under the direct protection of God.</p>
+                <p><strong>Historical Root:</strong> Abrahamic commandments, where every believer from birth belongs to their community and is under its protection.</p>`,
+                `<p><strong>Essence:</strong> In the harsh North, infants were hardened and tested for survival from the first days. The weak could be left on a hillside. Survivors were rubbed with snow, dipped in cold water, and immediately named after a strong ancestor so their spirit would pass into the child.</p>
+                <p><strong>Historical Root:</strong> An extreme climate and constant struggle for resources. Natural selection was cruel, and only the strongest had to survive.</p>`,
+                `<p><strong>Essence:</strong> In shamanic cultures, the child's soul is the returning spirit of a deceased ancestor or totem. Its arrival was prepared in advance, divining its intentions, and after birth, rituals were performed to 'remember' its true name and purpose.</p>
+                <p><strong>Historical Root:</strong> Belief in the reincarnation of souls within the kin (animism and totemism).</p>`
+            ]
+        }
+    };
+
+    let currentLang = 'ru';
+
+    function applyLanguage(lang) {
+        currentLang = lang;
+        const t = i18n[lang] || i18n['ru'];
+        document.querySelectorAll('[data-i18n]').forEach(el => {
+            const key = el.dataset.i18n;
+            if (t[key]) el.innerHTML = t[key];
+        });
+        document.querySelectorAll('.archetype-title').forEach((el, i) => { if (t.archTitles?.[i]) el.textContent = t.archTitles[i]; });
+        document.querySelectorAll('.archetype-brief').forEach((el, i) => { if (t.archBriefs?.[i]) el.textContent = t.archBriefs[i]; });
+        document.querySelectorAll('.archetype-detail').forEach((detail, i) => {
+            if (t.archDetails?.[i]) {
+                const langBar = detail.querySelector('.lang-bar');
+                detail.innerHTML = (t.archDetails[i] || '') + (langBar?.outerHTML || '');
+            }
+        });
+        document.querySelectorAll('.diff-card > h3').forEach((el, i) => { if (t.diffTitles?.[i]) el.textContent = t.diffTitles[i]; });
+        document.querySelectorAll('.diff-card > p:first-of-type').forEach((el, i) => { if (t.diffBriefs?.[i]) el.textContent = t.diffBriefs[i]; });
+        document.querySelectorAll('.diff-detail').forEach((detail, i) => {
+            if (t.diffDetails?.[i]) {
+                const langBar = detail.querySelector('.lang-bar');
+                detail.innerHTML = (t.diffDetails[i] || '') + (langBar?.outerHTML || '');
+            }
+        });
+        document.querySelectorAll('#langSwitcher button').forEach(btn => btn.classList.toggle('active', btn.dataset.lang === lang));
+        localStorage.setItem('lang', lang);
+        updateAllTTSData();
+    }
+
+    function buildLangSwitcher() {
+        const container = document.getElementById('langSwitcher');
+        [{code:'ru', name:'Русский'}, {code:'en', name:'English'}].forEach(l => {
+            const btn = document.createElement('button');
+            btn.textContent = l.name; btn.dataset.lang = l.code;
+            btn.addEventListener('click', () => applyLanguage(l.code));
+            container.appendChild(btn);
+        });
+    }
+
+    function getFullText(card) { return (card?.querySelector('.archetype-brief')?.innerText || '') + ' ' + (card?.querySelector('.archetype-detail')?.innerText || ''); }
+    function getFullDiffText(card) { return (card?.querySelector('p:first-of-type')?.innerText || '') + ' ' + (card?.querySelector('.diff-detail')?.innerText || ''); }
+
+    function updateAllTTSData() {
+        document.querySelectorAll('.archetype-card .lang-bar').forEach(b => { const c = b.closest('.archetype-card'); if(c) b.dataset.tts = getFullText(c); });
+        document.querySelectorAll('.diff-card .lang-bar').forEach(b => { const c = b.closest('.diff-card'); if(c) b.dataset.tts = getFullDiffText(c); });
+        const cBar = document.querySelector('.conclusion-block .lang-bar');
+        if(cBar) {
+            const texts = []; document.querySelectorAll('[data-i18n="concBrief"], [data-i18n="concDetail1"], [data-i18n="concDetail2"]').forEach(el => { if(el.innerText) texts.push(el.innerText); });
+            cBar.dataset.tts = texts.join(' ');
+        }
+    }
+
+    window.toggleCard = (id) => document.getElementById(id).classList.toggle('expanded');
+    window.speakText = (btn) => {
+        if (!window.speechSynthesis) return;
+        window.speechSynthesis.cancel();
+        const text = btn.closest('.lang-bar')?.dataset.tts;
+        if (!text) return;
+        const u = new SpeechSynthesisUtterance(text);
+        u.lang = btn.dataset.lang || 'ru'; u.rate = 0.9;
+        window.speechSynthesis.speak(u);
+    };
+    document.getElementById('globalStopBtn').addEventListener('click', () => { if (window.speechSynthesis) window.speechSynthesis.cancel(); });
+
+    function renderArchetypes() {
+        const grid = document.getElementById('archetypesGrid');
+        grid.innerHTML = [{icon:"🤰"},{icon:"👵"},{icon:"🌿"},{icon:"📛"},{icon:"🤱"}].map((a,i) => `
+            <div class="archetype-card" id="arch-${i}" onclick="toggleCard('arch-${i}')">
+                <div class="archetype-icon">${a.icon}</div><div class="archetype-title"></div><div class="archetype-brief"></div>
+                <div class="archetype-detail"><div class="lang-bar"><span style="font-size:0.8rem;opacity:0.7;margin-right:0.5rem;">▶</span><button class="lang-btn" data-lang="ru" onclick="event.stopPropagation(); speakText(this)">Рус</button><button class="lang-btn" data-lang="en" onclick="event.stopPropagation(); speakText(this)">En</button><button class="lang-btn" data-lang="hi" onclick="event.stopPropagation(); speakText(this)">हिन्दी</button><button class="lang-btn" data-lang="zh" onclick="event.stopPropagation(); speakText(this)">中文</button><button class="lang-btn" data-lang="ja" onclick="event.stopPropagation(); speakText(this)">日本語</button><button class="lang-btn" data-lang="ar" onclick="event.stopPropagation(); speakText(this)">العربية</button><button class="lang-btn" data-lang="he" onclick="event.stopPropagation(); speakText(this)">עברית</button><button class="lang-btn" data-lang="la" onclick="event.stopPropagation(); speakText(this)">Latina</button><button class="lang-btn" data-lang="el" onclick="event.stopPropagation(); speakText(this)">Ελληνικά</button><button class="speak-btn" data-lang="ru" onclick="event.stopPropagation(); speakText(this)">🔊</button></div></div>
+            </div>`).join('');
+    }
+
+    function renderDifferences() {
+        const container = document.getElementById('differencesContainer');
+        [{},{},{},{}].forEach((d,i) => {
+            const card = document.createElement('div'); card.className = 'diff-card'; card.id = `diff-${i}`;
+            card.innerHTML = `<h3></h3><p></p><div class="diff-detail"><div class="lang-bar"><span style="font-size:0.8rem;opacity:0.7;margin-right:0.5rem;">▶</span><button class="lang-btn" data-lang="ru" onclick="event.stopPropagation(); speakText(this)">Рус</button><button class="lang-btn" data-lang="en" onclick="event.stopPropagation(); speakText(this)">En</button><button class="lang-btn" data-lang="hi" onclick="event.stopPropagation(); speakText(this)">हिन्दी</button><button class="lang-btn" data-lang="zh" onclick="event.stopPropagation(); speakText(this)">中文</button><button class="lang-btn" data-lang="ja" onclick="event.stopPropagation(); speakText(this)">日本語</button><button class="lang-btn" data-lang="ar" onclick="event.stopPropagation(); speakText(this)">العربية</button><button class="lang-btn" data-lang="he" onclick="event.stopPropagation(); speakText(this)">עברית</button><button class="lang-btn" data-lang="la" onclick="event.stopPropagation(); speakText(this)">Latina</button><button class="lang-btn" data-lang="el" onclick="event.stopPropagation(); speakText(this)">Ελληνικά</button><button class="speak-btn" data-lang="ru" onclick="event.stopPropagation(); speakText(this)">🔊</button></div></div>`;
+            card.onclick = (e) => { if (!e.target.closest('button')) card.classList.toggle('expanded'); };
+            container.appendChild(card);
+        });
+    }
+
+    buildLangSwitcher(); applyLanguage(localStorage.getItem('lang') || 'ru');
+    renderArchetypes(); renderDifferences(); updateAllTTSData();
+})();
+</script>
+</body>
+</html>

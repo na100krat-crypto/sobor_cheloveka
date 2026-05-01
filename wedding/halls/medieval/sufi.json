@@ -1,0 +1,45 @@
+{
+  "traditionName": "Суфийская свадьба (Никах)",
+  "essence": "Никах в суфизме — это священный завет, отражающий любовь души к Богу. Супруги становятся спутниками на пути (тарикат), поддерживая друг друга в зикре и служении, чтобы достичь фана (растворения в Возлюбленном).",
+  "originStory": "Брак Пророка Мухаммада с Хадиджей — образец супружеской любви и верности. Суфии, такие как Ибн Араби, видели в браке символ единства бытия. Свадьба Джалаладдина Руми (XIII в.) была событием, объединившим общину. Дары включали благовония, книги, одежду и пожертвования для дервишей.",
+  "aspects": {
+    "sacred": {
+      "title": "💞 Сакральная Суть",
+      "terms": [
+        { "word": "Никах", "icon": "💍", "script": "نكاح", "langName": "Арабский", "ttsLang": "ar", "ttsText": "نكاح", "ttsFallback": "Nikah", "description": "Брачный договор, освящённый Богом. В суфизме — отражение союза с Возлюбленным." },
+        { "word": "Любовь (Ишк)", "icon": "❤️", "script": "عشق", "langName": "Арабский", "ttsLang": "ar", "ttsText": "عشق", "ttsFallback": "Ishq", "description": "Всепоглощающая божественная любовь. В браке проявляется как самоотверженность и стремление к Богу." },
+        { "word": "Свобода (Хуррийя)", "icon": "🕊️", "script": "حرية", "langName": "Арабский", "ttsLang": "ar", "ttsText": "حرية", "ttsFallback": "Hurriya", "description": "Освобождение от нафса (эго). Брак помогает преодолеть низменные страсти." },
+        { "word": "Отношение (Сохбат)", "icon": "🤝", "script": "صحبة", "langName": "Арабский", "ttsLang": "ar", "ttsText": "صحبة", "ttsFallback": "Sohbat", "description": "Духовное общение, дружба. Супруги — сохбат на пути к Истине." },
+        { "word": "Ответственность (Амана)", "icon": "⚖️", "script": "أمانة", "langName": "Арабский", "ttsLang": "ar", "ttsText": "أمانة", "ttsFallback": "Amana", "description": "Доверенное Богом. Муж и жена отвечают друг за друга перед Ним." }
+      ]
+    },
+    "preparation": {
+      "title": "🪞 Путь и Подготовка",
+      "terms": [
+        { "word": "Возраст", "icon": "📅", "script": "سن", "langName": "Арабский", "ttsLang": "ar", "ttsText": "سن", "ttsFallback": "Sinn", "description": "Традиционно по достижении зрелости (булуг). Сегодня по законам страны." },
+        { "word": "Хитба", "icon": "💬", "script": "خطبة", "langName": "Арабский", "ttsLang": "ar", "ttsText": "خطبة", "ttsFallback": "Khitba", "description": "Сватовство и помолвка. Чтение Фатихи." },
+        { "word": "Махр", "icon": "🎁", "script": "مهر", "langName": "Арабский", "ttsLang": "ar", "ttsText": "مهر", "ttsFallback": "Mahr", "description": "Брачный дар жене, её исключительная собственность." },
+        { "word": "Шейх", "icon": "🧙", "script": "شيخ", "langName": "Арабский", "ttsLang": "ar", "ttsText": "شيخ", "ttsFallback": "Shaykh", "description": "Духовный наставник, часто проводящий зикр и дающий благословение." }
+      ]
+    },
+    "ritual": {
+      "title": "🎭 Священное Действо",
+      "terms": [
+        { "word": "Жених", "icon": "🤵", "script": "عريس", "langName": "Арабский", "ttsLang": "ar", "ttsText": "عريس", "ttsFallback": "Aris", "description": "Одевается в простые, чистые одежды, часто белые." },
+        { "word": "Невеста", "icon": "👰", "script": "عروس", "langName": "Арабский", "ttsLang": "ar", "ttsText": "عروس", "ttsFallback": "Arus", "description": "Наряд скромный, закрытый. Украшения символизируют внутреннюю красоту." },
+        { "word": "Иджаб ва Кабуль", "icon": "🤝", "script": "إيجاب وقبول", "langName": "Арабский", "ttsLang": "ar", "ttsText": "إيجاب وقبول", "ttsFallback": "Ijab wa Qabul", "description": "Предложение и согласие. Произносится при свидетелях." },
+        { "word": "Хутба", "icon": "📜", "script": "خطبة", "langName": "Арабский", "ttsLang": "ar", "ttsText": "خطبة", "ttsFallback": "Khutba", "description": "Проповедь о святости брака." },
+        { "word": "Зикр", "icon": "📿", "script": "ذكر", "langName": "Арабский", "ttsLang": "ar", "ttsText": "ذكر", "ttsFallback": "Dhikr", "description": "Поминание Бога. Часто совершается коллективно на свадьбе." },
+        { "word": "Валима", "icon": "🍖", "script": "وليمة", "langName": "Арабский", "ttsLang": "ar", "ttsText": "وليمة", "ttsFallback": "Walima", "description": "Свадебный пир. Угощение для гостей, особенно бедных." }
+      ]
+    },
+    "fruits": {
+      "title": "🌳 Плоды Лада",
+      "terms": [
+        { "word": "Сакина", "icon": "🕊️", "script": "سكينة", "langName": "Арабский", "ttsLang": "ar", "ttsText": "سكينة", "ttsFallback": "Sakina", "description": "Божественный покой, нисходящий на семью." },
+        { "word": "Мавадда ва Рахма", "icon": "❤️", "script": "مودة ورحمة", "langName": "Арабский", "ttsLang": "ar", "ttsText": "مودة ورحمة", "ttsFallback": "Mawadda wa Rahma", "description": "Любовь и милосердие, даруемые Богом супругам." },
+        { "word": "Фана", "icon": "🔥", "script": "فناء", "langName": "Арабский", "ttsLang": "ar", "ttsText": "فناء", "ttsFallback": "Fana", "description": "Растворение эго. В браке супруги учатся умирать для себя." }
+      ]
+    }
+  }
+}

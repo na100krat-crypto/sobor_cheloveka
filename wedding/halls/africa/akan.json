@@ -1,0 +1,44 @@
+{
+  "traditionName": "Свадьба Акан",
+  "essence": "Брак у акан (аваре) — это священный союз, в котором кра (душа) супругов соединяются перед Ньяме. День недели рождения играет ключевую роль в определении совместимости и характера будущей семьи.",
+  "originStory": "Традиции акан (Гана) глубоко укоренены в культе предков и верховного бога Ньяме. Свадебные обряды включают сложные церемонии «стука в дверь» (кокооко) и обмена дарами. Великие свадьбы ашанти (например, свадьба Премпе I) были событиями государственной важности. Дары включали золото (символ солнца и власти), ткани кенте, орехи кола и пальмовое вино.",
+  "aspects": {
+    "sacred": {
+      "title": "💞 Сакральная Суть",
+      "terms": [
+        { "word": "Аваре", "icon": "💍", "script": "Awareɛ", "langName": "Акан", "ttsLang": "ak", "ttsText": "Awareɛ", "ttsFallback": "Awaree", "description": "Брак. Соединение двух кра перед Ньяме." },
+        { "word": "Любовь (Одо)", "icon": "❤️", "script": "Ɔdɔ", "langName": "Акан", "ttsLang": "ak", "ttsText": "Ɔdɔ", "ttsFallback": "Odo", "description": "Любовь, привязанность. Проявляется в заботе и уважении." },
+        { "word": "Свобода (Ахотɔ)", "icon": "🕊️", "script": "Ahoto", "langName": "Акан", "ttsLang": "ak", "ttsText": "Ahoto", "ttsFallback": "Ahoto", "description": "Добровольный союз, часто с согласия родителей." },
+        { "word": "Отношение (Абусуа)", "icon": "🤝", "script": "Abusua", "langName": "Акан", "ttsLang": "ak", "ttsText": "Abusua", "ttsFallback": "Abusua", "description": "Семья, род. Брак соединяет две абусуа." },
+        { "word": "Ответственность (Асоɛ)", "icon": "⚖️", "script": "Asoɛ", "langName": "Акан", "ttsLang": "ak", "ttsText": "Asoɛ", "ttsFallback": "Asoe", "description": "Долг перед семьёй и общиной." }
+      ]
+    },
+    "preparation": {
+      "title": "🪞 Путь и Подготовка",
+      "terms": [
+        { "word": "Возраст", "icon": "📅", "script": "Mfe", "langName": "Акан", "ttsLang": "ak", "ttsText": "Mfe", "ttsFallback": "Mfe", "description": "Традиционно после половозрелости. Сегодня по закону Ганы — 18 лет." },
+        { "word": "Кокооко", "icon": "💬", "script": "Kɔkɔɔkɔ", "langName": "Акан", "ttsLang": "ak", "ttsText": "Kɔkɔɔkɔ", "ttsFallback": "Kokoooko", "description": "«Стук в дверь». Семья жениха официально просит руки невесты." },
+        { "word": "Тири нса", "icon": "🍷", "script": "Tiri nsa", "langName": "Акан", "ttsLang": "ak", "ttsText": "Tiri nsa", "ttsFallback": "Tiri nsa", "description": "Подношение пальмового вина отцу невесты. Символ согласия." },
+        { "word": "Обаапа", "icon": "👩", "script": "Obaapa", "langName": "Акан", "ttsLang": "ak", "ttsText": "Obaapa", "ttsFallback": "Obaapa", "description": "Почтенная женщина, посредница." }
+      ]
+    },
+    "ritual": {
+      "title": "🎭 Священное Действо",
+      "terms": [
+        { "word": "Жених", "icon": "🤵", "script": "Kunu", "langName": "Акан", "ttsLang": "ak", "ttsText": "Kunu", "ttsFallback": "Kunu", "description": "Одевается в ткань кенте, часто с золотыми украшениями." },
+        { "word": "Невеста", "icon": "👰", "script": "Ɔyere", "langName": "Акан", "ttsLang": "ak", "ttsText": "Ɔyere", "ttsFallback": "Oyere", "description": "Наряд — кенте или каба (блуза) и слит (юбка). Украшения из золота и бисера." },
+        { "word": "Супруги", "icon": "💑", "script": "Okunu ne Ɔyere", "langName": "Акан", "ttsLang": "ak", "ttsText": "Okunu ne Ɔyere", "ttsFallback": "Okunu ne Oyere", "description": "Муж и жена." },
+        { "word": "Кра", "icon": "🕊️", "script": "Kra", "langName": "Акан", "ttsLang": "ak", "ttsText": "Kra", "ttsFallback": "Kra", "description": "Душа. Благословение жреца (окомфо) на гармонию кра." },
+        { "word": "Пир", "icon": "🍖", "script": "Adidie", "langName": "Акан", "ttsLang": "ak", "ttsText": "Adidie", "ttsFallback": "Adidie", "description": "Угощение: фуфу, суп из арахиса, жареная рыба, ямс." }
+      ]
+    },
+    "fruits": {
+      "title": "🌳 Плоды Лада",
+      "terms": [
+        { "word": "Абусуа", "icon": "🌳", "script": "Abusua", "langName": "Акан", "ttsLang": "ak", "ttsText": "Abusua", "ttsFallback": "Abusua", "description": "Семья, основанная на материнской линии." },
+        { "word": "Мма", "icon": "👶", "script": "Mma", "langName": "Акан", "ttsLang": "ak", "ttsText": "Mma", "ttsFallback": "Mma", "description": "Дети. Продолжение рода." },
+        { "word": "Кенте", "icon": "🎁", "script": "Kente", "langName": "Акан", "ttsLang": "ak", "ttsText": "Kente", "ttsFallback": "Kente", "description": "Традиционная ткань. Дар, символизирующий богатство и статус." }
+      ]
+    }
+  }
+}

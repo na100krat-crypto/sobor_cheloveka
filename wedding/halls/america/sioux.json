@@ -1,0 +1,45 @@
+{
+  "traditionName": "Свадьба Сиу (Лакота)",
+  "essence": "Брак у лакота (вичаша вакан) — это священный обряд, отражающий союз Неба и Земли. Он скрепляется трубкой мира (чанунпа), благословением святого человека и пиром. Цель — воспитание детей в уважении к Вакан-Танка и народу.",
+  "originStory": "Свадебные обряды лакота передавались изустно. Белая Буйволица принесла священную трубку и семь обрядов. Брак заключался часто с уплатой выкупа лошадьми. Великие свадьбы вождей, таких как Сидящий Бык, объединяли кланы. Дары включали лошадей, одеяла, бисерные изделия и мясо бизона.",
+  "aspects": {
+    "sacred": {
+      "title": "💞 Сакральная Суть",
+      "terms": [
+        { "word": "Вичаша вакан", "icon": "💍", "script": "Wičháša Wakȟáŋ", "langName": "Лакота", "ttsLang": "en", "ttsText": "Wichasha Wakan", "ttsFallback": "Wichasha Wakan", "description": "Святой брак. Освящён Вакан-Танка." },
+        { "word": "Любовь (Ваште)", "icon": "❤️", "script": "Wašté", "langName": "Лакота", "ttsLang": "en", "ttsText": "Waste", "ttsFallback": "Waste", "description": "Добро, красота, любовь. Проявляется в уважении и заботе." },
+        { "word": "Свобода (Ойате)", "icon": "🕊️", "script": "Oyáte", "langName": "Лакота", "ttsLang": "en", "ttsText": "Oyate", "ttsFallback": "Oyate", "description": "Народ, нация. Свобода в служении своему народу." },
+        { "word": "Отношение (Тиошпайе)", "icon": "🤝", "script": "Tiyóšpaye", "langName": "Лакота", "ttsLang": "en", "ttsText": "Tiyoshpaye", "ttsFallback": "Tiyoshpaye", "description": "Расширенная семья, клан. Брак соединяет тиошпайе." },
+        { "word": "Ответственность (Вачхин)", "icon": "⚖️", "script": "Wačhíŋ", "langName": "Лакота", "ttsLang": "en", "ttsText": "Wachin", "ttsFallback": "Wachin", "description": "Долг. Муж — охотник и воин, жена — хранительница типи." }
+      ]
+    },
+    "preparation": {
+      "title": "🪞 Путь и Подготовка",
+      "terms": [
+        { "word": "Возраст", "icon": "📅", "script": "Waníyetu", "langName": "Лакота", "ttsLang": "en", "ttsText": "Waniyetu", "ttsFallback": "Waniyetu", "description": "Девушек выдавали замуж после половозрелости, юношей — после первых воинских подвигов." },
+        { "word": "Сватовство", "icon": "💬", "script": "Wóyute", "langName": "Лакота", "ttsLang": "en", "ttsText": "Woyute", "ttsFallback": "Woyute", "description": "Семья жениха посылала уважаемого человека (эйапаха) с дарами к семье невесты." },
+        { "word": "Выкуп", "icon": "🐎", "script": "Šúŋkawakaŋ", "langName": "Лакота", "ttsLang": "en", "ttsText": "Shunkawakan", "ttsFallback": "Shunkawakan", "description": "Лошади. Главный выкуп за невесту, символ богатства и уважения." },
+        { "word": "Вичаша вакан", "icon": "🦅", "script": "Wičháša Wakȟáŋ", "langName": "Лакота", "ttsLang": "en", "ttsText": "Wichasha Wakan", "ttsFallback": "Wichasha Wakan", "description": "Святой человек, шаман. Определял благоприятное время." }
+      ]
+    },
+    "ritual": {
+      "title": "🎭 Священное Действо",
+      "terms": [
+        { "word": "Жених", "icon": "🤵", "script": "Wičháša", "langName": "Лакота", "ttsLang": "en", "ttsText": "Wichasha", "ttsFallback": "Wichasha", "description": "Одевался в кожаную рубаху и леггинсы, головной убор с перьями." },
+        { "word": "Невеста", "icon": "👰", "script": "Wíŋyaŋ", "langName": "Лакота", "ttsLang": "en", "ttsText": "Winyan", "ttsFallback": "Winyan", "description": "Наряд — платье из оленьей кожи, расшитое бисером и иглами дикобраза." },
+        { "word": "Супруги", "icon": "💑", "script": "Wičháša na Wíŋyaŋ", "langName": "Лакота", "ttsLang": "en", "ttsText": "Wichasha na Winyan", "ttsFallback": "Wichasha na Winyan", "description": "Муж и жена." },
+        { "word": "Чанунпа", "icon": "🪶", "script": "Čhaŋnúŋpa", "langName": "Лакота", "ttsLang": "en", "ttsText": "Chanunpa", "ttsFallback": "Chanunpa", "description": "Священная трубка. Молодые курят её, скрепляя клятвы перед Вакан-Танка." },
+        { "word": "Инипи", "icon": "🔥", "script": "Inípi", "langName": "Лакота", "ttsLang": "en", "ttsText": "Inipi", "ttsFallback": "Inipi", "description": "Очистительная паровая баня. Часто проводилась перед свадьбой." },
+        { "word": "Пир (Воха)", "icon": "🍖", "script": "Wóha", "langName": "Лакота", "ttsLang": "en", "ttsText": "Woha", "ttsFallback": "Woha", "description": "Угощение: мясо бизона, васана (пеммикан), дикие ягоды, чай." }
+      ]
+    },
+    "fruits": {
+      "title": "🌳 Плоды Лада",
+      "terms": [
+        { "word": "Тиошпайе", "icon": "🏠", "script": "Tiyóšpaye", "langName": "Лакота", "ttsLang": "en", "ttsText": "Tiyoshpaye", "ttsFallback": "Tiyoshpaye", "description": "Расширенная семья. Брак укрепляет её." },
+        { "word": "Чинкса", "icon": "👶", "script": "Čhiŋkšá", "langName": "Лакота", "ttsLang": "en", "ttsText": "Chinksa", "ttsFallback": "Chinksa", "description": "Ребёнок. Будущий воин или хранительница." },
+        { "word": "Шункавакан", "icon": "🐎", "script": "Šúŋkawakaŋ", "langName": "Лакота", "ttsLang": "en", "ttsText": "Shunkawakan", "ttsFallback": "Shunkawakan", "description": "Лошадь. Символ богатства и дара." }
+      ]
+    }
+  }
+}

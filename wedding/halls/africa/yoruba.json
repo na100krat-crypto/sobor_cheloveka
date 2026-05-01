@@ -1,0 +1,46 @@
+{
+  "traditionName": "Свадьба Йоруба",
+  "essence": "Брак у йоруба (игбеяво) — это священный союз, благословлённый ориша и предками. Это не просто соединение мужчины и женщины, но и слияние двух родов, укрепление общины и продолжение жизненной силы Аше.",
+  "originStory": "Свадебные обряды йоруба описаны в устной традиции и трудах этнографов. Брак традиционно заключался по сговору семей (ифа). Легендарная свадьба Шанго, ориша грома, с Ойя, богиней ветра, задаёт архетип божественного союза. Великие свадьбы оба (царей), например, оба Лагоса, длились несколько дней и сопровождались пышными церемониями, маскарадами Эгунгун и обильными пирами. Главными дарами были ткани асо-оке, кораллы, скот и земля.",
+  "aspects": {
+    "sacred": {
+      "title": "💞 Сакральная Суть",
+      "terms": [
+        { "word": "Игбеяво", "icon": "💍", "script": "Ìgbéyàwó", "langName": "Йоруба", "ttsLang": "yo", "ttsText": "Ìgbéyàwó", "ttsFallback": "Igbeyawo", "description": "Свадьба, буквально «несение жены». Сакральный переход в новый статус." },
+        { "word": "Любовь (Ифе)", "icon": "❤️", "script": "Ìfẹ́", "langName": "Йоруба", "ttsLang": "yo", "ttsText": "Ìfẹ́", "ttsFallback": "Ife", "description": "Глубокая, всеобъемлющая любовь. В браке проявляется через заботу, уважение и совместное служение ориша." },
+        { "word": "Свобода (Оминийра)", "icon": "🕊️", "script": "Òmìnira", "langName": "Йоруба", "ttsLang": "yo", "ttsText": "Òmìnira", "ttsFallback": "Ominira", "description": "Добровольный выбор (хотя часто по сговору). Свобода — в следовании своей судьбе (ори)." },
+        { "word": "Отношение (Ибасепо)", "icon": "🤝", "script": "Ìbáṣepọ̀", "langName": "Йоруба", "ttsLang": "yo", "ttsText": "Ìbáṣepọ̀", "ttsFallback": "Ibasepo", "description": "Связь, взаимоотношения. Брак создаёт новую «ибасепо» между родами." },
+        { "word": "Ответственность (Оджусэ)", "icon": "⚖️", "script": "Ojúṣe", "langName": "Йоруба", "ttsLang": "yo", "ttsText": "Ojúṣe", "ttsFallback": "Ojuse", "description": "Долг. Муж — защитник и добытчик, жена — хранительница дома и мать." }
+      ]
+    },
+    "preparation": {
+      "title": "🪞 Путь и Подготовка",
+      "terms": [
+        { "word": "Возраст", "icon": "📅", "script": "Ọjọ́ orí", "langName": "Йоруба", "ttsLang": "yo", "ttsText": "Ọjọ́ orí", "ttsFallback": "Ojo ori", "description": "Традиционно девушек выдавали замуж после половозрелости. Сегодня по закону Нигерии — 18 лет." },
+        { "word": "Ифа", "icon": "🔮", "script": "Ifá", "langName": "Йоруба", "ttsLang": "yo", "ttsText": "Ifá", "ttsFallback": "Ifa", "description": "Гадание. Жрец Ифа (бабалаво) испрашивает волю ориша о благоприятности союза." },
+        { "word": "Иджана", "icon": "💰", "script": "Ìjánà", "langName": "Йоруба", "ttsLang": "yo", "ttsText": "Ìjánà", "ttsFallback": "Ijana", "description": "Выкуп за невесту. Включает деньги, ткани, орехи кола, пальмовое вино." },
+        { "word": "Аларе", "icon": "👩", "script": "Alárè", "langName": "Йоруба", "ttsLang": "yo", "ttsText": "Alárè", "ttsFallback": "Alare", "description": "Сваха или посредница, ведущая переговоры между семьями." }
+      ]
+    },
+    "ritual": {
+      "title": "🎭 Священное Действо",
+      "terms": [
+        { "word": "Жених (Око)", "icon": "🤵", "script": "Ọkọ", "langName": "Йоруба", "ttsLang": "yo", "ttsText": "Ọkọ", "ttsFallback": "Oko", "description": "Одевается в агбаду (просторное одеяние), часто из ткани асо-оке, и шапку (фила)." },
+        { "word": "Невеста (Ияво)", "icon": "👰", "script": "Ìyàwó", "langName": "Йоруба", "ttsLang": "yo", "ttsText": "Ìyàwó", "ttsFallback": "Iyawo", "description": "Наряд — иро и буба (юбка и блуза), головная повязка (геле). Коралловые бусы — символ статуса." },
+        { "word": "Супруги (Око ати Ияво)", "icon": "💑", "script": "Ọkọ àti Ìyàwó", "langName": "Йоруба", "ttsLang": "yo", "ttsText": "Ọkọ àti Ìyàwó", "ttsFallback": "Oko ati Iyawo", "description": "Муж и жена как единое целое." },
+        { "word": "Аларинхо", "icon": "🥁", "script": "Alárìnjó", "langName": "Йоруба", "ttsLang": "yo", "ttsText": "Alárìnjó", "ttsFallback": "Alarinjo", "description": "Традиционные танцоры и музыканты, сопровождающие церемонию барабанами (дундун, бата)." },
+        { "word": "Обручение", "icon": "💍", "script": "Ìdáná", "langName": "Йоруба", "ttsLang": "yo", "ttsText": "Ìdáná", "ttsFallback": "Idana", "description": "Церемония в доме невесты. Семьи обмениваются дарами, читают молитвы." },
+        { "word": "Пир (Асеје)", "icon": "🍖", "script": "Àsèjẹ", "langName": "Йоруба", "ttsLang": "yo", "ttsText": "Àsèjẹ", "ttsFallback": "Aseje", "description": "Угощение: рис джолоф, ямс, суп эгуси, жареное мясо, пальмовое вино." },
+        { "word": "Кола", "icon": "🌰", "script": "Obì", "langName": "Йоруба", "ttsLang": "yo", "ttsText": "Obì", "ttsFallback": "Obi", "description": "Орехи кола — символ гостеприимства и благословения. Их преподносят гостям и предкам." }
+      ]
+    },
+    "fruits": {
+      "title": "🌳 Плоды Лада",
+      "terms": [
+        { "word": "Эби", "icon": "🌳", "script": "Ẹbí", "langName": "Йоруба", "ttsLang": "yo", "ttsText": "Ẹbí", "ttsFallback": "Ebi", "description": "Семья, род. Брак расширяет и укрепляет эби." },
+        { "word": "Омо", "icon": "👶", "script": "Ọmọ", "langName": "Йоруба", "ttsLang": "yo", "ttsText": "Ọmọ", "ttsFallback": "Omo", "description": "Дети. Благословение и продолжение рода." },
+        { "word": "Асо-оке", "icon": "🎁", "script": "Aṣọ òkè", "langName": "Йоруба", "ttsLang": "yo", "ttsText": "Aṣọ òkè", "ttsFallback": "Aso oke", "description": "Традиционная ткань, важнейший дар и символ статуса." }
+      ]
+    }
+  }
+}

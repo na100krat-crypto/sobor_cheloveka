@@ -1,0 +1,45 @@
+{
+  "traditionName": "Шумеро-аккадская свадьба",
+  "essence": "Брак в Месопотамии (гир/ашашум) — это священный договор, записанный на глиняной табличке. Он освящён богами (особенно Инанной) и скреплён выкупом (тирхату). Цель — рождение законных наследников и поддержание хозяйства.",
+  "originStory": "Свадебные обряды Шумера и Аккада известны по кодексам (Ур-Намму, Хаммурапи) и литературным текстам. Брак Инанны и Думузи — архетип священного союза, обеспечивающего плодородие. Историческая свадьба царя Шульги (XXI в. до н. э.) была пышным событием. Дары включали серебро, поля, сады, скот и рабов. Развод был возможен, но строго регулировался.",
+  "aspects": {
+    "sacred": {
+      "title": "💞 Сакральная Суть",
+      "terms": [
+        { "word": "Гир / Ашашум", "icon": "💍", "script": "𒄀𒅕 / 𒀸𒀸𒋗", "langName": "Шумерский / Аккадский", "ttsLang": "en", "ttsText": "Gir / Ashashum", "ttsFallback": "Gir/Ashashum", "description": "Брак. Священный союз, отражающий брак Инанны и Думузи." },
+        { "word": "Любовь (Киаг)", "icon": "❤️", "script": "𒆠𒉘", "langName": "Шумерский", "ttsLang": "en", "ttsText": "Kiag", "ttsFallback": "Kiag", "description": "Любовь, желание. Воспевалась в гимнах Инанне." },
+        { "word": "Свобода (Амаги)", "icon": "🕊️", "script": "𒂼𒄄", "langName": "Шумерский", "ttsLang": "en", "ttsText": "Amagi", "ttsFallback": "Amagi", "description": "Свобода. Женщина могла владеть имуществом и в некоторых случаях сама выбирать мужа." },
+        { "word": "Отношение (Намдуму)", "icon": "🤝", "script": "𒉆𒌉", "langName": "Шумерский", "ttsLang": "en", "ttsText": "Namdumu", "ttsFallback": "Namdumu", "description": "Родство. Брак создаёт новое намдуму." },
+        { "word": "Ответственность (Ниггул)", "icon": "⚖️", "script": "𒃻𒅆", "langName": "Шумерский", "ttsLang": "en", "ttsText": "Niggul", "ttsFallback": "Niggul", "description": "Долг. Муж — защитник и кормилец, жена — госпожа дома (нин э)." }
+      ]
+    },
+    "preparation": {
+      "title": "🪞 Путь и Подготовка",
+      "terms": [
+        { "word": "Возраст", "icon": "📅", "script": "𒈬", "langName": "Шумерский", "ttsLang": "en", "ttsText": "Mu", "ttsFallback": "Mu", "description": "Девушек выдавали замуж с 12–14 лет, юношей женили с 18–20." },
+        { "word": "Тирхату", "icon": "💰", "script": "𒋥𒄩𒌈", "langName": "Аккадский", "ttsLang": "en", "ttsText": "Tirhatu", "ttsFallback": "Tirhatu", "description": "Выкуп за невесту. Выплачивался серебром, скотом, полями." },
+        { "word": "Шерикту", "icon": "🎁", "script": "𒊺𒊑𒅅𒌈", "langName": "Аккадский", "ttsLang": "en", "ttsText": "Sheriktu", "ttsFallback": "Sheriktu", "description": "Приданое. Давалось дочери отцом и оставалось её собственностью." },
+        { "word": "Тупшарру", "icon": "📜", "script": "𒁾𒊬", "langName": "Аккадский", "ttsLang": "en", "ttsText": "Tupsharru", "ttsFallback": "Tupsharru", "description": "Писец, составлявший брачный договор на табличке." }
+      ]
+    },
+    "ritual": {
+      "title": "🎭 Священное Действо",
+      "terms": [
+        { "word": "Жених", "icon": "🤵", "script": "𒁮", "langName": "Шумерский", "ttsLang": "en", "ttsText": "Dam", "ttsFallback": "Dam", "description": "Муж. Одевался в тунику и плащ из шерсти." },
+        { "word": "Невеста", "icon": "👰", "script": "𒁮", "langName": "Шумерский", "ttsLang": "en", "ttsText": "Dam", "ttsFallback": "Dam", "description": "Жена. Наряд — шерстяное платье, украшения из золота и лазурита. Лицо могли покрывать вуалью." },
+        { "word": "Супруги", "icon": "💑", "script": "𒁮𒋰𒁀", "langName": "Шумерский", "ttsLang": "en", "ttsText": "Dam tabba", "ttsFallback": "Dam tabba", "description": "Супружеская пара." },
+        { "word": "Эн (Жрец)", "icon": "🧙", "script": "𒂗", "langName": "Шумерский", "ttsLang": "en", "ttsText": "En", "ttsFallback": "En", "description": "Верховный жрец или жрица, благословляющие союз от имени богов." },
+        { "word": "Подношение", "icon": "🔥", "script": "𒊕𒊑𒅅", "langName": "Шумерский", "ttsLang": "en", "ttsText": "Sagrig", "ttsFallback": "Sagrig", "description": "Дары храму, особенно Инанне, для благословения брака." },
+        { "word": "Пир (Кашдеа)", "icon": "🍖", "script": "𒁉𒋾", "langName": "Шумерский", "ttsLang": "en", "ttsText": "Kasdea", "ttsFallback": "Kasdea", "description": "Угощение: ячменный хлеб, пиво, финики, мясо овец и коз." }
+      ]
+    },
+    "fruits": {
+      "title": "🌳 Плоды Лада",
+      "terms": [
+        { "word": "Э", "icon": "🏠", "script": "𒂍", "langName": "Шумерский", "ttsLang": "en", "ttsText": "E", "ttsFallback": "E", "description": "Дом, хозяйство. Жена — «нин э» (госпожа дома)." },
+        { "word": "Думу", "icon": "👶", "script": "𒌉", "langName": "Шумерский", "ttsLang": "en", "ttsText": "Dumu", "ttsFallback": "Dumu", "description": "Ребёнок, наследник." },
+        { "word": "Ку-баббар", "icon": "🪙", "script": "𒆬𒌓", "langName": "Шумерский", "ttsLang": "en", "ttsText": "Ku-babbar", "ttsFallback": "Ku-babbar", "description": "Серебро. Основа богатства и главный дар." }
+      ]
+    }
+  }
+}

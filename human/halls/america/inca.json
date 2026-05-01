@@ -1,0 +1,40 @@
+{
+  "traditionName": "Инки",
+  "essence": "Человек — дитя Инти (Солнца) и Пачамамы (Матери-Земли). Его путь — жить по трём заповедям: «ама суа, ама льюлья, ама келья» (не воруй, не лги, не ленись), почитать предков (уака) и служить Сапа Инке.",
+  "originStory": "Бог-творец Виракоча создал мир, солнце, луну и звёзды, а затем вырезал из камня первых людей. Инти, бог Солнца, послал на землю своих детей — Манко Капака и Маму Окльо, которые вышли из озера Титикака и основали Куско. Они научили людей земледелию, ремёслам и почитанию богов. Души праведников возвращаются к Инти, а злые — в подземный мир Уку Пача.",
+  "aspects": {
+    "general": {
+      "title": "Человек в целом",
+      "terms": [
+        { "word": "Руна", "icon": "🧍", "script": "Runa", "langName": "Кечуа", "ttsLang": "qu", "ttsText": "Runa", "description": "Человек. Часть айлью (общины) и подданный Сапа Инки." },
+        { "word": "Нуна", "icon": "🕊️", "script": "Nuna", "langName": "Кечуа", "ttsLang": "qu", "ttsText": "Nuna", "description": "Душа. После смерти путешествует в Ханак Пача (Верхний мир) или Уку Пача." },
+        { "word": "Уака", "icon": "🪨", "script": "Wak'a", "langName": "Кечуа", "ttsLang": "qu", "ttsText": "Waka", "description": "Священное место, предмет или предок, обладающий сверхъестественной силой." },
+        { "word": "Пачамама", "icon": "🌍", "script": "Pachamama", "langName": "Кечуа", "ttsLang": "qu", "ttsText": "Pachamama", "description": "Мать-Земля. Богиня плодородия, которой делают подношения." },
+        { "word": "Виракоча", "icon": "🌊", "script": "Wiraqucha", "langName": "Кечуа", "ttsLang": "qu", "ttsText": "Wiraqucha", "description": "Верховный бог-творец, создавший мир и людей." },
+        { "word": "Инти", "icon": "☀️", "script": "Inti", "langName": "Кечуа", "ttsLang": "qu", "ttsText": "Inti", "description": "Бог Солнца, прародитель инков." }
+      ]
+    },
+    "male": {
+      "title": "Мужской аспект",
+      "terms": [
+        { "word": "Сапа Инка", "icon": "👑", "script": "Sapa Inka", "langName": "Кечуа", "ttsLang": "qu", "ttsText": "Sapa Inka", "description": "«Единственный Инка». Верховный правитель, живой сын Инти." },
+        { "word": "Виракоча", "icon": "🌊", "script": "Wiraqucha", "langName": "Кечуа", "ttsLang": "qu", "ttsText": "Wiraqucha", "description": "Верховный бог в мужском облике, творец." }
+      ]
+    },
+    "female": {
+      "title": "Женский аспект",
+      "terms": [
+        { "word": "Мам Окльо", "icon": "👸", "script": "Mama Uqllu", "langName": "Кечуа", "ttsLang": "qu", "ttsText": "Mama Ocllo", "description": "Сестра-жена Манко Капака, научившая женщин ткачеству и домашнему хозяйству." },
+        { "word": "Пачамама", "icon": "🌍", "script": "Pachamama", "langName": "Кечуа", "ttsLang": "qu", "ttsText": "Pachamama", "description": "Мать-Земля, дарующая жизнь и пищу." },
+        { "word": "Мама Килья", "icon": "🌙", "script": "Mama Killa", "langName": "Кечуа", "ttsLang": "qu", "ttsText": "Mama Killa", "description": "Мать-Луна, супруга Инти." }
+      ]
+    },
+    "childParent": {
+      "title": "Ребёнок и Родитель",
+      "terms": [
+        { "word": "Уауа", "icon": "👶", "script": "Wawa", "langName": "Кечуа", "ttsLang": "qu", "ttsText": "Wawa", "description": "Ребёнок. Его первое подношение — Пачамаме." },
+        { "word": "Тайта", "icon": "👨", "script": "Tayta", "langName": "Кечуа", "ttsLang": "qu", "ttsText": "Tayta", "description": "Отец. Глава айлью, ответственный за мита (трудовую повинность)." }
+      ]
+    }
+  }
+}

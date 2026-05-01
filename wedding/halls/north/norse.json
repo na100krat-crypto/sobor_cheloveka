@@ -1,0 +1,54 @@
+{
+  "traditionName": "Скандинавская свадьба",
+  "essence": "Скандинавский брак (бруллауп) — это священный союз, скреплённый клятвами на оружии и обменом мечами. Это не просто соединение двух людей, но и слияние двух родов, их силы и удачи (хамингья). Семья — ячейка чести и верности.",
+  "originStory": "Свадебные обычаи викингов описаны в сагах и поэмах. Брак был договором между семьями, часто с уплатой выкупа (мундр). Свадьба Тора и Сив, описанная в мифах, — архетип божественного союза. Исторически известна свадьба Олава Святого с Астрид (1019 г.), укрепившая его власть. Великим даром считались мечи, корабли, земли и рабы. Свадебный пир длился несколько дней, и чем обильнее он был, тем больше славы обретала семья.",
+  "aspects": {
+    "sacred": {
+      "title": "💞 Сакральная Суть",
+      "terms": [
+        { "word": "Бруллауп", "icon": "💍", "script": "Brúðhlaup", "langName": "Древнескандинавский", "ttsLang": "is", "ttsText": "Brúðhlaup", "ttsFallback": "Brullaup", "description": "Свадьба, буквально «бег невесты». Название напоминает о древнем обычае умыкания." },
+        { "word": "Любовь (Аст)", "icon": "❤️", "script": "Ást", "langName": "Древнескандинавский", "ttsLang": "is", "ttsText": "Ást", "ttsFallback": "Ast", "description": "Глубокая привязанность, верность. В сагах любовь часто описывается как уважение и преданность, а не романтическая страсть." },
+        { "word": "Свобода (Фрелси)", "icon": "🕊️", "script": "Frelsi", "langName": "Древнескандинавский", "ttsLang": "is", "ttsText": "Frelsi", "ttsFallback": "Frelsi", "description": "Свободный выбор (хотя часто за невесту решал род). В браке свобода — в следовании своей судьбе (орлог) и воле богов." },
+        { "word": "Отношение (Самбанд)", "icon": "🤝", "script": "Samband", "langName": "Древнескандинавский", "ttsLang": "is", "ttsText": "Samband", "ttsFallback": "Samband", "description": "Связь, союз. Брак — это самый крепкий «самбанд», скреплённый клятвами и кровью." },
+        { "word": "Ответственность (Абюргд)", "icon": "⚖️", "script": "Ábyrgð", "langName": "Древнескандинавский", "ttsLang": "is", "ttsText": "Ábyrgð", "ttsFallback": "Abyrgd", "description": "Долг мужа — защищать и обеспечивать семью, жены — управлять домом и воспитывать детей." },
+        { "word": "Знак (Мерки)", "icon": "🔖", "script": "Merki", "langName": "Древнескандинавский", "ttsLang": "is", "ttsText": "Merki", "ttsFallback": "Merki", "description": "Обручальное кольцо (баугар), ключи от дома на поясе жены, меч — символы статуса." }
+      ]
+    },
+    "preparation": {
+      "title": "🪞 Путь и Подготовка",
+      "terms": [
+        { "word": "Возраст", "icon": "📅", "script": "Aldr", "langName": "Древнескандинавский", "ttsLang": "is", "ttsText": "Aldr", "ttsFallback": "Aldr", "description": "Девушек выдавали замуж с 12–15 лет, юношей женили с 15–18. Ранние браки были распространены." },
+        { "word": "Сватовство", "icon": "💬", "script": "Bónorð", "langName": "Древнескандинавский", "ttsLang": "is", "ttsText": "Bónorð", "ttsFallback": "Bonord", "description": "Отец жениха или уважаемый родич (гицкаль) ехал просить руки невесты. Вели долгие переговоры о приданом и выкупе." },
+        { "word": "Фест", "icon": "🤝", "script": "Festr", "langName": "Древнескандинавский", "ttsLang": "is", "ttsText": "Festr", "ttsFallback": "Festr", "description": "Помолвка. Скреплялась рукопожатием и обменом кольцами или оружием." },
+        { "word": "Мундр", "icon": "💰", "script": "Mundr", "langName": "Древнескандинавский", "ttsLang": "is", "ttsText": "Mundr", "ttsFallback": "Mundr", "description": "Выкуп за невесту, который жених платил её отцу. Символизировал ценность невесты для рода." },
+        { "word": "Хейманферья", "icon": "🎁", "script": "Heimanfylgja", "langName": "Древнескандинавский", "ttsLang": "is", "ttsText": "Heimanfylgja", "ttsFallback": "Heimanfylgja", "description": "Приданое, которое невеста приносила в дом мужа. Часто включало скот, ткани, украшения." },
+        { "word": "Бадстуга", "icon": "💧", "script": "Baðstofa", "langName": "Древнескандинавский", "ttsLang": "is", "ttsText": "Baðstofa", "ttsFallback": "Badstofa", "description": "Очистительная баня. Невеста мылась с подругами, символически смывая девичество." }
+      ]
+    },
+    "ritual": {
+      "title": "🎭 Священное Действо",
+      "terms": [
+        { "word": "Жених (Бругуми)", "icon": "🤵", "script": "Brúðgumi", "langName": "Древнескандинавский", "ttsLang": "is", "ttsText": "Brúðgumi", "ttsFallback": "Brudgumi", "description": "Одевался в лучшую тунику и плащ, часто с мечом на поясе." },
+        { "word": "Невеста (Брур)", "icon": "👰", "script": "Brúðr", "langName": "Древнескандинавский", "ttsLang": "is", "ttsText": "Brúðr", "ttsFallback": "Brudr", "description": "Наряд — длинное платье, часто красное или синее, с вышивкой. Волосы распущены, на голове — венец (крунур)." },
+        { "word": "Супруги (Хьон)", "icon": "💑", "script": "Hjón", "langName": "Древнескандинавский", "ttsLang": "is", "ttsText": "Hjón", "ttsFallback": "Hjon", "description": "Муж и жена как единое хозяйство (хионавар)." },
+        { "word": "Хов", "icon": "🛕", "script": "Hof", "langName": "Древнескандинавский", "ttsLang": "is", "ttsText": "Hof", "ttsFallback": "Hof", "description": "Святилище, где проводилась церемония. Позже — в усадьбе или на тинге." },
+        { "word": "Годи", "icon": "🧙", "script": "Goði", "langName": "Древнескандинавский", "ttsLang": "is", "ttsText": "Goði", "ttsFallback": "Godi", "description": "Жрец, проводивший обряд. Призывал богов (Фрейра, Фрейю, Тора) в свидетели." },
+        { "word": "Обмен мечами", "icon": "⚔️", "script": "Sverðaskipti", "langName": "Древнескандинавский", "ttsLang": "is", "ttsText": "Sverðaskipti", "ttsFallback": "Sverdhaskipti", "description": "Кульминация: жених дарит невесте меч своих предков, она ему — свой. Символ защиты и верности." },
+        { "word": "Клятва на кольце", "icon": "💍", "script": "Baugeiðr", "langName": "Древнескандинавский", "ttsLang": "is", "ttsText": "Baugeiðr", "ttsFallback": "Baugeidr", "description": "Супруги клялись в верности на священном кольце, окроплённом кровью жертвенного животного." },
+        { "word": "Молот Тора", "icon": "🔨", "script": "Mjǫllnir", "langName": "Древнескандинавский", "ttsLang": "is", "ttsText": "Mjölnir", "ttsFallback": "Mjollnir", "description": "Символ благословения. Молот клали на колени невесте, чтобы брак был плодовитым." },
+        { "word": "Свадебный пир", "icon": "🍖", "script": "Veisla", "langName": "Древнескандинавский", "ttsLang": "is", "ttsText": "Veisla", "ttsFallback": "Veisla", "description": "Обильное застолье с жареным мясом, рыбой, хлебом и элем. Пели хвалебные песни и саги." },
+        { "word": "Мёд / Эль", "icon": "🍺", "script": "Mjǫðr / Ǫl", "langName": "Древнескандинавский", "ttsLang": "is", "ttsText": "Mjöðr", "ttsFallback": "Mjodr", "description": "Хмельные напитки. Пили из рогов в честь богов." },
+        { "word": "Брурхлауп", "icon": "🐎", "script": "Brúðhlaup", "langName": "Древнескандинавский", "ttsLang": "is", "ttsText": "Brúðhlaup", "ttsFallback": "Brudhlaup", "description": "«Бег невесты». Обряд, когда невеста убегала от жениха, а он её догонял. Символ перехода в новый статус." }
+      ]
+    },
+    "fruits": {
+      "title": "🌳 Плоды Лада",
+      "terms": [
+        { "word": "Этт", "icon": "🌳", "script": "Ætt", "langName": "Древнескандинавский", "ttsLang": "is", "ttsText": "Ætt", "ttsFallback": "Aett", "description": "Род. Продолжение рода — главная цель брака. Дети наследуют имя, землю и удачу." },
+        { "word": "Хеймили", "icon": "🏠", "script": "Heimili", "langName": "Древнескандинавский", "ttsLang": "is", "ttsText": "Heimili", "ttsFallback": "Heimili", "description": "Дом, хозяйство. Молодая семья строила свой дом или получала часть отчей усадьбы." },
+        { "word": "Хамингья", "icon": "🍀", "script": "Hamingja", "langName": "Древнескандинавский", "ttsLang": "is", "ttsText": "Hamingja", "ttsFallback": "Hamingja", "description": "Удача, передающаяся по роду. Брак усиливает хамингью обеих семей." },
+        { "word": "Лин", "icon": "🌙", "script": "Lín", "langName": "Древнескандинавский", "ttsLang": "is", "ttsText": "Lín", "ttsFallback": "Lin", "description": "Лён. Символ домашнего уюта и женского рукоделия. Часть приданого." }
+      ]
+    }
+  }
+}

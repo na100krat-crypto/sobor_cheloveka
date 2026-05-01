@@ -1,0 +1,56 @@
+{
+  "traditionName": "Сикхизм",
+  "essence": "Путь преданности Единому Богу (Ик Онкар) и бескорыстного служения. Победив эго (Хаумай), человек живёт честным трудом, памятованием Бога и разделением с другими.",
+  "originStory": "В сикхизме человек — это высшее творение Единого Творца (Ик Онкар). Душа человека — искра Божественного света, временно заключённая в теле. Она проходит через множество воплощений, и человеческая жизнь — драгоценная возможность осознать свою природу и слиться с Возлюбленным. Гуру Нанак учил, что все люди равны от рождения, независимо от касты, пола или веры. Путь человека — преодолеть эго (Хаумай), честно трудиться, делиться с другими и памятовать Имя Бога.",
+  "aspects": {
+    "general": {
+      "title": "Человек в целом",
+      "terms": [
+        { "word": "Ик Онкар", "icon": "☬", "script": "ੴ", "langName": "Панджаби (гурмукхи)", "ttsLang": "pa", "ttsText": "ੴ", "ttsFallback": "Ik Onkar", "description": "Единый Творец, первооснова всего сущего. Символ единства Бога и творения." },
+        { "word": "Важегуру", "icon": "🙏", "script": "ਵਾਹਿਗੁਰੂ", "langName": "Панджаби (гурмукхи)", "ttsLang": "pa", "ttsText": "ਵਾਹਿਗੁਰੂ", "ttsFallback": "Waheguru", "description": "«Чудесный Просветитель» — имя Бога, выражающее восхищение и преданность." },
+        { "word": "Сева", "icon": "🤲", "script": "ਸੇਵਾ", "langName": "Панджаби (гурмукхи)", "ttsLang": "pa", "ttsText": "ਸੇਵਾ", "ttsFallback": "Seva", "description": "Бескорыстное служение, одна из главных духовных практик." },
+        { "word": "Сангат", "icon": "👥", "script": "ਸੰਗਤ", "langName": "Панджаби (гурмукхи)", "ttsLang": "pa", "ttsText": "ਸੰਗਤ", "ttsFallback": "Sangat", "description": "Община верующих, духовное собрание." },
+        { "word": "Пангат", "icon": "🍽️", "script": "ਪੰਗਤ", "langName": "Панджаби (гурмукхи)", "ttsLang": "pa", "ttsText": "ਪੰਗਤ", "ttsFallback": "Pangat", "description": "Трапеза, где все сидят в одном ряду, символ равенства." },
+        { "word": "Лангар", "icon": "🍲", "script": "ਲੰਗਰ", "langName": "Панджаби (гурмукхи)", "ttsLang": "pa", "ttsText": "ਲੰਗਰ", "ttsFallback": "Langar", "description": "Бесплатная общинная кухня в гурдваре." },
+        { "word": "Симран", "icon": "🧘", "script": "ਸਿਮਰਨ", "langName": "Панджаби (гурмукхи)", "ttsLang": "pa", "ttsText": "ਸਿਮਰਨ", "ttsFallback": "Simran", "description": "Памятование Бога, повторение Его Имени." },
+        { "word": "Наам Джапна", "icon": "📿", "script": "ਨਾਮ ਜਪਣਾ", "langName": "Панджаби (гурмукхи)", "ttsLang": "pa", "ttsText": "ਨਾਮ ਜਪਣਾ", "ttsFallback": "Naam Japna", "description": "Повторение Имени Бога, медитация." },
+        { "word": "Кират Каро", "icon": "🔨", "script": "ਕਿਰਤ ਕਰੋ", "langName": "Панджаби (гурмукхи)", "ttsLang": "pa", "ttsText": "ਕਿਰਤ ਕਰੋ", "ttsFallback": "Kirat Karo", "description": "Честный труд." },
+        { "word": "Ванд Чакко", "icon": "🤝", "script": "ਵੰਡ ਛਕੋ", "langName": "Панджаби (гурмукхи)", "ttsLang": "pa", "ttsText": "ਵੰਡ ਛਕੋ", "ttsFallback": "Wand Chakko", "description": "Делиться с другими." },
+        { "word": "Хаумай", "icon": "🎭", "script": "ਹਉਮੈ", "langName": "Панджаби (гурмукхи)", "ttsLang": "pa", "ttsText": "ਹਉਮੈ", "ttsFallback": "Haumai", "description": "Эго, чувство отделённости — корень страданий." },
+        { "word": "Манмукх", "icon": "🌑", "script": "ਮਨਮੁਖ", "langName": "Панджаби (гурмукхи)", "ttsLang": "pa", "ttsText": "ਮਨਮੁਖ", "ttsFallback": "Manmukh", "description": "Человек, ведомый эго и желаниями." },
+        { "word": "Гурмукх", "icon": "🌕", "script": "ਗੁਰਮੁਖ", "langName": "Панджаби (гурмукхи)", "ttsLang": "pa", "ttsText": "ਗੁਰਮੁਖ", "ttsFallback": "Gurmukh", "description": "Человек, обращённый к Гуру, живущий по воле Бога." },
+        { "word": "Гуру Грантх Сахиб", "icon": "📖", "script": "ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ", "langName": "Панджаби (гурмукхи)", "ttsLang": "pa", "ttsText": "ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ", "ttsFallback": "Guru Granth Sahib", "description": "Священное писание сикхов, почитаемое как живой Гуру." },
+        { "word": "Пять К (Пандж Какар)", "icon": "🖐️", "script": "ਪੰਜ ਕਕਾਰ", "langName": "Панджаби (гурмукхи)", "ttsLang": "pa", "ttsText": "ਪੰਜ ਕਕਾਰ", "ttsFallback": "Panj Kakar", "description": "Пять символов веры крещёного сикха." },
+        { "word": "Кеш", "icon": "💇", "script": "ਕੇਸ਼", "langName": "Панджаби (гурмукхи)", "ttsLang": "pa", "ttsText": "ਕੇਸ਼", "ttsFallback": "Kesh", "description": "Нестриженые волосы — принятие Божественной воли." },
+        { "word": "Кангха", "icon": "🪮", "script": "ਕੰਘਾ", "langName": "Панджаби (гурмукхи)", "ttsLang": "pa", "ttsText": "ਕੰਘਾ", "ttsFallback": "Kangha", "description": "Деревянный гребень — чистота и порядок." },
+        { "word": "Кара", "icon": "⭕", "script": "ਕੜਾ", "langName": "Панджаби (гурмукхи)", "ttsLang": "pa", "ttsText": "ਕੜਾ", "ttsFallback": "Kara", "description": "Стальной браслет — вечность Бога и сдержанность." },
+        { "word": "Каччхера", "icon": "🩳", "script": "ਕਛੈਰਾ", "langName": "Панджаби (гурмукхи)", "ttsLang": "pa", "ttsText": "ਕਛੈਰਾ", "ttsFallback": "Kacchera", "description": "Особые шорты — целомудрие и готовность к действию." },
+        { "word": "Кирпан", "icon": "🗡️", "script": "ਕਿਰਪਾਨ", "langName": "Панджаби (гурмукхи)", "ttsLang": "pa", "ttsText": "ਕਿਰਪਾਨ", "ttsFallback": "Kirpan", "description": "Кинжал — защита слабых и справедливость." }
+      ]
+    },
+    "male": {
+      "title": "Мужской аспект",
+      "terms": [
+        { "word": "Сант-сипахи", "icon": "⚔️", "script": "ਸੰਤ-ਸਿਪਾਹੀ", "langName": "Панджаби (гурмукхи)", "ttsLang": "pa", "ttsText": "ਸੰਤ-ਸਿਪਾਹੀ", "ttsFallback": "Sant Sipahi", "description": "Святой-воин, идеал сикха, сочетающий духовность и готовность защищать справедливость." },
+        { "word": "Сингх", "icon": "🦁", "script": "ਸਿੰਘ", "langName": "Панджаби (гурмукхи)", "ttsLang": "pa", "ttsText": "ਸਿੰਘ", "ttsFallback": "Singh", "description": "«Лев» — мужское имя, даваемое всем крещёным сикхам." }
+      ]
+    },
+    "female": {
+      "title": "Женский аспект",
+      "terms": [
+        { "word": "Каур", "icon": "👸", "script": "ਕੌਰ", "langName": "Панджаби (гурмукхи)", "ttsLang": "pa", "ttsText": "ਕੌਰ", "ttsFallback": "Kaur", "description": "«Принцесса» — женское имя, даваемое всем крещёным сикхским женщинам." },
+        { "word": "Мата", "icon": "🤱", "script": "ਮਾਤਾ", "langName": "Панджаби (гурмукхи)", "ttsLang": "pa", "ttsText": "ਮਾਤਾ", "ttsFallback": "Mata", "description": "Мать, почитаемая как духовная наставница." }
+      ]
+    },
+    "childParent": {
+      "title": "Ребёнок и Родитель",
+      "terms": [
+        { "word": "Балак", "icon": "👶", "script": "ਬਾਲਕ", "langName": "Панджаби (гурмукхи)", "ttsLang": "pa", "ttsText": "ਬਾਲਕ", "ttsFallback": "Balak", "description": "Ребёнок." },
+        { "word": "Пита", "icon": "👨", "script": "ਪਿਤਾ", "langName": "Панджаби (гурмукхи)", "ttsLang": "pa", "ttsText": "ਪਿਤਾ", "ttsFallback": "Pita", "description": "Отец." },
+        { "word": "Мата", "icon": "👩", "script": "ਮਾਤਾ", "langName": "Панджаби (гурмукхи)", "ttsLang": "pa", "ttsText": "ਮਾਤਾ", "ttsFallback": "Mata", "description": "Мать." },
+        { "word": "Гуру", "icon": "👣", "script": "ਗੁਰੂ", "langName": "Панджаби (гурмукхи)", "ttsLang": "pa", "ttsText": "ਗੁਰੂ", "ttsFallback": "Guru", "description": "Духовный учитель." },
+        { "word": "Ананд Карадж", "icon": "💞", "script": "ਅਨੰਦ ਕਾਰਜ", "langName": "Панджаби (гурмукхи)", "ttsLang": "pa", "ttsText": "ਅਨੰਦ ਕਾਰਜ", "ttsFallback": "Anand Karaj", "description": "Сикхская свадебная церемония, «церемония блаженства»." }
+      ]
+    }
+  }
+}

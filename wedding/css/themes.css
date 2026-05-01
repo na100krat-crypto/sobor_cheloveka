@@ -1,0 +1,106 @@
+/* Базовые переменные (тема по умолчанию - День) */
+:root {
+    --bg: #f8f4ef;
+    --text: #1e2a2f;
+    --text-soft: #4a5a60;
+    --accent: #8b5e3c;
+    --accent-light: #b8865f;
+    --border: #dccfc4;
+    --card-bg: rgba(255, 252, 249, 0.8);
+    --sidebar-bg: rgba(245, 241, 235, 0.85);
+    --shadow: 0 8px 30px rgba(0,0,0,0.05);
+}
+
+/* Рассвет */
+body.theme-dawn {
+    --bg-rgb: 253, 246, 227;
+    --bg: #fdf6e3;
+    --text: #2d3e4b;
+    --text-soft: #6b7a84;
+    --accent: #b87c4d;
+    --accent-light: #dba87a;
+    --border: #e2d0bb;
+    --card-bg: rgba(255, 250, 240, 0.8);
+    --sidebar-bg: rgba(252, 244, 232, 0.85);
+    --shadow: 0 8px 30px rgba(180, 140, 100, 0.08);
+    --ornament-filter: none;
+    --veil-opacity: 0.3;
+}
+
+/* День */
+body.theme-day {
+    --bg-rgb: 248, 244, 239;
+    --bg: #f8f4ef;
+    --text: #1e2a2f;
+    --text-soft: #4a5a60;
+    --accent: #8b5e3c;
+    --accent-light: #b8865f;
+    --border: #dccfc4;
+    --card-bg: rgba(255, 252, 249, 0.8);
+    --sidebar-bg: rgba(245, 241, 235, 0.85);
+    --shadow: 0 8px 30px rgba(0,0,0,0.05);
+    --ornament-filter: none;
+    --veil-opacity: 0.3;
+}
+
+/* Закат */
+body.theme-sunset {
+    --bg-rgb: 241, 230, 216;
+    --bg: #f1e6d8;
+    --text: #2c1e14;
+    --text-soft: #6b4e3a;
+    --accent: #a05030;
+    --accent-light: #c97a54;
+    --border: #cdb39b;
+    --card-bg: rgba(250, 240, 230, 0.8);
+    --sidebar-bg: rgba(240, 225, 210, 0.85);
+    --shadow: 0 8px 30px rgba(150, 90, 50, 0.08);
+    --ornament-filter: none;
+    --veil-opacity: 0.3;
+}
+
+/* Ночь */
+body.theme-night {
+    --bg-rgb: 26, 30, 36;
+    --bg: #1a1e24;
+    --text: #e2dcd5;
+    --text-soft: #a0aab2;
+    --accent: #c99a6b;
+    --accent-light: #a87a52;
+    --border: #3a434b;
+    --card-bg: rgba(37, 43, 51, 0.8);
+    --sidebar-bg: rgba(40, 48, 56, 0.9);
+    --shadow: 0 8px 30px rgba(0,0,0,0.3);
+    --ornament-filter: invert(1) brightness(0.8);
+    --veil-opacity: 0.5;
+}
+
+/* Переключатель тем */
+.theme-switcher {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+    margin: 1.5rem 0;
+}
+
+.theme-btn {
+    background: none;
+    border: 1px solid var(--accent);
+    color: var(--accent);
+    padding: 0.4rem 1.2rem;
+    border-radius: 30px;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 0.9rem;
+    transition: 0.2s;
+}
+
+.theme-btn.active {
+    background: var(--accent);
+    color: white;
+}
+
+.theme-btn:hover {
+    background: var(--accent-light);
+    color: white;
+}

@@ -1,0 +1,44 @@
+{
+  "traditionName": "Самурайская свадьба (Бусидо)",
+  "essence": "Брак в самурайской среде — это не только союз двух людей, но и слияние двух родов, скреплённое кодексом чести (бусидо). Верность (тюги), мужество (ю) и искренность (макото) — основы такого союза.",
+  "originStory": "Браки самураев часто были политическими, но всегда освящались синтоистскими или буддийскими обрядами с добавлением самурайских ритуалов. Обмен мечами символизировал взаимную защиту и верность. Великая свадьба Ода Нобунага (XVI в.) укрепила его союз с кланом. Дары включали доспехи, мечи, лошадей и земли.",
+  "aspects": {
+    "sacred": {
+      "title": "💞 Сакральная Суть",
+      "terms": [
+        { "word": "Бусидо", "icon": "⚔️", "script": "武士道", "langName": "Японский", "ttsLang": "ja", "ttsText": "武士道", "ttsFallback": "Bushido", "description": "Путь воина. Брак — это тоже поле битвы, где побеждают верность и честь." },
+        { "word": "Любовь (Ай)", "icon": "❤️", "script": "愛", "langName": "Японский", "ttsLang": "ja", "ttsText": "愛", "ttsFallback": "Ai", "description": "Глубокая преданность, вырастающая из уважения и совместного служения." },
+        { "word": "Свобода (Дзию)", "icon": "🕊️", "script": "自由", "langName": "Японский", "ttsLang": "ja", "ttsText": "自由", "ttsFallback": "Jiyu", "description": "Свобода в следовании долгу (гири) и своему пути (до)." },
+        { "word": "Отношение (Катоку)", "icon": "🤝", "script": "家督", "langName": "Японский", "ttsLang": "ja", "ttsText": "家督", "ttsFallback": "Katoku", "description": "Главенство в семье. Брак создаёт новое катоку." },
+        { "word": "Ответственность (Сэкинин)", "icon": "⚖️", "script": "責任", "langName": "Японский", "ttsLang": "ja", "ttsText": "責任", "ttsFallback": "Sekinin", "description": "Долг перед господином, родом и супругом." }
+      ]
+    },
+    "preparation": {
+      "title": "🪞 Путь и Подготовка",
+      "terms": [
+        { "word": "Возраст", "icon": "📅", "script": "年齢", "langName": "Японский", "ttsLang": "ja", "ttsText": "年齢", "ttsFallback": "Nenrei", "description": "Юноши после гэмпуку (церемонии совершеннолетия), девушки после 13–15 лет." },
+        { "word": "Миай", "icon": "💬", "script": "見合い", "langName": "Японский", "ttsLang": "ja", "ttsText": "見合い", "ttsFallback": "Miai", "description": "Смотрины, организованные свахой (нако̄до)." },
+        { "word": "Юино", "icon": "🎁", "script": "結納", "langName": "Японский", "ttsLang": "ja", "ttsText": "結納", "ttsFallback": "Yuino", "description": "Обмен дарами, включая меч или веер." },
+        { "word": "Хатиман", "icon": "🏹", "script": "八幡", "langName": "Японский", "ttsLang": "ja", "ttsText": "八幡", "ttsFallback": "Hachiman", "description": "Бог войны и покровитель самураев. Ему молились о благословении." }
+      ]
+    },
+    "ritual": {
+      "title": "🎭 Священное Действо",
+      "terms": [
+        { "word": "Жених", "icon": "🤵", "script": "花婿", "langName": "Японский", "ttsLang": "ja", "ttsText": "花婿", "ttsFallback": "Hanamuko", "description": "Одежды с фамильным гербом (мон). При себе мог иметь меч." },
+        { "word": "Невеста", "icon": "👰", "script": "花嫁", "langName": "Японский", "ttsLang": "ja", "ttsText": "花嫁", "ttsFallback": "Hanayome", "description": "Белое кимоно, часто с изображением герба мужа." },
+        { "word": "Обмен мечами", "icon": "⚔️", "script": "刀の交換", "langName": "Японский", "ttsLang": "ja", "ttsText": "刀の交換", "ttsFallback": "Katana no kokan", "description": "Символ взаимной защиты и верности до смерти." },
+        { "word": "Клятва", "icon": "📜", "script": "誓紙", "langName": "Японский", "ttsLang": "ja", "ttsText": "誓紙", "ttsFallback": "Seishi", "description": "Письменная клятва верности, скреплённая кровью." },
+        { "word": "Сан-сан-кудо", "icon": "🍶", "script": "三々九度", "langName": "Японский", "ttsLang": "ja", "ttsText": "三々九度", "ttsFallback": "San-san-kudo", "description": "Обмен сакэ, часто присутствовал и в самурайской церемонии." }
+      ]
+    },
+    "fruits": {
+      "title": "🌳 Плоды Лада",
+      "terms": [
+        { "word": "Иэ", "icon": "🏠", "script": "家", "langName": "Японский", "ttsLang": "ja", "ttsText": "家", "ttsFallback": "Ie", "description": "Дом, род. Продолжение рода — священный долг." },
+        { "word": "Дети", "icon": "👶", "script": "子供", "langName": "Японский", "ttsLang": "ja", "ttsText": "子供", "ttsFallback": "Kodomo", "description": "Наследники, воспитанные в духе бусидо." },
+        { "word": "Честь", "icon": "🎖️", "script": "名誉", "langName": "Японский", "ttsLang": "ja", "ttsText": "名誉", "ttsFallback": "Meiyo", "description": "Сохранение и приумножение чести рода." }
+      ]
+    }
+  }
+}

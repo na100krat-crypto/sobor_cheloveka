@@ -1,0 +1,44 @@
+{
+  "traditionName": "Свадьба Догонов",
+  "essence": "Брак у догонов — это отражение космического порядка, установленного Номмо. Он соединяет два рода, обеспечивает продолжение жизни и поддерживает гармонию между видимым и невидимым мирами.",
+  "originStory": "Согласно мифам догонов, первые браки были заключены между близнецами Номмо, принёсшими в мир порядок. Традиционная свадьба (бину) строго регламентирована и связана с масками и ритуалами. Великие свадьбы хогонов (духовных лидеров) сопровождались танцами масок Сиги. Дары включали зерно, ткани и скот.",
+  "aspects": {
+    "sacred": {
+      "title": "💞 Сакральная Суть",
+      "terms": [
+        { "word": "Бину", "icon": "💍", "script": "Binu", "langName": "Догон", "ttsLang": "fr", "ttsText": "Binu", "ttsFallback": "Binu", "description": "Свадьба. Сакральный союз, отражающий брак Номмо." },
+        { "word": "Любовь (Ньяма)", "icon": "❤️", "script": "Nyama", "langName": "Догон", "ttsLang": "fr", "ttsText": "Nyama", "ttsFallback": "Nyama", "description": "Жизненная сила, пронизывающая всё. Любовь — это гармоничное слияние ньяма двух людей." },
+        { "word": "Свобода (Гинна)", "icon": "🕊️", "script": "Ginna", "langName": "Догон", "ttsLang": "fr", "ttsText": "Ginna", "ttsFallback": "Ginna", "description": "Добровольное вхождение в союз, одобренный старейшинами и предками." },
+        { "word": "Отношение (Кизе)", "icon": "🤝", "script": "Kize", "langName": "Догон", "ttsLang": "fr", "ttsText": "Kize", "ttsFallback": "Kize", "description": "Связь. Брак — это новый «кизе» между двумя большими семьями (гинна)." },
+        { "word": "Ответственность (Амма)", "icon": "⚖️", "script": "Amma", "langName": "Догон", "ttsLang": "fr", "ttsText": "Amma", "ttsFallback": "Amma", "description": "Долг, установленный творцом Амма. Муж — земледелец, жена — хранительница зерна и очага." }
+      ]
+    },
+    "preparation": {
+      "title": "🪞 Путь и Подготовка",
+      "terms": [
+        { "word": "Возраст", "icon": "📅", "script": "Sigi", "langName": "Догон", "ttsLang": "fr", "ttsText": "Sigi", "ttsFallback": "Sigi", "description": "Браки заключались после инициаций. Девушки — после обрезания, юноши — после обрядов." },
+        { "word": "Сватовство", "icon": "💬", "script": "Yasigi", "langName": "Догон", "ttsLang": "fr", "ttsText": "Yasigi", "ttsFallback": "Yasigi", "description": "Старейшины рода жениха вели переговоры с родом невесты." },
+        { "word": "Выкуп", "icon": "🌾", "script": "Iru", "langName": "Догон", "ttsLang": "fr", "ttsText": "Iru", "ttsFallback": "Iru", "description": "Выплачивался зерном (просо), скотом, тканями." },
+        { "word": "Гинна", "icon": "👴", "script": "Ginna", "langName": "Догон", "ttsLang": "fr", "ttsText": "Ginna", "ttsFallback": "Ginna", "description": "Глава большой семьи, дающий благословение на брак." }
+      ]
+    },
+    "ritual": {
+      "title": "🎭 Священное Действо",
+      "terms": [
+        { "word": "Жених", "icon": "🤵", "script": "Iru", "langName": "Догон", "ttsLang": "fr", "ttsText": "Iru", "ttsFallback": "Iru", "description": "Одевается в бубу (просторную рубаху) и штаны из хлопка." },
+        { "word": "Невеста", "icon": "👰", "script": "Yasigi", "langName": "Догон", "ttsLang": "fr", "ttsText": "Yasigi", "ttsFallback": "Yasigi", "description": "Наряд — пагне (юбка) и бубу, головной убор. Украшения из бисера и металла." },
+        { "word": "Супруги", "icon": "💑", "script": "Nommo", "langName": "Догон", "ttsLang": "fr", "ttsText": "Nommo", "ttsFallback": "Nommo", "description": "Муж и жена, подобные близнецам Номмо." },
+        { "word": "Тогуна", "icon": "⛩️", "script": "Toguna", "langName": "Догон", "ttsLang": "fr", "ttsText": "Toguna", "ttsFallback": "Toguna", "description": "Дом собраний, где старейшины благословляют союз." },
+        { "word": "Маски", "icon": "🎭", "script": "Awa", "langName": "Догон", "ttsLang": "fr", "ttsText": "Awa", "ttsFallback": "Awa", "description": "Танцы масок (канага, сириге) во время свадебных торжеств." },
+        { "word": "Пир", "icon": "🍖", "script": "Dama", "langName": "Догон", "ttsLang": "fr", "ttsText": "Dama", "ttsFallback": "Dama", "description": "Угощение просом, сорго, мясом коз и овец, пивом из проса." }
+      ]
+    },
+    "fruits": {
+      "title": "🌳 Плоды Лада",
+      "terms": [
+        { "word": "Род", "icon": "🌳", "script": "Ginna", "langName": "Догон", "ttsLang": "fr", "ttsText": "Ginna", "ttsFallback": "Ginna", "description": "Продолжение рода. Дети — благословение предков." },
+        { "word": "Зерно", "icon": "🌾", "script": "Iru", "langName": "Догон", "ttsLang": "fr", "ttsText": "Iru", "ttsFallback": "Iru", "description": "Просо — основа жизни и главное богатство." }
+      ]
+    }
+  }
+}

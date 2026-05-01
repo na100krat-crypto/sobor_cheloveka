@@ -1,0 +1,45 @@
+{
+  "traditionName": "Свадьба папуасов Новой Гвинеи",
+  "essence": "Брак у папуасов — это, прежде всего, экономический и социальный альянс между кланами, скреплённый обменом дарами (особенно свиньями и раковинами). Он обеспечивает продолжение рода, укрепляет общину и поддерживает баланс с духами предков.",
+  "originStory": "В мифах папуасов брак установлен культурными героями (дема). Система родства и обмена сложна и многообразна. Свадьба часто включает несколько этапов обмена дарами (бридепрайс) и пиры. Исторические свадьбы «больших людей» (бигменов) демонстрировали их богатство и влияние. Дары включали свиней, раковины каури, каменные топоры, перья райских птиц, масло и соль.",
+  "aspects": {
+    "sacred": {
+      "title": "💞 Сакральная Суть",
+      "terms": [
+        { "word": "Марит", "icon": "💍", "script": "Marit", "langName": "Ток-писин", "ttsLang": "en", "ttsText": "Marit", "ttsFallback": "Marit", "description": "Брак. Установленный предками союз." },
+        { "word": "Любовь (Лайкик)", "icon": "❤️", "script": "Laikik", "langName": "Ток-писин", "ttsLang": "en", "ttsText": "Laikik", "ttsFallback": "Laikik", "description": "Симпатия, привязанность, часто вырастающая после свадьбы." },
+        { "word": "Свобода (Фри)", "icon": "🕊️", "script": "Fri", "langName": "Ток-писин", "ttsLang": "en", "ttsText": "Fri", "ttsFallback": "Fri", "description": "Выбор часто делается родителями, но личная склонность учитывается." },
+        { "word": "Отношение (Ванток)", "icon": "🤝", "script": "Wantok", "langName": "Ток-писин", "ttsLang": "en", "ttsText": "Wantok", "ttsFallback": "Wantok", "description": "«Один язык». Система родства и взаимопомощи. Брак расширяет ванток." },
+        { "word": "Ответственность (Вок)", "icon": "⚖️", "script": "Wok", "langName": "Ток-писин", "ttsLang": "en", "ttsText": "Wok", "ttsFallback": "Wok", "description": "Труд. Муж — воин и земледелец, жена — хранительница очага и огорода." }
+      ]
+    },
+    "preparation": {
+      "title": "🪞 Путь и Подготовка",
+      "terms": [
+        { "word": "Возраст", "icon": "📅", "script": "Yia", "langName": "Ток-писин", "ttsLang": "en", "ttsText": "Yia", "ttsFallback": "Yia", "description": "Девушки после первых менструаций, юноши после инициации." },
+        { "word": "Сватовство", "icon": "💬", "script": "Askim", "langName": "Ток-писин", "ttsLang": "en", "ttsText": "Askim", "ttsFallback": "Askim", "description": "Переговоры между кланами при посредничестве бигмена." },
+        { "word": "Брайдпрайс", "icon": "🐖", "script": "Braedprais", "langName": "Ток-писин", "ttsLang": "en", "ttsText": "Braedprais", "ttsFallback": "Braedprais", "description": "Выкуп за невесту. Свиньи, раковины, деньги." },
+        { "word": "Бигмен", "icon": "👑", "script": "Bikman", "langName": "Ток-писин", "ttsLang": "en", "ttsText": "Bikman", "ttsFallback": "Bikman", "description": "Влиятельный лидер, организующий обмен и пир." }
+      ]
+    },
+    "ritual": {
+      "title": "🎭 Священное Действо",
+      "terms": [
+        { "word": "Жених", "icon": "🤵", "script": "Man", "langName": "Ток-писин", "ttsLang": "en", "ttsText": "Man", "ttsFallback": "Man", "description": "Одевается в традиционные наряды: перья, раковины, раскраска." },
+        { "word": "Невеста", "icon": "👰", "script": "Meri", "langName": "Ток-писин", "ttsLang": "en", "ttsText": "Meri", "ttsFallback": "Meri", "description": "Наряд — юбка из травы, бусы, раскраска." },
+        { "word": "Супруги", "icon": "💑", "script": "Man na Meri", "langName": "Ток-писин", "ttsLang": "en", "ttsText": "Man na Meri", "ttsFallback": "Man na Meri", "description": "Муж и жена." },
+        { "word": "Обмен", "icon": "🤝", "script": "Senis", "langName": "Ток-писин", "ttsLang": "en", "ttsText": "Senis", "ttsFallback": "Senis", "description": "Публичная передача брайдпрайса и ответных даров." },
+        { "word": "Синг-синг", "icon": "🥁", "script": "Singsing", "langName": "Ток-писин", "ttsLang": "en", "ttsText": "Singsing", "ttsFallback": "Singsing", "description": "Танцевальный праздник, объединяющий кланы." },
+        { "word": "Пир (Каикай)", "icon": "🍖", "script": "Kaikai", "langName": "Ток-писин", "ttsLang": "en", "ttsText": "Kaikai", "ttsFallback": "Kaikai", "description": "Угощение: свинина, таро, ямс, бананы, саго." }
+      ]
+    },
+    "fruits": {
+      "title": "🌳 Плоды Лада",
+      "terms": [
+        { "word": "Хаус", "icon": "🏠", "script": "Haus", "langName": "Ток-писин", "ttsLang": "en", "ttsText": "Haus", "ttsFallback": "Haus", "description": "Дом. Новая семья строит свой дом или живёт с родителями." },
+        { "word": "Пикинини", "icon": "👶", "script": "Pikinini", "langName": "Ток-писин", "ttsLang": "en", "ttsText": "Pikinini", "ttsFallback": "Pikinini", "description": "Ребёнок. Продолжение рода и рабочая сила." },
+        { "word": "Пик", "icon": "🐖", "script": "Pik", "langName": "Ток-писин", "ttsLang": "en", "ttsText": "Pik", "ttsFallback": "Pik", "description": "Свинья. Основа богатства и главный дар." }
+      ]
+    }
+  }
+}

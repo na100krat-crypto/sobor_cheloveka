@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <title>🌐 ВсеЕдинство · Храм всех Храмов</title>
+    <link rel="stylesheet" href="css/core.css">
+    <link rel="stylesheet" href="css/themes.css">
+    <style>
+        .unity-container { max-width: 1000px; margin: 0 auto; padding: 2rem 1rem; }
+        .unity-header { text-align: center; margin-bottom: 3rem; }
+        .unity-header h1 { font-size: clamp(2.5rem, 8vw, 4rem); color: var(--accent); }
+        .unity-header .subtitle { font-size: 1.3rem; font-style: italic; opacity: 0.8; }
+        .wing-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; margin: 2rem 0; }
+        .wing-card { background: rgba(var(--bg-rgb), 0.6); backdrop-filter: blur(12px); border: 1px solid var(--border); border-radius: 32px; padding: 2rem; cursor: pointer; transition: all 0.3s; }
+        .wing-card:hover { border-color: var(--accent); transform: translateY(-5px); box-shadow: 0 12px 25px rgba(0,0,0,0.2); }
+        .wing-card.expanded { border-color: var(--accent-light); }
+        .wing-icon { font-size: 3rem; margin-bottom: 1rem; }
+        .wing-title { font-size: 1.8rem; color: var(--accent); }
+        .wing-details { max-height: 0; overflow: hidden; transition: max-height 0.6s ease-in-out; }
+        .wing-card.expanded .wing-details { max-height: 2000px; margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px dashed var(--border); }
+        .detail-block { margin-bottom: 1.5rem; }
+        .detail-block h3 { color: var(--accent-light); margin-bottom: 0.5rem; }
+        .detail-block p { line-height: 1.6; }
+        .global-conclusion { background: rgba(var(--bg-rgb), 0.7); backdrop-filter: blur(12px); border-radius: 32px; padding: 2.5rem; border: 2px solid var(--accent); margin: 3rem 0; text-align: center; cursor: pointer; }
+        .global-conclusion.expanded .conclusion-detail { max-height: 2000px; margin-top: 2rem; }
+        .conclusion-detail { max-height: 0; overflow: hidden; transition: max-height 0.6s; text-align: left; }
+        .lang-switcher { display: flex; justify-content: center; gap: 0.5rem; flex-wrap: wrap; margin: 1.5rem 0; }
+        .lang-switcher button { background: none; border: 1px solid var(--accent); color: var(--accent); padding: 0.4rem 1rem; border-radius: 30px; cursor: pointer; }
+        .lang-switcher button.active { background: var(--accent); color: white; }
+        .tts-bar { margin-top: 1rem; }
+        .speak-btn { background: none; border: 1px solid var(--accent); color: var(--accent); width: 36px; height: 36px; border-radius: 50%; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; font-size: 1rem; }
+        .speak-btn:hover { background: var(--accent); color: white; }
+    </style>
+</head>
+<body>
+    <div class="universe">
+        <div style="display: flex; gap: 1rem; align-items: center; margin-bottom: 1rem;">
+            <a href="index.html" class="back-link">🌿 В Атриум</a>
+            <a href="../index.html" class="back-link">🌐 Врата</a>
+        </div>
+        <div id="themeSwitcherContainer"></div>
+
+        <div class="unity-container">
+            <div class="unity-header">
+                <h1>🌐 ВсеЕдинство</h1>
+                <p class="subtitle">Пять Таинств — Один Путь</p>
+            </div>
+
+            <div class="lang-switcher" id="langSwitcher"></div>
+
+            <div class="wing-grid" id="wingsGrid"></div>
+
+            <div class="global-conclusion" id="globalConclusion" onclick="this.classList.toggle('expanded')">
+                <h2>💎 Общее Слово Ковчега</h2>
+                <div class="conclusion-detail">
+                    <p id="globalConclusionText"></p>
+                    <div class="tts-bar" data-tts="">
+                        <span style="font-size:0.8rem; opacity:0.7;">▶ Озвучить:</span>
+                        <button class="speak-btn" data-lang="ru" onclick="event.stopPropagation(); speakText(this)">🔊</button>
+                        <button class="speak-btn" data-lang="en" onclick="event.stopPropagation(); speakText(this)">🔊</button>
+                        <!-- Можно добавить больше языков -->
+                    </div>
+                </div>
+            </div>
+
+            <footer style="text-align:center; margin:2rem 0;">
+                <p>Живое Человеческое Общение — вершина иерархии.</p>
+            </footer>
+        </div>
+    </div>
+
+    <button id="globalStopBtn" class="global-stop-btn" title="Остановить речь">⏹️</button>
+
+    <script src="js/themes.js"></script>
+    <script>
+    (async function() {
+        const langSwitcher = document.getElementById('langSwitcher');
+        [{code:'ru', name:'Русский'}, {code:'en', name:'English'}].forEach(l => {
+            const btn = document.createElement('button');
+            btn.textContent = l.name;
+            btn.dataset.lang = l.code;
+            btn.addEventListener('click', () => applyLanguage(l.code));
+            langSwitcher.appendChild(btn);
+        });
+
+        let currentLang = 'ru';
+        let wingsData = [];
+
+        // Загрузка сводок
+        try {
+            const res = await fetch('data/wings-summary.json');
+            const json = await res.json();
+            wingsData = json.wings;
+            document.getElementById('globalConclusionText').textContent = json.globalConclusion || '';
+        } catch (e) {
+            console.error('Не удалось загрузить wings-summary.json', e);
+            document.getElementById('wingsGrid').innerHTML = '<p style="color:red;">Ошибка загрузки сводок. Проверьте data/wings-summary.json</p>';
+            return;
+        }
+
+        renderWings();
+        applyLanguage(localStorage.getItem('lang') || 'ru');
+
+        function renderWings() {
+            const grid = document.getElementById('wingsGrid');
+            grid.innerHTML = wingsData.map(w => `
+                <div class="wing-card" id="wing-${w.id}" onclick="this.classList.toggle('expanded')">
+                    <div class="wing-icon">${w.icon}</div>
+                    <div class="wing-title">${w.title}</div>
+                    <div class="wing-details">
+                        <div class="detail-block">
+                            <h3>🌟 Общее</h3>
+                            <p data-i18n="common_${w.id}">${w.summary.common}</p>
+                        </div>
+                        <div class="detail-block">
+                            <h3>⚜️ Различия</h3>
+                            <p data-i18n="diff_${w.id}">${w.summary.differences}</p>
+                        </div>
+                        <div style="margin-top:1rem;">
+                            <a href="${w.path}">В Атриум</a> · <a href="${w.unityPath}">Анализ внутри крыла</a>
+                        </div>
+                        <div class="tts-bar" data-tts="">
+                            <span style="font-size:0.8rem;opacity:0.7;">▶</span>
+                            <button class="speak-btn" data-lang="ru" onclick="event.stopPropagation(); speakText(this, '${w.id}')">🇷🇺</button>
+                            <button class="speak-btn" data-lang="en" onclick="event.stopPropagation(); speakText(this, '${w.id}')">🇬🇧</button>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function applyLanguage(lang) {
+            currentLang = lang;
+            document.querySelectorAll('#langSwitcher button').forEach(btn => btn.classList.toggle('active', btn.dataset.lang === lang));
+            // В данной версии переводы уже вставлены в HTML, для переключения нужно подгружать переводные JSON.
+            // Можно расширить wings-summary.json для мультиязычности.
+            localStorage.setItem('lang', lang);
+        }
+
+        window.speakText = function(btn, wingId) {
+            if (!window.speechSynthesis) return;
+            window.speechSynthesis.cancel();
+            let text = '';
+            if (wingId) {
+                const wing = wingsData.find(w => w.id === wingId);
+                if (wing) text = `Общее: ${wing.summary.common}. Различия: ${wing.summary.differences}`;
+            } else {
+                text = document.getElementById('globalConclusionText').textContent;
+            }
+            const u = new SpeechSynthesisUtterance(text);
+            u.lang = btn.dataset.lang || 'ru';
+            u.rate = 0.9;
+            window.speechSynthesis.speak(u);
+        };
+
+        document.getElementById('globalStopBtn').addEventListener('click', () => {
+            if (window.speechSynthesis) window.speechSynthesis.cancel();
+        });
+
+        const themeContainer = document.getElementById('themeSwitcherContainer');
+        if (themeContainer && window.ThemeManager) {
+            window.ThemeManager.createSwitcher(themeContainer);
+        }
+    })();
+    </script>
+</body>
+</html>

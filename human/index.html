@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <title>🌍 Собор Человека · Атриум</title>
+    <link rel="stylesheet" href="css/core.css">
+    <link rel="stylesheet" href="css/themes.css">
+    <style>
+        .main-header h1 { font-size: clamp(2.2rem, 10vw, 4rem); word-break: break-word; color: var(--accent); }
+        .subtitle { font-size: clamp(1rem, 4vw, 1.4rem); }
+        .mandala-container { margin: 2rem 0 1rem; }
+        .culture-card { backdrop-filter: blur(8px); }
+        .global-stop-btn {
+            position: fixed; bottom: 20px; left: 20px; background: #c94f4f; color: white;
+            border: none; border-radius: 50%; width: 56px; height: 56px; font-size: 1.8rem;
+            cursor: pointer; box-shadow: 0 0 20px rgba(201,79,79,0.6); z-index: 1000;
+            display: flex; align-items: center; justify-content: center; transition: 0.2s;
+            border: 2px solid var(--accent-light);
+        }
+        .global-stop-btn:active { transform: scale(0.9); background: #a33; }
+        @media (max-width: 600px) {
+            .global-stop-btn { width: 48px; height: 48px; font-size: 1.5rem; bottom: 16px; left: 16px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="universe">
+        <header class="main-header">
+            <h1>🌿 Собор Человека</h1>
+            <p class="subtitle">Мы — Земляне. Язык наш — Человеческий.</p>
+            <div id="themeSwitcherContainer"></div>
+        </header>
+        <div class="mandala-container" id="mandalaContainer">
+            <a href="unity.html" class="culture-card" style="border-color: var(--accent); background: rgba(var(--bg-rgb), 0.5);">
+                <div class="culture-icon">🌍</div>
+                <div class="culture-name">Единство</div>
+                <div class="culture-desc">Общность и различия</div>
+            </a>
+            <a href="template.html?hall=india" class="culture-card">
+                <div class="culture-icon">🕉️</div>
+                <div class="culture-name">Индия</div>
+                <div class="culture-desc">Веданта, Сикхизм, Агхори, Тамилы</div>
+            </a>
+            <a href="template.html?hall=north" class="culture-card">
+                <div class="culture-icon">❄️</div>
+                <div class="culture-name">Север</div>
+                <div class="culture-desc">Славяне, Скандинавы</div>
+            </a>
+            <a href="template.html?hall=china" class="culture-card">
+                <div class="culture-icon">🏯</div>
+                <div class="culture-name">Китай</div>
+                <div class="culture-desc">Конфуцианство, Даосизм, Буддизм</div>
+            </a>
+            <a href="template.html?hall=japan" class="culture-card">
+                <div class="culture-icon">🗾</div>
+                <div class="culture-name">Япония</div>
+                <div class="culture-desc">Синто, Дзэн, Бусидо</div>
+            </a>
+            <a href="template.html?hall=siberia" class="culture-card">
+                <div class="culture-icon">🪘</div>
+                <div class="culture-name">Сибирь</div>
+                <div class="culture-desc">Шаманизм эвенков, якутов, бурят</div>
+            </a>
+            <a href="template.html?hall=antiquity" class="culture-card">
+                <div class="culture-icon">🏛️</div>
+                <div class="culture-name">Античность</div>
+                <div class="culture-desc">Греция, Рим</div>
+            </a>
+            <a href="template.html?hall=egypt" class="culture-card">
+                <div class="culture-icon">☥</div>
+                <div class="culture-name">Египет</div>
+                <div class="culture-desc">Древнеегипетская традиция</div>
+            </a>
+            <a href="template.html?hall=africa" class="culture-card">
+                <div class="culture-icon">🌍</div>
+                <div class="culture-name">Африка</div>
+                <div class="culture-desc">Йоруба, Догоны, Акан, Зулусы</div>
+            </a>
+            <a href="template.html?hall=america" class="culture-card">
+                <div class="culture-icon">🦅</div>
+                <div class="culture-name">Америка</div>
+                <div class="culture-desc">Майя, Ацтеки, Инки, Сиу</div>
+            </a>
+            <a href="template.html?hall=medieval" class="culture-card">
+                <div class="culture-icon">🕍</div>
+                <div class="culture-name">Средневековье</div>
+                <div class="culture-desc">Христианство, Суфизм, Каббала</div>
+            </a>
+            <a href="template.html?hall=oceania" class="culture-card">
+                <div class="culture-icon">🦘</div>
+                <div class="culture-name">Океания</div>
+                <div class="culture-desc">Аборигены Австралии, Папуасы</div>
+            </a>
+            <a href="template.html?hall=sumer" class="culture-card">
+                <div class="culture-icon">𒀭</div>
+                <div class="culture-name">Шумер</div>
+                <div class="culture-desc">Шумеро-аккадская традиция</div>
+            </a>
+        </div>
+        <footer>
+            <p>Живое Человеческое Общение — вершина иерархии.</p>
+        </footer>
+    </div>
+    <button id="globalStopBtn" class="global-stop-btn" title="Остановить речь">⏹️</button>
+    <script src="js/themes.js"></script>
+    <script>
+        document.getElementById('globalStopBtn').addEventListener('click', () => {
+            if (window.speechSynthesis) window.speechSynthesis.cancel();
+        });
+    </script>
+</body>
+</html>

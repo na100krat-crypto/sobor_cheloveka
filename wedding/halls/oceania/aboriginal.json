@@ -1,0 +1,45 @@
+{
+  "traditionName": "Свадьба аборигенов Австралии",
+  "essence": "Брак у аборигенов — это не личный выбор, а воспроизведение порядка, установленного предками во Времени Сновидений. Он строго регулируется системами родства, тотемами и брачными классами, обеспечивая продолжение рода и заботу о священной земле.",
+  "originStory": "В эпоху Сновидений (Альчеринга) предки-тотемы установили законы брака, распределив людей по фратриям, секциям и тотемам. Эти законы священны и нерушимы. Свадебные церемонии включают обмен дарами, пение песенных троп (сонглайнс) и ритуальные танцы. Исторические свадьбы старейшин скрепляли союзы между племенами. Великими дарами были чуринги (священные предметы), раковины, охотничьи угодья и знания о священных местах.",
+  "aspects": {
+    "sacred": {
+      "title": "💞 Сакральная Суть",
+      "terms": [
+        { "word": "Альчеринга", "icon": "🌀", "script": "Alcheringa", "langName": "Аррернте", "ttsLang": "en", "ttsText": "Alcheringa", "ttsFallback": "Alcheringa", "description": "Время Сновидений. Источник всех законов, включая брачные." },
+        { "word": "Любовь (Яакуна)", "icon": "❤️", "script": "Yaakuna", "langName": "Питянтятяра", "ttsLang": "en", "ttsText": "Yaakuna", "ttsFallback": "Yaakuna", "description": "Привязанность, уважение, вырастающие из правильного союза." },
+        { "word": "Свобода (Валькара)", "icon": "🕊️", "script": "Walkara", "langName": "Питянтятяра", "ttsLang": "en", "ttsText": "Walkara", "ttsFallback": "Walkara", "description": "Свобода следовать Закону. Брак заключается добровольно в рамках предписанных классов." },
+        { "word": "Отношение (Тьюкурпа)", "icon": "🤝", "script": "Tjukurpa", "langName": "Питянтятяра", "ttsLang": "en", "ttsText": "Tjukurpa", "ttsFallback": "Tjukurpa", "description": "Закон, история, связь. Брак — это тьюкурпа, соединяющая роды." },
+        { "word": "Ответственность (Каньяла)", "icon": "⚖️", "script": "Kanyala", "langName": "Питянтятяра", "ttsLang": "en", "ttsText": "Kanyala", "ttsFallback": "Kanyala", "description": "Забота. Муж — охотник, жена — собирательница и хранительница очага." }
+      ]
+    },
+    "preparation": {
+      "title": "🪞 Путь и Подготовка",
+      "terms": [
+        { "word": "Возраст", "icon": "📅", "script": "Tjilpi", "langName": "Питянтятяра", "ttsLang": "en", "ttsText": "Tjilpi", "ttsFallback": "Tjilpi", "description": "Браки заключались после инициации. Девушки — после первых менструаций, юноши — после обрезания." },
+        { "word": "Обещанный брак", "icon": "💬", "script": "Kurra-kurra", "langName": "Варлпири", "ttsLang": "en", "ttsText": "Kurra-kurra", "ttsFallback": "Kurra-kurra", "description": "Девочка могла быть обещана в жёны с рождения, согласно системе родства." },
+        { "word": "Старейшины", "icon": "👴", "script": "Tjilpi", "langName": "Питянтятяра", "ttsLang": "en", "ttsText": "Tjilpi", "ttsFallback": "Tjilpi", "description": "Хранители Закона, принимающие решение о браке." },
+        { "word": "Дары (Марай)", "icon": "🎁", "script": "Marai", "langName": "Варлпири", "ttsLang": "en", "ttsText": "Marai", "ttsFallback": "Marai", "description": "Обмен пищей, оружием, раковинами между семьями." }
+      ]
+    },
+    "ritual": {
+      "title": "🎭 Священное Действо",
+      "terms": [
+        { "word": "Жених", "icon": "🤵", "script": "Wati", "langName": "Питянтятяра", "ttsLang": "en", "ttsText": "Wati", "ttsFallback": "Wati", "description": "Мужчина, прошедший инициацию. Его тело раскрашено ритуальными узорами." },
+        { "word": "Невеста", "icon": "👰", "script": "Kunga", "langName": "Питянтятяра", "ttsLang": "en", "ttsText": "Kunga", "ttsFallback": "Kunga", "description": "Женщина, часто обещанная с детства. Её тело также украшено ритуальной росписью." },
+        { "word": "Супруги", "icon": "💑", "script": "Kurta-kurtara", "langName": "Варлпири", "ttsLang": "en", "ttsText": "Kurta-kurtara", "ttsFallback": "Kurta-kurtara", "description": "Муж и жена, следующие Закону." },
+        { "word": "Корробори", "icon": "🥁", "script": "Corroboree", "langName": "Английский", "ttsLang": "en", "ttsText": "Corroboree", "ttsFallback": "Corroboree", "description": "Танцевально-песенное представление, воспроизводящее события Времени Сновидений." },
+        { "word": "Обмен", "icon": "🤝", "script": "Yurlu", "langName": "Варлпири", "ttsLang": "en", "ttsText": "Yurlu", "ttsFallback": "Yurlu", "description": "Взаимное дарение между семьями, скрепляющее союз." },
+        { "word": "Пир", "icon": "🍖", "script": "Mai", "langName": "Питянтятяра", "ttsLang": "en", "ttsText": "Mai", "ttsFallback": "Mai", "description": "Угощение: мясо кенгуру, эму, ящериц, дикие ягоды, мёд." }
+      ]
+    },
+    "fruits": {
+      "title": "🌳 Плоды Лада",
+      "terms": [
+        { "word": "Род", "icon": "🌳", "script": "Mob", "langName": "Английский", "ttsLang": "en", "ttsText": "Mob", "ttsFallback": "Mob", "description": "Семья, клан. Брак укрепляет связи." },
+        { "word": "Дети", "icon": "👶", "script": "Tjitji", "langName": "Питянтятяра", "ttsLang": "en", "ttsText": "Tjitji", "ttsFallback": "Tjitji", "description": "Продолжение рода, возвращение предков." },
+        { "word": "Чуринга", "icon": "🪨", "script": "Tjurunga", "langName": "Аррернте", "ttsLang": "en", "ttsText": "Tjurunga", "ttsFallback": "Tjurunga", "description": "Священный предмет, воплощающий духа предка. Может быть частью дара." }
+      ]
+    }
+  }
+}

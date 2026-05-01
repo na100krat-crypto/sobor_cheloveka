@@ -1,0 +1,46 @@
+{
+  "traditionName": "Свадьба Майя",
+  "essence": "Брак у майя (ци'ибиль) — это священный союз, отражающий божественные пары (Ицамна и Иш-Чель, герои-близнецы). Он скрепляется подношениями, календарными расчётами и благословением жреца, обеспечивая продолжение рода и гармонию с космосом.",
+  "originStory": "Свадебные обряды майя описаны в «Пополь-Вух» и у хронистов. Брак заключался по сговору, часто с помощью свах (ах атанза). Исторические свадьбы знати, например, в Тикале или Паленке, скрепляли династические союзы. Дары включали какао-бобы (использовались как деньги), ткани, перья кетцаля, нефрит и керамику. Великая свадьба легендарного правителя Пакаля и Иш-Ц'акбу Ахау (VII в.) стала символом процветания.",
+  "aspects": {
+    "sacred": {
+      "title": "💞 Сакральная Суть",
+      "terms": [
+        { "word": "Ци'ибиль", "icon": "💍", "script": "Tz'i'ibil", "langName": "Юкатекский", "ttsLang": "es", "ttsText": "Tz'i'ibil", "ttsFallback": "Tziibil", "description": "Брак. Священный союз, отражённый в календаре." },
+        { "word": "Любовь (Яакуна)", "icon": "❤️", "script": "Yaakuna", "langName": "Юкатекский", "ttsLang": "es", "ttsText": "Yaakuna", "ttsFallback": "Yaakuna", "description": "Любовь, привязанность, вырастающая из совместной жизни и уважения." },
+        { "word": "Свобода (Хахаль)", "icon": "🕊️", "script": "Jajal", "langName": "Юкатекский", "ttsLang": "es", "ttsText": "Jajal", "ttsFallback": "Jajal", "description": "Добровольный союз, одобренный родителями и предсказанный календарём." },
+        { "word": "Отношение (К'абан)", "icon": "🤝", "script": "K'aban", "langName": "Юкатекский", "ttsLang": "es", "ttsText": "K'aban", "ttsFallback": "Kaban", "description": "Связь. Брак соединяет две родословные (чик'аб)." },
+        { "word": "Ответственность (Беэль)", "icon": "⚖️", "script": "Beel", "langName": "Юкатекский", "ttsLang": "es", "ttsText": "Beel", "ttsFallback": "Beel", "description": "Долг. Муж — земледелец и воин, жена — хранительница дома и ткачиха." }
+      ]
+    },
+    "preparation": {
+      "title": "🪞 Путь и Подготовка",
+      "terms": [
+        { "word": "Возраст", "icon": "📅", "script": "Ha'ab", "langName": "Юкатекский", "ttsLang": "es", "ttsText": "Ha'ab", "ttsFallback": "Haab", "description": "Девушек выдавали замуж после 14–15 лет, юношей женили около 18–20." },
+        { "word": "Ах атанза", "icon": "💬", "script": "Ah atanzah", "langName": "Юкатекский", "ttsLang": "es", "ttsText": "Ah atanzah", "ttsFallback": "Ah atanzah", "description": "Сват или сваха. Вёл переговоры и определял благоприятный день по цолькину." },
+        { "word": "Мухуль", "icon": "🎁", "script": "Muhul", "langName": "Юкатекский", "ttsLang": "es", "ttsText": "Muhul", "ttsFallback": "Muhul", "description": "Выкуп и дары. Включали какао, ткани, перья, нефрит." },
+        { "word": "Ч'а чаак", "icon": "🌧️", "script": "Ch'a Chaak", "langName": "Юкатекский", "ttsLang": "es", "ttsText": "Ch'a Chaak", "ttsFallback": "Cha Chaak", "description": "Обряд вызывания дождя. Иногда проводился перед свадьбой для благословения плодородия." }
+      ]
+    },
+    "ritual": {
+      "title": "🎭 Священное Действо",
+      "terms": [
+        { "word": "Жених", "icon": "🤵", "script": "Xiib", "langName": "Юкатекский", "ttsLang": "es", "ttsText": "Xiib", "ttsFallback": "Xiib", "description": "Одевался в набедренную повязку (экс) и плащ (пати). Украшения из нефрита и раковин." },
+        { "word": "Невеста", "icon": "👰", "script": "Xch'up", "langName": "Юкатекский", "ttsLang": "es", "ttsText": "Xch'up", "ttsFallback": "Xchup", "description": "Наряд — уипиль (туника) и юбка (пик). Волосы убраны, украшения из нефрита и бисера." },
+        { "word": "Супруги", "icon": "💑", "script": "Eek'", "langName": "Юкатекский", "ttsLang": "es", "ttsText": "Eek'", "ttsFallback": "Eek", "description": "Пара. «Eek'» — звезда, символ путеводного света." },
+        { "word": "Ах к'ин", "icon": "🧙", "script": "Ah k'in", "langName": "Юкатекский", "ttsLang": "es", "ttsText": "Ah k'in", "ttsFallback": "Ah kin", "description": "Жрец, следящий за календарём и проводящий обряд благословения." },
+        { "word": "К'ек'ен", "icon": "🔥", "script": "K'ek'en", "langName": "Юкатекский", "ttsLang": "es", "ttsText": "K'ek'en", "ttsFallback": "Keken", "description": "Подношение (еда, копание, кровопускание) богам, особенно Ицамне и Иш-Чель." },
+        { "word": "Пир (Ханаль)", "icon": "🍖", "script": "Hanal", "langName": "Юкатекский", "ttsLang": "es", "ttsText": "Hanal", "ttsFallback": "Hanal", "description": "Угощение: тамале, бобы, тыква, мясо индейки, напиток из какао (чаколха)." },
+        { "word": "Бальче", "icon": "🍯", "script": "Balché", "langName": "Юкатекский", "ttsLang": "es", "ttsText": "Balché", "ttsFallback": "Balche", "description": "Ритуальный опьяняющий напиток из коры дерева бальче и мёда. Пили во время церемоний." }
+      ]
+    },
+    "fruits": {
+      "title": "🌳 Плоды Лада",
+      "terms": [
+        { "word": "Чиибаль", "icon": "🌳", "script": "Chi'ibal", "langName": "Юкатекский", "ttsLang": "es", "ttsText": "Chi'ibal", "ttsFallback": "Chiibal", "description": "Род, линидж. Продолжение рода — священный долг." },
+        { "word": "Пааль", "icon": "👶", "script": "Paal", "langName": "Юкатекский", "ttsLang": "es", "ttsText": "Paal", "ttsFallback": "Paal", "description": "Ребёнок. Благословение богов." },
+        { "word": "Ик", "icon": "🌬️", "script": "Ik'", "langName": "Юкатекский", "ttsLang": "es", "ttsText": "Ik'", "ttsFallback": "Ik", "description": "Ветер, дыхание жизни. Часть приданого." }
+      ]
+    }
+  }
+}

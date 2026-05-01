@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <title>🌳 Собор Человека · Врата</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background: #1a1e24;
+            font-family: 'Palatino', 'Georgia', serif;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            background-image: radial-gradient(circle at 30% 40%, #2a3a40, #0f1217);
+        }
+        .gate-container {
+            text-align: center;
+            color: #e2dcd5;
+            max-width: 950px;
+            width: 100%;
+            padding: 2.5rem 1.5rem;
+            background: rgba(30, 35, 40, 0.6);
+            backdrop-filter: blur(12px);
+            border-radius: 64px;
+            border: 1px solid #8b5e3c;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.5), 0 0 30px rgba(201,154,107,0.1);
+        }
+        h1 {
+            font-size: clamp(2.2rem, 12vw, 4rem);
+            font-weight: 300;
+            letter-spacing: 0.05em;
+            margin-bottom: 0.5rem;
+            color: #c99a6b;
+            text-shadow: 0 0 10px rgba(201,154,107,0.5);
+            line-height: 1.2;
+            word-break: break-word;
+        }
+        .subtitle {
+            font-size: clamp(1rem, 5vw, 1.5rem);
+            font-style: italic;
+            margin-bottom: 2.5rem;
+            opacity: 0.85;
+            padding: 0 0.5rem;
+        }
+        .paths {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: stretch;
+            gap: 1.5rem;
+            margin: 2rem 0 1rem;
+        }
+        .path-card {
+            background: rgba(37, 43, 51, 0.8);
+            border: 1px solid #3a434b;
+            border-radius: 48px;
+            padding: 1.8rem 1.2rem;
+            flex: 1 1 180px;
+            max-width: 220px;
+            cursor: pointer;
+            transition: transform 0.3s, border-color 0.3s, box-shadow 0.3s;
+            text-decoration: none;
+            color: inherit;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+            backdrop-filter: blur(4px);
+        }
+        .path-card:hover {
+            transform: translateY(-10px);
+            border-color: #c99a6b;
+            box-shadow: 0 16px 30px rgba(0,0,0,0.5), 0 0 25px rgba(201,154,107,0.3);
+        }
+        .path-card:active { transform: translateY(-4px); }
+        .path-icon {
+            font-size: clamp(2.5rem, 8vw, 3.5rem);
+            margin-bottom: 0.5rem;
+            filter: drop-shadow(0 0 8px rgba(255,215,150,0.4));
+        }
+        .path-title {
+            font-size: clamp(1.4rem, 5vw, 1.8rem);
+            margin-bottom: 0.3rem;
+            color: #c99a6b;
+            font-weight: 400;
+            letter-spacing: 0.05em;
+        }
+        .path-desc {
+            font-size: clamp(0.75rem, 3vw, 0.9rem);
+            opacity: 0.75;
+            line-height: 1.3;
+        }
+        .footnote {
+            margin-top: 2rem;
+            font-size: clamp(0.8rem, 3.5vw, 1rem);
+            opacity: 0.6;
+            font-style: italic;
+        }
+        /* Кнопка остановки речи */
+        .global-stop-btn {
+            position: fixed;
+            bottom: 20px;
+            left: 20px;
+            background: #c94f4f;
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 56px;
+            height: 56px;
+            font-size: 1.8rem;
+            cursor: pointer;
+            box-shadow: 0 0 20px rgba(201,79,79,0.6);
+            z-index: 1000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: 0.2s;
+            border: 2px solid #ffcc66;
+        }
+        .global-stop-btn:active {
+            transform: scale(0.9);
+            background: #a33;
+        }
+        @media (max-width: 600px) {
+            body { padding: 12px; align-items: flex-start; padding-top: 5vh; }
+            .gate-container { padding: 2rem 1rem; border-radius: 40px; }
+            .paths { gap: 1rem; }
+            .path-card { padding: 1.5rem 0.8rem; flex-basis: 45%; max-width: 45%; }
+            .global-stop-btn { width: 48px; height: 48px; font-size: 1.5rem; bottom: 16px; left: 16px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="gate-container">
+        <h1>🌿 СОБОР ЧЕЛОВЕКА</h1>
+        <div class="subtitle">Мы — Земляне. Язык наш — Человеческий.</div>
+
+        <div class="paths">
+            <!-- Пять основных крыльев -->
+            <a href="human/index.html" class="path-card">
+                <div class="path-icon">🧬</div>
+                <div class="path-title">Человек</div>
+                <div class="path-desc">Познать себя</div>
+            </a>
+            <a href="wedding/gate.html" class="path-card">
+                <div class="path-icon">💍</div>
+                <div class="path-title">Свадьба</div>
+                <div class="path-desc">Войти в Таинство</div>
+            </a>
+            <a href="family/index.html" class="path-card">
+                <div class="path-icon">🏠</div>
+                <div class="path-title">Семья и Род</div>
+                <div class="path-desc">Прожить жизнь в Ладу</div>
+            </a>
+            <a href="birth/index.html" class="path-card">
+                <div class="path-icon">🤰</div>
+                <div class="path-title">Зачатие и Рождение</div>
+                <div class="path-desc">Призвать новую душу</div>
+            </a>
+            <a href="education/index.html" class="path-card">
+                <div class="path-icon">🌱</div>
+                <div class="path-title">Воспитание и Образование</div>
+                <div class="path-desc">Передать Знание</div>
+            </a>
+
+            <!-- 🆕 Шестая карточка «ВсеЕдинство» -->
+            <a href="unity/index.html" class="path-card">
+                <div class="path-icon">🌐</div>
+                <div class="path-title">ВсеЕдинство</div>
+                <div class="path-desc">Пять Таинств как Один Путь</div>
+            </a>
+        </div>
+
+        <div class="footnote">«Сначала работа, а потом Торжество»</div>
+    </div>
+
+    <!-- Глобальная кнопка остановки речи (работает и на этой странице) -->
+    <button id="globalStopBtn" class="global-stop-btn" title="Остановить речь">⏹️</button>
+
+    <script>
+        document.getElementById('globalStopBtn').addEventListener('click', () => {
+            if (window.speechSynthesis) window.speechSynthesis.cancel();
+        });
+    </script>
+</body>
+</html>

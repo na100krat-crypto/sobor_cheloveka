@@ -1,0 +1,49 @@
+{
+  "traditionName": "Древнеримская свадьба (Нуптии)",
+  "essence": "Римский брак (нуптии) — это юридический и сакральный союз, целью которого было рождение законных граждан и укрепление рода (генс). Он освящался богами и требовал согласия отцов.",
+  "originStory": "Римские свадебные обряды описаны историками и поэтами (Плутарх, Овидий). Брак патрициев (конфареация) совершался перед верховным понтификом и фламином Юпитера. Историческая свадьба Юлия Цезаря и Кальпурнии (59 г. до н. э.) укрепила политический союз. Великими дарами были поместья, рабы, драгоценности. Похищение сабинянок стало мифологическим архетипом римского брака — союза, скреплённого силой и последующим согласием.",
+  "aspects": {
+    "sacred": {
+      "title": "💞 Сакральная Суть",
+      "terms": [
+        { "word": "Нуптии", "icon": "💍", "script": "Nuptiae", "langName": "Латынь", "ttsLang": "la", "ttsText": "Nuptiae", "ttsFallback": "Nuptiae", "description": "Свадьба, буквально «облачение». От nubere — «покрывать фатой»." },
+        { "word": "Любовь (Амор)", "icon": "❤️", "script": "Amor", "langName": "Латынь", "ttsLang": "la", "ttsText": "Amor", "ttsFallback": "Amor", "description": "Любовь, но брак основывался на согласии (consensus) и долге (pietas)." },
+        { "word": "Свобода (Либертас)", "icon": "🕊️", "script": "Libertas", "langName": "Латынь", "ttsLang": "la", "ttsText": "Libertas", "ttsFallback": "Libertas", "description": "Свободные граждане вступали в брак добровольно. Женщина переходила под власть мужа (manus), но обретала статус матроны." },
+        { "word": "Отношение (Конъюнкцио)", "icon": "🤝", "script": "Coniunctio", "langName": "Латынь", "ttsLang": "la", "ttsText": "Coniunctio", "ttsFallback": "Coniunctio", "description": "Соединение. Брак — coniunctio mariti et feminae." },
+        { "word": "Ответственность (Пиетас)", "icon": "⚖️", "script": "Pietas", "langName": "Латынь", "ttsLang": "la", "ttsText": "Pietas", "ttsFallback": "Pietas", "description": "Благочестие и долг перед богами, родиной и семьёй." },
+        { "word": "Знак (Сигнум)", "icon": "🔖", "script": "Signum", "langName": "Латынь", "ttsLang": "la", "ttsText": "Signum", "ttsFallback": "Signum", "description": "Кольцо (анулус), фламмеум (огненная фата), туника ректа — знаки брака." }
+      ]
+    },
+    "preparation": {
+      "title": "🪞 Путь и Подготовка",
+      "terms": [
+        { "word": "Возраст", "icon": "📅", "script": "Aetas", "langName": "Латынь", "ttsLang": "la", "ttsText": "Aetas", "ttsFallback": "Aetas", "description": "Девушек выдавали замуж с 12–14 лет, мужчины женились с 14–18 (позже — после 20)." },
+        { "word": "Спонсалия", "icon": "💬", "script": "Sponsalia", "langName": "Латынь", "ttsLang": "la", "ttsText": "Sponsalia", "ttsFallback": "Sponsalia", "description": "Помолвка. Отцы заключали договор (sponsio). Жених дарил невесте кольцо и задаток (арра)." },
+        { "word": "Приданое (Дос)", "icon": "🎁", "script": "Dos", "langName": "Латынь", "ttsLang": "la", "ttsText": "Dos", "ttsFallback": "Dos", "description": "Имущество, которое жена приносила мужу. Оставалось её собственностью и возвращалось при разводе." },
+        { "word": "Пронуба", "icon": "👩", "script": "Pronuba", "langName": "Латынь", "ttsLang": "la", "ttsText": "Pronuba", "ttsFallback": "Pronuba", "description": "Почтенная матрона (univira), сопровождавшая невесту и соединявшая руки молодых." }
+      ]
+    },
+    "ritual": {
+      "title": "🎭 Священное Действо",
+      "terms": [
+        { "word": "Жених (Спонсус)", "icon": "🤵", "script": "Sponsus", "langName": "Латынь", "ttsLang": "la", "ttsText": "Sponsus", "ttsFallback": "Sponsus", "description": "Одевался в белую тогу (тога вирилис), голову украшал венком." },
+        { "word": "Невеста (Нупта)", "icon": "👰", "script": "Nupta", "langName": "Латынь", "ttsLang": "la", "ttsText": "Nupta", "ttsFallback": "Nupta", "description": "Наряд — туника ректа, подпоясанная особым узлом (нодус Геркулес). Голова покрыта огненной фатой (фламмеум)." },
+        { "word": "Супруги (Коньюгес)", "icon": "💑", "script": "Coniuges", "langName": "Латынь", "ttsLang": "la", "ttsText": "Coniuges", "ttsFallback": "Coniuges", "description": "Муж и жена, соединённые законом и богами." },
+        { "word": "Ауспиции", "icon": "🦅", "script": "Auspicia", "langName": "Латынь", "ttsLang": "la", "ttsText": "Auspicia", "ttsFallback": "Auspicia", "description": "Гадание по полёту птиц или внутренностям жертв. Проводилось утром перед свадьбой." },
+        { "word": "Конфареация", "icon": "🍞", "script": "Confarreatio", "langName": "Латынь", "ttsLang": "la", "ttsText": "Confarreatio", "ttsFallback": "Confarreatio", "description": "Торжественный обряд для патрициев. Молодые делили хлеб из полбы (far) перед фламином Юпитера." },
+        { "word": "Дукцио", "icon": "🐎", "script": "Ductio", "langName": "Латынь", "ttsLang": "la", "ttsText": "Ductio", "ttsFallback": "Ductio", "description": "Процессия. Невесту вели из дома отца в дом мужа при свете факелов." },
+        { "word": "Талассио", "icon": "🎤", "script": "Talassio", "langName": "Латынь", "ttsLang": "la", "ttsText": "Talassio", "ttsFallback": "Talassio", "description": "Возглас «Талассио!», которым приветствовали молодых. Связан с легендой о похищении сабинянок." },
+        { "word": "Цена нуптиалис", "icon": "🍖", "script": "Cena Nuptialis", "langName": "Латынь", "ttsLang": "la", "ttsText": "Cena Nuptialis", "ttsFallback": "Cena Nuptialis", "description": "Свадебный пир. Угощали мясом, рыбой, фруктами и вином." },
+        { "word": "Нукс", "icon": "🌰", "script": "Nux", "langName": "Латынь", "ttsLang": "la", "ttsText": "Nux", "ttsFallback": "Nux", "description": "Орехи. Жених разбрасывал их, символизируя прощание с детством и плодородие." }
+      ]
+    },
+    "fruits": {
+      "title": "🌳 Плоды Лада",
+      "terms": [
+        { "word": "Домус", "icon": "🏠", "script": "Domus", "langName": "Латынь", "ttsLang": "la", "ttsText": "Domus", "ttsFallback": "Domus", "description": "Дом. Жена становилась матроной, хранительницей очага." },
+        { "word": "Либерорум", "icon": "👶", "script": "Liberorum", "langName": "Латынь", "ttsLang": "la", "ttsText": "Liberorum", "ttsFallback": "Liberorum", "description": "Дети. Рождение законных граждан — главная цель брака." },
+        { "word": "Дос", "icon": "🎁", "script": "Dos", "langName": "Латынь", "ttsLang": "la", "ttsText": "Dos", "ttsFallback": "Dos", "description": "Приданое. Обеспечивало статус жены и будущее детей." }
+      ]
+    }
+  }
+}

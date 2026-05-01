@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <title>🏠 Единство в Многообразии · Семья и Род</title>
+    <link rel="stylesheet" href="css/core.css">
+    <link rel="stylesheet" href="css/themes.css">
+    <style>
+        .unity-banner { text-align: center; padding: 2rem; background: rgba(var(--bg-rgb), 0.7); backdrop-filter: blur(12px); border-radius: 32px; border: 1px solid var(--accent); margin-bottom: 2rem; }
+        .unity-banner h1 { font-size: clamp(2.5rem, 8vw, 4rem); color: var(--accent); margin-bottom: 0.5rem; }
+        .unity-banner .subtitle { font-size: 1.3rem; font-style: italic; opacity: 0.8; }
+        .lang-switcher { display: flex; justify-content: center; gap: 0.5rem; flex-wrap: wrap; margin: 1.5rem 0; }
+        .lang-switcher button { background: none; border: 1px solid var(--accent); color: var(--accent); padding: 0.4rem 1rem; border-radius: 30px; cursor: pointer; transition: 0.2s; font-size: 0.9rem; }
+        .lang-switcher button.active { background: var(--accent); color: white; }
+        .unity-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin: 2rem 0; }
+
+        .archetype-card { background: rgba(var(--bg-rgb), 0.5); backdrop-filter: blur(8px); border: 1px solid var(--border); border-radius: 24px; padding: 2rem; cursor: pointer; transition: all 0.3s; }
+        .archetype-card:hover { border-color: var(--accent); transform: translateY(-5px); box-shadow: 0 12px 25px rgba(0,0,0,0.15); }
+        .archetype-icon { font-size: 3rem; margin-bottom: 1rem; }
+        .archetype-title { font-size: 1.6rem; color: var(--accent); margin-bottom: 0.8rem; font-weight: bold; }
+        .archetype-brief { line-height: 1.6; opacity: 0.9; }
+        .archetype-detail { max-height: 0; overflow: hidden; transition: max-height 0.6s ease-in-out; margin-top: 0; }
+        .archetype-card.expanded .archetype-detail { max-height: 3000px; margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px dashed var(--border); }
+
+        .detail-quote { font-style: italic; padding: 1rem; background: rgba(var(--bg-rgb), 0.4); border-radius: 12px; margin: 1rem 0; }
+
+        .differences-block { background: rgba(var(--bg-rgb), 0.6); backdrop-filter: blur(8px); border-radius: 28px; padding: 2rem; border: 1px solid var(--border); margin: 2rem 0; }
+        .diff-card { border-left: 4px solid var(--accent); padding: 1.5rem; margin: 1.5rem 0; background: rgba(var(--bg-rgb), 0.3); border-radius: 12px; cursor: pointer; transition: 0.3s; }
+        .diff-card:hover { background: rgba(var(--bg-rgb), 0.5); }
+        .diff-detail { max-height: 0; overflow: hidden; transition: max-height 0.5s ease; }
+        .diff-card.expanded .diff-detail { max-height: 3000px; margin-top: 1rem; }
+
+        .conclusion-block { background: rgba(var(--bg-rgb), 0.7); backdrop-filter: blur(12px); border-radius: 32px; padding: 2.5rem; border: 2px solid var(--accent); text-align: center; margin: 3rem 0; cursor: pointer; transition: 0.3s; }
+        .conclusion-block:hover { border-color: var(--accent-light); }
+        .conclusion-detail { max-height: 0; overflow: hidden; transition: max-height 0.6s ease; text-align: left; }
+        .conclusion-block.expanded .conclusion-detail { max-height: 3000px; margin-top: 2rem; padding-top: 2rem; border-top: 1px dashed var(--border); }
+
+        .lang-bar { display: flex; gap: 0.3rem; flex-wrap: wrap; margin-top: 1rem; align-items: center; }
+        .lang-btn, .speak-btn { background: none; border: 1px solid var(--accent); color: var(--accent); padding: 0.2rem 0.6rem; border-radius: 20px; cursor: pointer; font-size: 0.8rem; transition: 0.2s; }
+        .lang-btn:hover, .speak-btn:hover { background: var(--accent); color: white; }
+        .speak-btn { width: 32px; height: 32px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 1rem; }
+    </style>
+</head>
+<body>
+<div class="universe">
+    <div style="display: flex; gap: 1rem; align-items: center; margin-bottom: 1rem;">
+        <a href="index.html" class="back-link">← В Атриум</a> <a href="../index.html" class="back-link">🌐 Врата</a>
+    </div>
+    <div id="themeSwitcherContainer"></div>
+
+    <div class="lang-switcher" id="langSwitcher"></div>
+
+    <div class="unity-banner">
+        <h1 data-i18n="title">🏠 Единство в Многообразии</h1>
+        <p class="subtitle" data-i18n="subtitle">Анализ семейных традиций двенадцати культур</p>
+    </div>
+
+    <div class="unity-grid" id="archetypesGrid"></div>
+
+    <div class="differences-block" id="differencesContainer">
+        <h2 style="color:var(--accent);text-align:center;margin-bottom:2rem;" data-i18n="diffTitle">⚜️ Особые Различия и их Исторические Корни</h2>
+    </div>
+
+    <div class="conclusion-block" id="conclusionBlock" onclick="toggleCard('conclusionBlock')">
+        <h2 data-i18n="concTitle">💎 Вывод: Атомизация Рода</h2>
+        <p data-i18n="concBrief" style="font-size:1.2rem;line-height:1.8;"></p>
+        <div class="conclusion-detail">
+            <p data-i18n="concDetail1"></p>
+            <p data-i18n="concDetail2"></p>
+            <div class="lang-bar" data-tts="">
+                <span style="font-size:0.8rem; opacity:0.7; margin-right:0.5rem;">▶ Озвучить:</span>
+                <button class="lang-btn" data-lang="ru" onclick="event.stopPropagation(); speakText(this)">Русский</button>
+                <button class="lang-btn" data-lang="en" onclick="event.stopPropagation(); speakText(this)">English</button>
+                <button class="lang-btn" data-lang="hi" onclick="event.stopPropagation(); speakText(this)">हिन्दी</button>
+                <button class="lang-btn" data-lang="zh" onclick="event.stopPropagation(); speakText(this)">中文</button>
+                <button class="lang-btn" data-lang="ja" onclick="event.stopPropagation(); speakText(this)">日本語</button>
+                <button class="lang-btn" data-lang="ar" onclick="event.stopPropagation(); speakText(this)">العربية</button>
+                <button class="lang-btn" data-lang="he" onclick="event.stopPropagation(); speakText(this)">עברית</button>
+                <button class="lang-btn" data-lang="la" onclick="event.stopPropagation(); speakText(this)">Latina</button>
+                <button class="lang-btn" data-lang="el" onclick="event.stopPropagation(); speakText(this)">Ελληνικά</button>
+                <button class="speak-btn" data-lang="ru" onclick="event.stopPropagation(); speakText(this)">🔊</button>
+            </div>
+        </div>
+    </div>
+    <footer style="text-align:center;margin:2rem 0;"><p>Живое Человеческое Общение — вершина иерархии.</p></footer>
+</div>
+<button id="globalStopBtn" class="global-stop-btn" title="Остановить речь">⏹️</button>
+<script src="js/themes.js"></script>
+<script>
+(function() {
+    const i18n = {
+        ru: {
+            title: "🏠 Единство в Многообразии",
+            subtitle: "Анализ семейных традиций двенадцати культур",
+            diffTitle: "⚜️ Особые Различия и их Исторические Корни",
+            concTitle: "💎 Вывод: Атомизация Рода",
+            concBrief: "Сегодня семья атомизировалась. Мы потеряли связь поколений и поддержку рода. Наш Собор напоминает: семья — это не просто ячейка общества, а школа Лада, где мы учимся любить, служить и продолжать жизнь.",
+            concDetail1: "В прошлом семья была экономической и духовной крепостью. Несколько поколений жили под одной крышей, воспитывая детей и почитая предков. Сегодня этот мир ушел: мы живем изолированно, старики доживают свой век в пансионатах, а дети с младенчества попадают в ясли и детские сады, лишаясь самого главного — живого, непрерывного общения с родом.",
+            concDetail2: "<p><strong>Ценность восстановления родовых связей невозможно переоценить.</strong> Когда человек знает своих предков до седьмого колена, когда он чувствует за спиной их поддержку, а перед собой видит ответственность за будущие поколения — его жизнь обретает колоссальный смысл и устойчивость. Именно в семье, у домашнего очага, передаются истинные ценности, которые не найти в учебниках. Возродить это понимание сегодня — значит дать нашим детям и внукам шанс вырасти полноценными, а не «частичными» людьми.</p>",
+            archTitles: ["Иерархия и Патриарх", "Священный Очаг", "Почитание Предков", "Хранительница Очага", "Круговая Порука"],
+            archBriefs: [
+                "Вождь, патриарх, старейшина — везде глава семьи, чей авторитет освящён традицией.",
+                "Огонь (Агни, Гестия, Того), вокруг которого собирается вся семья.",
+                "Домашние алтари, маски, таблички, кормление душ умерших родичей.",
+                "Женщина — сердце дома, управляющая бытом и воспитанием.",
+                "Убунту, кальпулли, айлью — везде община и род поддерживают друг друга."
+            ],
+            archDetails: [
+                `<p>Во всех традициях семья имела четкую иерархию, во главе которой стоял патриарх, вождь или старейшина. У славян это был <strong>Большак</strong>, у римлян — <strong>Paterfamilias</strong>, у йоруба — <strong>Баба-эби</strong>. Его власть была освящена богами и предками, но он же нес и всю ответственность за благополучие рода. Это был не просто «лидер», а живой символ единства, защитник и судья.</p>
+                <div class="detail-quote">«Муж — глава, жена — шея». — Эта русская пословица отражает не просто подчинение, а мудрую иерархию, где у каждого своя роль.</div>
+                <p>Сегодня эта иерархия разрушена. Понятие «глава семьи» размыто, что часто приводит к безответственности и борьбе за власть внутри семьи. Восстановление иерархии, основанной на любви и долге, а не на насилии, — ключ к Ладу.</p>`,
+                `<p>Центром любого дома всегда был очаг. В Индии — <strong>Агни</strong>, в Греции — <strong>Гестия</strong>, у эвенков — <strong>Того</strong>. Это было не просто место для приготовления пищи, а священный алтарь семьи, где приносились жертвы богам и предкам, где нельзя было ссориться и сквернословить. Вокруг очага собиралась вся семья, и он объединял живых и ушедших.</p>
+                <div class="detail-quote">«Огонь в очаге — это душа дома». — Эта универсальная мудрость была понятна всем народам.</div>
+                <p>Современные квартиры часто лишены этого центра. Телевизор или гаджеты заменили живой огонь. Вернуть в дом сакральный центр — значит вернуть ему душу и место для общего единения.</p>`,
+                `<p>Предки не были абстрактной идеей — они были живыми участниками жизни семьи. У акан хранились <strong>табуреты душ</strong>, у римлян — <strong>восковые маски</strong> (imagines maiorum), у японцев — <strong>алтари буцудан</strong>. Предков кормили, им молились, их боялись и чтили. Связь с ними давала смысл и ответственность: ты — звено в цепи, и ты не можешь подвести ни тех, кто был до тебя, ни тех, кто будет после.</p>
+                <div class="detail-quote">«Пока жива память, жив и человек». — Этот египетский принцип (связанный с именем Рен) лежит в основе всех родовых культов.</div>
+                <p>Сегодня эта связь почти полностью утеряна. Мы не знаем своих прадедов, не храним семейные реликвии и не обращаемся к предкам за советом. Восстановление культа предков — это восстановление корней и обретение невероятной силы Рода.</p>`,
+                `<p>Роль женщины как хранительницы очага была ключевой во всех традициях. От римской <strong>Materfamilias</strong> до якутской <strong>Хотун</strong>, от славянской <strong>Большухи</strong> до японской <strong>Сюфу</strong> — женщина была не просто хозяйкой, а сакральным центром дома, отвечающим за его атмосферу, достаток и духовное здоровье. Её уважали и почитали как подательницу жизни.</p>
+                <div class="detail-quote">«Женщина — единая нить, движущая человечеством». — Гуру Нанак, основатель сикхизма.</div>
+                <p>Сегодня эта роль часто принижена или сведена к бытовому обслуживанию. Вернуть женщине её сакральный статус хранительницы Лада — значит дать семье мощнейший источник силы и гармонии.</p>`,
+                `<p>Семья не была изолированной единицей. Она была частью общины, рода, клана. Африканский принцип <strong>Убунту</strong> («я есть, потому что есть мы»), ацтекский <strong>Кальпулли</strong>, инкский <strong>Айлью</strong> — всё это говорит о круговой поруке и взаимопомощи. Один в поле не воин, а одинокая семья — лёгкая добыча для невзгод.</p>
+                <div class="detail-quote">«Всей деревней поднимают одного ребёнка». — Африканская пословица.</div>
+                <p>Сегодня мы живём в мире атомизированных семей, где каждый сам за себя. Это лишает нас колоссальной поддержки. Восстановление общинных, родовых связей — это возвращение к естественной, сильной форме существования.</p>`
+            ],
+            diffTitles: ["🪷 Восток — Патриархальная Иерархия", "🏛️ Запад — Юридическая Семья", "❄️ Север — Большая Семья (Задруга)", "🪘 Шаманские Традиции — Род и Тотем"],
+            diffBriefs: [
+                "Строгое подчинение старшим, сыновняя почтительность (Сяо).",
+                "Наследование, право отца (patria potestas), приданое.",
+                "Совместное проживание нескольких поколений под одной крышей.",
+                "Семья неразрывно связана с животным-предком и землёй."
+            ],
+            diffDetails: [
+                `<p><strong>Суть:</strong> На Востоке (в Китае, Индии, Японии) семейная иерархия была особенно строгой и ритуализированной. Конфуцианское <strong>Сяо</strong> (сыновняя почтительность) ставило долг перед родителями выше личного счастья. В Индии ведическая дхарма жестко регламентировала обязанности каждого члена семьи. Это обеспечивало невероятную стабильность и преемственность поколений.</p>
+                <p><strong>Исторический корень:</strong> Аграрные империи требовали сосредоточения власти и ресурсов в руках старшего поколения для выживания и эффективного управления.</p>`,
+                `<p><strong>Суть:</strong> На Западе, начиная с Рима, семья имела мощную юридическую основу. Власть <strong>Paterfamilias</strong> была закреплена законом. Христианство позже привнесло идею святости брака, но юридическая, договорная основа осталась. Наследование, права, обязанности — всё было регламентировано.</p>
+                <p><strong>Исторический корень:</strong> Римское право стало фундаментом для всей европейской цивилизации, создав прецедент юридического, а не только сакрального регулирования семейных отношений.</p>`,
+                `<p><strong>Суть:</strong> У славян и балканских народов долгое время сохранялась <strong>Задруга</strong> (или <strong>Большая семья</strong>), где несколько поколений жили под одной крышей и вели общее хозяйство. Это была мощная экономическая и оборонительная единица во главе со старейшиной.</p>
+                <p><strong>Исторический корень:</strong> Суровый климат и постоянная военная угроза делали одиночное выживание практически невозможным. Большая семья была единственным способом выжить и обрабатывать землю.</p>`,
+                `<p><strong>Суть:</strong> В шаманских культурах семья была неразрывно связана с тотемом, духом-покровителем и землёй предков. Члены рода ощущали себя частью природы, а не просто социальной группой. У догонов, йоруба, аборигенов Австралии род вёл своё происхождение от мифического животного или духа, и это определяло все аспекты жизни.</p>
+                <p><strong>Исторический корень:</strong> Анимизм и тотемизм, обожествление природы и вера в перерождение душ внутри своего рода.</p>`
+            ]
+        },
+        en: {
+            title: "🏠 Unity in Diversity",
+            subtitle: "Analysis of family traditions across twelve cultures",
+            diffTitle: "⚜️ Key Differences and Their Historical Roots",
+            concTitle: "💎 Conclusion: The Atomization of the Kin",
+            concBrief: "Today, the family has become atomized. We have lost the connection between generations and the support of the kin. Our Cathedral reminds us: the family is not just a unit of society, but a school of Harmony (Lad), where we learn to love, serve, and continue life.",
+            concDetail1: "In the past, the family was an economic and spiritual fortress. Several generations lived under one roof, raising children and honoring ancestors. Today, that world is gone: we live in isolation, the elderly spend their twilight years in nursing homes, and children are placed in nurseries and kindergartens from infancy, deprived of the most important thing — living, continuous communication with the kin.",
+            concDetail2: "<p><strong>The value of restoring ancestral ties cannot be overestimated.</strong> When a person knows their ancestors up to the seventh generation, feels their support behind them, and sees their responsibility for future generations ahead — their life gains colossal meaning and stability. It is in the family, by the hearth, that true values are transmitted, which cannot be found in textbooks. To revive this understanding today means giving our children and grandchildren a chance to grow into full-fledged, not 'partial', human beings.</p>",
+            archTitles: ["Hierarchy and the Patriarch", "The Sacred Hearth", "Ancestor Veneration", "The Keeper of the Hearth", "Mutual Responsibility"],
+            archBriefs: [
+                "Chief, patriarch, elder — everywhere the head of the family, whose authority was sanctified by tradition.",
+                "The fire (Agni, Hestia, Togo) around which the whole family gathered.",
+                "Household altars, masks, tablets, feeding the souls of deceased relatives.",
+                "The woman — the heart of the home, managing the household and upbringing.",
+                "Ubuntu, calpulli, ayllu — everywhere the community and kin support each other."
+            ],
+            archDetails: [
+                `<p>In all traditions, the family had a clear hierarchy, headed by a patriarch, chief, or elder. Among the Slavs, this was the <strong>Bolshak</strong>, among the Romans — the <strong>Paterfamilias</strong>, among the Yoruba — the <strong>Baba-ebi</strong>. His authority was sanctified by gods and ancestors, but he also bore full responsibility for the well-being of the kin. He was not just a 'leader', but a living symbol of unity, protector, and judge.</p>
+                <div class="detail-quote">"The husband is the head, the wife is the neck." — This Russian proverb reflects not just submission, but a wise hierarchy where everyone has their own role.</div>
+                <p>Today, this hierarchy is destroyed. The concept of 'head of the family' is blurred, often leading to irresponsibility and power struggles within the family. Restoring a hierarchy based on love and duty, not violence, is the key to Lad (Harmony).</p>`,
+                `<p>The center of any home was always the hearth. In India — <strong>Agni</strong>, in Greece — <strong>Hestia</strong>, among the Evenks — <strong>Togo</strong>. It was not just a place for cooking, but a sacred altar of the family, where sacrifices were made to gods and ancestors, where quarreling and foul language were forbidden. The whole family gathered around the hearth, uniting the living and the departed.</p>
+                <div class="detail-quote">"The fire in the hearth is the soul of the home." — This universal wisdom was understood by all peoples.</div>
+                <p>Modern apartments often lack this center. Television or gadgets have replaced the living fire. To return a sacred center to the home means to return its soul and a place for common unity.</p>`,
+                `<p>Ancestors were not an abstract idea — they were living participants in family life. The Akan kept <strong>stools of souls</strong>, the Romans had <strong>wax masks</strong> (imagines maiorum), the Japanese had <strong>butsudan altars</strong>. Ancestors were fed, prayed to, feared, and revered. The connection with them provided meaning and responsibility: you are a link in the chain, and you cannot let down those who came before you or those who will come after.</p>
+                <div class="detail-quote">"As long as memory lives, a person lives." — This Egyptian principle (related to the name Ren) underlies all ancestral cults.</div>
+                <p>Today, this connection is almost completely lost. We do not know our great-grandfathers, we do not keep family heirlooms, and we do not turn to our ancestors for advice. Restoring the cult of ancestors means restoring our roots and gaining the incredible strength of the Kin.</p>`,
+                `<p>The role of the woman as the keeper of the hearth was key in all traditions. From the Roman <strong>Materfamilias</strong> to the Yakut <strong>Khotun</strong>, from the Slavic <strong>Bolshukha</strong> to the Japanese <strong>Shufu</strong> — the woman was not just a housewife, but the sacred center of the home, responsible for its atmosphere, prosperity, and spiritual health. She was respected and revered as the giver of life.</p>
+                <div class="detail-quote">"Woman is the single thread that moves humanity." — Guru Nanak, founder of Sikhism.</div>
+                <p>Today, this role is often diminished or reduced to domestic service. To return a woman to her sacred status as the keeper of Lad is to give the family a powerful source of strength and harmony.</p>`,
+                `<p>The family was not an isolated unit. It was part of a community, clan, or tribe. The African principle of <strong>Ubuntu</strong> ("I am because we are"), the Aztec <strong>Calpulli</strong>, the Inca <strong>Ayllu</strong> — all this speaks of mutual responsibility and aid. One man in the field is not a warrior, and a lonely family is easy prey for adversity.</p>
+                <div class="detail-quote">"It takes a whole village to raise a child." — African proverb.</div>
+                <p>Today, we live in a world of atomized families, where everyone is for themselves. This deprives us of enormous support. Restoring communal, ancestral ties is a return to a natural, stronger form of existence.</p>`
+            ],
+            diffTitles: ["🪷 East — Patriarchal Hierarchy", "🏛️ West — Legal Family", "❄️ North — Extended Family (Zadruga)", "🪘 Shamanic Traditions — Kin and Totem"],
+            diffBriefs: [
+                "Strict submission to elders, filial piety (Xiao).",
+                "Inheritance, paternal right (patria potestas), dowry.",
+                "Co-habitation of several generations under one roof.",
+                "The family is inextricably linked to the animal-ancestor and the land."
+            ],
+            diffDetails: [
+                `<p><strong>Essence:</strong> In the East (China, India, Japan), the family hierarchy was particularly strict and ritualized. Confucian <strong>Xiao</strong> (filial piety) placed duty to parents above personal happiness. In India, the Vedic dharma strictly regulated the duties of each family member. This ensured incredible stability and continuity of generations.</p>
+                <p><strong>Historical Root:</strong> Agrarian empires required the concentration of power and resources in the hands of the elder generation for survival and effective management.</p>`,
+                `<p><strong>Essence:</strong> In the West, starting from Rome, the family had a powerful legal foundation. The power of the <strong>Paterfamilias</strong> was enshrined in law. Christianity later introduced the idea of the sanctity of marriage, but the legal, contractual basis remained. Inheritance, rights, duties — everything was regulated.</p>
+                <p><strong>Historical Root:</strong> Roman law became the foundation for all European civilization, setting a precedent for the legal, not just sacred, regulation of family relations.</p>`,
+                `<p><strong>Essence:</strong> Among the Slavs and Balkan peoples, the <strong>Zadruga</strong> (or <strong>Extended Family</strong>) persisted for a long time, where several generations lived under one roof and ran a common household. It was a powerful economic and defensive unit headed by an elder.</p>
+                <p><strong>Historical Root:</strong> The harsh climate and constant military threat made solitary survival almost impossible. The extended family was the only way to survive and cultivate the land.</p>`,
+                `<p><strong>Essence:</strong> In shamanic cultures, the family was inextricably linked to a totem, a patron spirit, and the land of ancestors. Members of the kin felt themselves to be part of nature, not just a social group. Among the Dogon, Yoruba, and Australian Aborigines, the kin traced its origin to a mythical animal or spirit, and this determined all aspects of life.</p>
+                <p><strong>Historical Root:</strong> Animism and totemism, the deification of nature, and the belief in the reincarnation of souls within one's own kin.</p>`
+            ]
+        }
+    };
+
+    let currentLang = 'ru';
+
+    function applyLanguage(lang) {
+        currentLang = lang;
+        const t = i18n[lang] || i18n['ru'];
+        document.querySelectorAll('[data-i18n]').forEach(el => {
+            const key = el.dataset.i18n;
+            if (t[key]) el.innerHTML = t[key];
+        });
+        document.querySelectorAll('.archetype-title').forEach((el, i) => { if (t.archTitles?.[i]) el.textContent = t.archTitles[i]; });
+        document.querySelectorAll('.archetype-brief').forEach((el, i) => { if (t.archBriefs?.[i]) el.textContent = t.archBriefs[i]; });
+        document.querySelectorAll('.archetype-detail').forEach((detail, i) => {
+            if (t.archDetails?.[i]) {
+                const langBar = detail.querySelector('.lang-bar');
+                detail.innerHTML = (t.archDetails[i] || '') + (langBar?.outerHTML || '');
+            }
+        });
+        document.querySelectorAll('.diff-card > h3').forEach((el, i) => { if (t.diffTitles?.[i]) el.textContent = t.diffTitles[i]; });
+        document.querySelectorAll('.diff-card > p:first-of-type').forEach((el, i) => { if (t.diffBriefs?.[i]) el.textContent = t.diffBriefs[i]; });
+        document.querySelectorAll('.diff-detail').forEach((detail, i) => {
+            if (t.diffDetails?.[i]) {
+                const langBar = detail.querySelector('.lang-bar');
+                detail.innerHTML = (t.diffDetails[i] || '') + (langBar?.outerHTML || '');
+            }
+        });
+        document.querySelectorAll('#langSwitcher button').forEach(btn => btn.classList.toggle('active', btn.dataset.lang === lang));
+        localStorage.setItem('lang', lang);
+        updateAllTTSData();
+    }
+
+    function buildLangSwitcher() {
+        const container = document.getElementById('langSwitcher');
+        [{code:'ru', name:'Русский'}, {code:'en', name:'English'}].forEach(l => {
+            const btn = document.createElement('button');
+            btn.textContent = l.name; btn.dataset.lang = l.code;
+            btn.addEventListener('click', () => applyLanguage(l.code));
+            container.appendChild(btn);
+        });
+    }
+
+    function getFullText(card) { return (card?.querySelector('.archetype-brief')?.innerText || '') + ' ' + (card?.querySelector('.archetype-detail')?.innerText || ''); }
+    function getFullDiffText(card) { return (card?.querySelector('p:first-of-type')?.innerText || '') + ' ' + (card?.querySelector('.diff-detail')?.innerText || ''); }
+
+    function updateAllTTSData() {
+        document.querySelectorAll('.archetype-card .lang-bar').forEach(b => { const c = b.closest('.archetype-card'); if(c) b.dataset.tts = getFullText(c); });
+        document.querySelectorAll('.diff-card .lang-bar').forEach(b => { const c = b.closest('.diff-card'); if(c) b.dataset.tts = getFullDiffText(c); });
+        const cBar = document.querySelector('.conclusion-block .lang-bar');
+        if(cBar) {
+            const texts = []; document.querySelectorAll('[data-i18n="concBrief"], [data-i18n="concDetail1"], [data-i18n="concDetail2"]').forEach(el => { if(el.innerText) texts.push(el.innerText); });
+            cBar.dataset.tts = texts.join(' ');
+        }
+    }
+
+    window.toggleCard = (id) => document.getElementById(id).classList.toggle('expanded');
+    window.speakText = (btn) => {
+        if (!window.speechSynthesis) return;
+        window.speechSynthesis.cancel();
+        const text = btn.closest('.lang-bar')?.dataset.tts;
+        if (!text) return;
+        const u = new SpeechSynthesisUtterance(text);
+        u.lang = btn.dataset.lang || 'ru'; u.rate = 0.9;
+        window.speechSynthesis.speak(u);
+    };
+    document.getElementById('globalStopBtn').addEventListener('click', () => { if (window.speechSynthesis) window.speechSynthesis.cancel(); });
+
+    function renderArchetypes() {
+        const grid = document.getElementById('archetypesGrid');
+        grid.innerHTML = [{icon:"👴"},{icon:"🔥"},{icon:"🕯️"},{icon:"👩"},{icon:"🤝"}].map((a,i) => `
+            <div class="archetype-card" id="arch-${i}" onclick="toggleCard('arch-${i}')">
+                <div class="archetype-icon">${a.icon}</div><div class="archetype-title"></div><div class="archetype-brief"></div>
+                <div class="archetype-detail"><div class="lang-bar"><span style="font-size:0.8rem;opacity:0.7;margin-right:0.5rem;">▶</span><button class="lang-btn" data-lang="ru" onclick="event.stopPropagation(); speakText(this)">Рус</button><button class="lang-btn" data-lang="en" onclick="event.stopPropagation(); speakText(this)">En</button><button class="lang-btn" data-lang="hi" onclick="event.stopPropagation(); speakText(this)">हिन्दी</button><button class="lang-btn" data-lang="zh" onclick="event.stopPropagation(); speakText(this)">中文</button><button class="lang-btn" data-lang="ja" onclick="event.stopPropagation(); speakText(this)">日本語</button><button class="lang-btn" data-lang="ar" onclick="event.stopPropagation(); speakText(this)">العربية</button><button class="lang-btn" data-lang="he" onclick="event.stopPropagation(); speakText(this)">עברית</button><button class="lang-btn" data-lang="la" onclick="event.stopPropagation(); speakText(this)">Latina</button><button class="lang-btn" data-lang="el" onclick="event.stopPropagation(); speakText(this)">Ελληνικά</button><button class="speak-btn" data-lang="ru" onclick="event.stopPropagation(); speakText(this)">🔊</button></div></div>
+            </div>`).join('');
+    }
+
+    function renderDifferences() {
+        const container = document.getElementById('differencesContainer');
+        [{},{},{},{}].forEach((d,i) => {
+            const card = document.createElement('div'); card.className = 'diff-card'; card.id = `diff-${i}`;
+            card.innerHTML = `<h3></h3><p></p><div class="diff-detail"><div class="lang-bar"><span style="font-size:0.8rem;opacity:0.7;margin-right:0.5rem;">▶</span><button class="lang-btn" data-lang="ru" onclick="event.stopPropagation(); speakText(this)">Рус</button><button class="lang-btn" data-lang="en" onclick="event.stopPropagation(); speakText(this)">En</button><button class="lang-btn" data-lang="hi" onclick="event.stopPropagation(); speakText(this)">हिन्दी</button><button class="lang-btn" data-lang="zh" onclick="event.stopPropagation(); speakText(this)">中文</button><button class="lang-btn" data-lang="ja" onclick="event.stopPropagation(); speakText(this)">日本語</button><button class="lang-btn" data-lang="ar" onclick="event.stopPropagation(); speakText(this)">العربية</button><button class="lang-btn" data-lang="he" onclick="event.stopPropagation(); speakText(this)">עברית</button><button class="lang-btn" data-lang="la" onclick="event.stopPropagation(); speakText(this)">Latina</button><button class="lang-btn" data-lang="el" onclick="event.stopPropagation(); speakText(this)">Ελληνικά</button><button class="speak-btn" data-lang="ru" onclick="event.stopPropagation(); speakText(this)">🔊</button></div></div>`;
+            card.onclick = (e) => { if (!e.target.closest('button')) card.classList.toggle('expanded'); };
+            container.appendChild(card);
+        });
+    }
+
+    buildLangSwitcher(); applyLanguage(localStorage.getItem('lang') || 'ru');
+    renderArchetypes(); renderDifferences(); updateAllTTSData();
+})();
+</script>
+</body>
+</html>
