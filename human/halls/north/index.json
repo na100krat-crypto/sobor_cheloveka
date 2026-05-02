@@ -7,13 +7,13 @@
       "id": "slavic",
       "name": "🌿 Славянская",
       "icon": "🌿",
-      "audio": "assets/audio/traditions/slavic.mp3"
+      "audio": ""
     },
     {
       "id": "norse",
       "name": "❄️ Скандинавская",
       "icon": "❄️",
-      "audio": "assets/audio/traditions/norse.mp3"
+      "audio": ""
     }
   ]
 }

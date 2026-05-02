@@ -7,19 +7,19 @@
       "id": "shinto",
       "name": "⛩️ Синтоизм",
       "icon": "⛩️",
-      "audio": "assets/audio/traditions/shinto.mp3"
+      "audio": ""
     },
     {
       "id": "zen",
       "name": "🎋 Дзэн-буддизм",
       "icon": "🎋",
-      "audio": "assets/audio/traditions/zen.mp3"
+      "audio": ""
     },
     {
       "id": "bushido",
       "name": "⚔️ Бусидо",
       "icon": "⚔️",
-      "audio": "assets/audio/traditions/bushido.mp3"
+      "audio": ""
     }
   ]
 }

@@ -7,25 +7,25 @@
       "id": "vedanta", 
       "name": "🕉️ Веданта и Йога", 
       "icon": "🕉️",
-      "audio": "assets/audio/traditions/vedanta.mp3"
+      "audio": ""
     },
     { 
       "id": "sikhism", 
       "name": "☬ Сикхизм", 
       "icon": "☬",
-      "audio": "assets/audio/traditions/sikhism.mp3"
+      "audio": ""
     },
     { 
       "id": "aghori", 
       "name": "💀 Агхори", 
       "icon": "💀",
-      "audio": "assets/audio/traditions/aghori.mp3"
+      "audio": ""
     },
     { 
       "id": "tamil", 
       "name": "🌺 Тамильская Сангха", 
       "icon": "🌺",
-      "audio": "assets/audio/traditions/tamil.mp3"
+      "audio": ""
     }
   ]
 }

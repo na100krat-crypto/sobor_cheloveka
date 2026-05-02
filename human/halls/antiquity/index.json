@@ -7,13 +7,13 @@
       "id": "greek",
       "name": "🏺 Греческая",
       "icon": "🏺",
-      "audio": "assets/audio/traditions/greek.mp3"
+      "audio": ""
     },
     {
       "id": "roman",
       "name": "🏛️ Римская",
       "icon": "🏛️",
-      "audio": "assets/audio/traditions/roman.mp3"
+      "audio": ""
     }
   ]
 }

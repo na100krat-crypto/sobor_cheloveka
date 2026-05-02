@@ -7,19 +7,19 @@
       "id": "evenki",
       "name": "🦌 Эвенкийский",
       "icon": "🦌",
-      "audio": "assets/audio/traditions/evenki.mp3"
+      "audio": ""
     },
     {
       "id": "yakut",
       "name": "🐎 Якутский",
       "icon": "🐎",
-      "audio": "assets/audio/traditions/yakut.mp3"
+      "audio": ""
     },
     {
       "id": "buryat",
       "name": "🐺 Бурятский",
       "icon": "🐺",
-      "audio": "assets/audio/traditions/buryat.mp3"
+      "audio": ""
     }
   ]
 }

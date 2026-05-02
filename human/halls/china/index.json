@@ -7,19 +7,19 @@
       "id": "confucianism",
       "name": "📜 Конфуцианство",
       "icon": "📜",
-      "audio": "assets/audio/traditions/confucianism.mp3"
+      "audio": ""
     },
     {
       "id": "taoism",
       "name": "☯️ Даосизм",
       "icon": "☯️",
-      "audio": "assets/audio/traditions/taoism.mp3"
+      "audio": ""
     },
     {
       "id": "buddhism",
       "name": "☸️ Буддизм (Чань)",
       "icon": "☸️",
-      "audio": "assets/audio/traditions/buddhism.mp3"
+      "audio": ""
     }
   ]
 }

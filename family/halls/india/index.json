@@ -3,9 +3,9 @@
   "description": "Земля, где семья — это священный союз, микрокосм, отражающий вселенский порядок...",
   "summary": "В Индии семейные узы считаются самыми прочными...",
   "traditions": [
-    { "id": "vedic", "name": "🕉️ Ведическая", "icon": "🕉️", "audio": "../assets/audio/traditions/vedic_family.mp3" },
-    { "id": "sikh", "name": "☬ Сикхская", "icon": "☬", "audio": "../assets/audio/traditions/sikh_family.mp3" },
-    { "id": "tamil", "name": "🌺 Тамильская", "icon": "🌺", "audio": "../assets/audio/traditions/tamil_family.mp3" },
-    { "id": "aghori", "name": "💀 Агхори", "icon": "💀", "audio": "../assets/audio/traditions/aghori_family.mp3" }
+    { "id": "vedic", "name": "🕉️ Ведическая", "icon": "🕉️", "audio": "" },
+    { "id": "sikh", "name": "☬ Сикхская", "icon": "☬", "audio": "" },
+    { "id": "tamil", "name": "🌺 Тамильская", "icon": "🌺", "audio": "" },
+    { "id": "aghori", "name": "💀 Агхори", "icon": "💀", "audio": "" }
   ]
 }
