@@ -6,22 +6,22 @@
     "upbringing": {
       "title": "🌱 Воспитание и Первые Наставники",
       "terms": [
-        { "word": "Гуру-крипа", "icon": "👁️", "script": "गुरुकृपा", "langName": "Санскрит", "ttsLang": "sa", "ttsText": "गुरुकृपा", "ttsFallback": "Guru-kripa", "description": "Милость Гуру — единственный способ получить знание. Гуру — живое воплощение Шивы, сжигающий тьму." },
-        { "word": "Шмашан-васа", "icon": "🪦", "script": "श्मशानवास", "langName": "Санскрит", "ttsLang": "sa", "ttsText": "श्मशानवास", "ttsFallback": "Shmashan-vasa", "description": "Жизнь на месте кремации. Первая школа агхори, где ученик лишается страха через созерцание смерти." }
+        { "word": "Гуру-крипа", "icon": "👁️", "script": "गुरुकृपा", "langName": "Санскрит", "ttsLang": "sa", "ttsFallbackLang": "hi", "ttsText": "गुरुकृपा", "ttsFallback": "Guru-kripa", "description": "Милость Гуру — единственный способ получить знание. Гуру — живое воплощение Шивы, сжигающий тьму." },
+        { "word": "Шмашан-васа", "icon": "🪦", "script": "श्मशानवास", "langName": "Санскрит", "ttsLang": "sa", "ttsFallbackLang": "hi", "ttsText": "श्मशानवास", "ttsFallback": "Shmashan-vasa", "description": "Жизнь на месте кремации. Первая школа агхори, где ученик лишается страха через созерцание смерти." }
       ]
     },
     "education": {
       "title": "🎓 Образование и Посвящение",
       "terms": [
-        { "word": "Садхана", "icon": "🧘", "script": "साधना", "langName": "Санскрит", "ttsLang": "sa", "ttsText": "साधना", "ttsFallback": "Sadhana", "description": "Духовная практика. Ученик выполняет ритуалы с человеческим черепом (капала), медитирует и повторяет мантры." },
-        { "word": "Капала-мокша", "icon": "🏺", "script": "कपालमोक्ष", "langName": "Санскрит", "ttsLang": "sa", "ttsText": "कपालमोक्ष", "ttsFallback": "Kapala-moksha", "description": "Ритуал освобождения через череп. Агхори используют его для прямого постижения недвойственности." }
+        { "word": "Садхана", "icon": "🧘", "script": "साधना", "langName": "Санскрит", "ttsLang": "sa", "ttsFallbackLang": "hi", "ttsText": "साधना", "ttsFallback": "Sadhana", "description": "Духовная практика. Ученик выполняет ритуалы с человеческим черепом (капала), медитирует и повторяет мантры." },
+        { "word": "Капала-мокша", "icon": "🏺", "script": "कपालमोक्ष", "langName": "Санскрит", "ttsLang": "sa", "ttsFallbackLang": "hi", "ttsText": "कपालमोक्ष", "ttsFallback": "Kapala-moksha", "description": "Ритуал освобождения через череп. Агхори используют его для прямого постижения недвойственности." }
       ]
     },
     "separation": {
       "title": "🕊️ Сепарация и Вступление в Мир",
       "terms": [
-        { "word": "Абхая", "icon": "🛡️", "script": "अभय", "langName": "Санскрит", "ttsLang": "sa", "ttsText": "अभय", "ttsFallback": "Abhaya", "description": "Бесстрашие. Высший плод воспитания. Человек, достигший абхая, не привязан ни к миру, ни к отречению от него." },
-        { "word": "Лила", "icon": "🌀", "script": "लीला", "langName": "Санскрит", "ttsLang": "sa", "ttsText": "लीला", "ttsFallback": "Lila", "description": "Игра. Агхори смотрит на мир как на игру Шивы и Шакти, свободно входя в него." }
+        { "word": "Абхая", "icon": "🛡️", "script": "अभय", "langName": "Санскрит", "ttsLang": "sa", "ttsFallbackLang": "hi", "ttsText": "अभय", "ttsFallback": "Abhaya", "description": "Бесстрашие. Высший плод воспитания. Человек, достигший абхая, не привязан ни к миру, ни к отречению от него." },
+        { "word": "Лила", "icon": "🌀", "script": "लीला", "langName": "Санскрит", "ttsLang": "sa", "ttsFallbackLang": "hi", "ttsText": "लीला", "ttsFallback": "Lila", "description": "Игра. Агхори смотрит на мир как на игру Шивы и Шакти, свободно входя в него." }
       ]
     }
   }

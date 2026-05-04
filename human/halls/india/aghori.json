@@ -6,33 +6,33 @@
     "general": {
       "title": "Человек в целом",
       "terms": [
-        { "word": "Агхор", "icon": "💀", "script": "अघोर", "langName": "Санскрит", "ttsLang": "sa", "ttsText": "अघोर", "ttsFallback": "Aghor", "description": "«Не-ужасное», бесстрашное состояние сознания. Путь радикальной недвойственности." },
-        { "word": "Агхори", "icon": "🧘", "script": "अघोरी", "langName": "Санскрит", "ttsLang": "sa", "ttsText": "अघोरी", "ttsFallback": "Aghori", "description": "Последователь пути Агхора." },
-        { "word": "Абхая", "icon": "🛡️", "script": "अभय", "langName": "Санскрит", "ttsLang": "sa", "ttsText": "अभय", "ttsFallback": "Abhaya", "description": "Бесстрашие — ключевое качество на пути Агхори." },
-        { "word": "Адвайта", "icon": "☯️", "script": "अद्वैत", "langName": "Санскрит", "ttsLang": "sa", "ttsText": "अद्वैत", "ttsFallback": "Advaita", "description": "Недвойственность — философская основа пути." },
-        { "word": "Бхайрава", "icon": "🔥", "script": "भैरव", "langName": "Санскрит", "ttsLang": "sa", "ttsText": "भैरव", "ttsFallback": "Bhairava", "description": "Грозная форма Шивы, почитаемая агхори. Воплощение бесстрашия и всепоглощающего времени." },
-        { "word": "Шмашан", "icon": "🪦", "script": "श्मशान", "langName": "Санскрит", "ttsLang": "sa", "ttsText": "श्मशान", "ttsFallback": "Shmashan", "description": "Место кремации, где агхори проводят свои практики." },
-        { "word": "Капала", "icon": "🏺", "script": "कपाल", "langName": "Санскрит", "ttsLang": "sa", "ttsText": "कपाल", "ttsFallback": "Kapala", "description": "Чаша из человеческого черепа, используемая в ритуалах." }
+        { "word": "Агхор", "icon": "💀", "script": "अघोर", "langName": "Санскрит", "ttsLang": "sa", "ttsFallbackLang": "hi", "ttsText": "अघोर", "ttsFallback": "Aghor", "description": "«Не-ужасное», бесстрашное состояние сознания. Путь радикальной недвойственности." },
+        { "word": "Агхори", "icon": "🧘", "script": "अघोरी", "langName": "Санскрит", "ttsLang": "sa", "ttsFallbackLang": "hi", "ttsText": "अघोरी", "ttsFallback": "Aghori", "description": "Последователь пути Агхора." },
+        { "word": "Абхая", "icon": "🛡️", "script": "अभय", "langName": "Санскрит", "ttsLang": "sa", "ttsFallbackLang": "hi", "ttsText": "अभय", "ttsFallback": "Abhaya", "description": "Бесстрашие — ключевое качество на пути Агхори." },
+        { "word": "Адвайта", "icon": "☯️", "script": "अद्वैत", "langName": "Санскрит", "ttsLang": "sa", "ttsFallbackLang": "hi", "ttsText": "अद्वैत", "ttsFallback": "Advaita", "description": "Недвойственность — философская основа пути." },
+        { "word": "Бхайрава", "icon": "🔥", "script": "भैरव", "langName": "Санскрит", "ttsLang": "sa", "ttsFallbackLang": "hi", "ttsText": "भैरव", "ttsFallback": "Bhairava", "description": "Грозная форма Шивы, почитаемая агхори. Воплощение бесстрашия и всепоглощающего времени." },
+        { "word": "Шмашан", "icon": "🪦", "script": "श्मशान", "langName": "Санскрит", "ttsLang": "sa", "ttsFallbackLang": "hi", "ttsText": "श्मशान", "ttsFallback": "Shmashan", "description": "Место кремации, где агхори проводят свои практики." },
+        { "word": "Капала", "icon": "🏺", "script": "कपाल", "langName": "Санскрит", "ttsLang": "sa", "ttsFallbackLang": "hi", "ttsText": "कपाल", "ttsFallback": "Kapala", "description": "Чаша из человеческого черепа, используемая в ритуалах." }
       ]
     },
     "male": {
       "title": "Мужской аспект",
       "terms": [
-        { "word": "Агхори", "icon": "🧘", "script": "अघोरी", "langName": "Санскрит", "ttsLang": "sa", "ttsText": "अघोरी", "ttsFallback": "Aghori", "description": "Мужчина-аскет, практикующий на шмашанах, преодолевающий страх и отвращение." }
+        { "word": "Агхори", "icon": "🧘", "script": "अघोरी", "langName": "Санскрит", "ttsLang": "sa", "ttsFallbackLang": "hi", "ttsText": "अघोरी", "ttsFallback": "Aghori", "description": "Мужчина-аскет, практикующий на шмашанах, преодолевающий страх и отвращение." }
       ]
     },
     "female": {
       "title": "Женский аспект",
       "terms": [
-        { "word": "Шакти", "icon": "⚡", "script": "शक्ति", "langName": "Санскрит", "ttsLang": "sa", "ttsText": "शक्ति", "ttsFallback": "Shakti", "description": "Женская энергия, неотделимая от Шивы." },
-        { "word": "Агхорешвари", "icon": "👁️", "script": "अघोरेश्वरी", "langName": "Санскрит", "ttsLang": "sa", "ttsText": "अघोरेश्वरी", "ttsFallback": "Aghoreshwari", "description": "Богиня Агхора, женский аспект пути." }
+        { "word": "Шакти", "icon": "⚡", "script": "शक्ति", "langName": "Санскрит", "ttsLang": "sa", "ttsFallbackLang": "hi", "ttsText": "शक्ति", "ttsFallback": "Shakti", "description": "Женская энергия, неотделимая от Шивы." },
+        { "word": "Агхорешвари", "icon": "👁️", "script": "अघोरेश्वरी", "langName": "Санскрит", "ttsLang": "sa", "ttsFallbackLang": "hi", "ttsText": "अघोरेश्वरी", "ttsFallback": "Aghoreshwari", "description": "Богиня Агхора, женский аспект пути." }
       ]
     },
     "childParent": {
       "title": "Ребёнок и Родитель",
       "terms": [
-        { "word": "Бала", "icon": "👶", "script": "बाल", "langName": "Санскрит", "ttsLang": "sa", "ttsText": "बाल", "ttsFallback": "Bala", "description": "Ребёнок как «естественный агхори», не знающий разделений." },
-        { "word": "Гуру", "icon": "👣", "script": "गुरु", "langName": "Санскрит", "ttsLang": "sa", "ttsText": "गुरु", "ttsFallback": "Guru", "description": "Духовный отец, посвящающий в путь Агхора." }
+        { "word": "Бала", "icon": "👶", "script": "बाल", "langName": "Санскрит", "ttsLang": "sa", "ttsFallbackLang": "hi", "ttsText": "बाल", "ttsFallback": "Bala", "description": "Ребёнок как «естественный агхори», не знающий разделений." },
+        { "word": "Гуру", "icon": "👣", "script": "गुरु", "langName": "Санскрит", "ttsLang": "sa", "ttsFallbackLang": "hi", "ttsText": "गुरु", "ttsFallback": "Guru", "description": "Духовный отец, посвящающий в путь Агхора." }
       ]
     }
   }
